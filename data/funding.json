@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-05T22:16:33Z",
-  "last_success_at": "2026-12-05T22:16:33Z",
+  "last_attempt_at": "2026-12-06T03:16:43Z",
+  "last_success_at": "2026-12-06T03:16:43Z",
   "status": "partial",
   "sources": [
     {
@@ -43,10 +43,10 @@
     {
       "name": "Tech.eu",
       "url": "https://tech.eu/feed/",
-      "status": "ok",
-      "error": null,
-      "items_read": 20,
-      "accepted": 3,
+      "status": "error",
+      "error": "HTTP 403",
+      "items_read": 0,
+      "accepted": 0,
       "invalid": 0
     },
     {
@@ -72,8 +72,8 @@
       "url": "https://news.google.com/rss/search?q=%28startup+OR+%22start-up%22%29+%28raises+OR+secures+OR+closes%29+%28funding+OR+investment%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "error": null,
-      "items_read": 78,
-      "accepted": 35,
+      "items_read": 75,
+      "accepted": 34,
       "invalid": 0
     },
     {
@@ -82,7 +82,7 @@
       "status": "ok",
       "error": null,
       "items_read": 100,
-      "accepted": 65,
+      "accepted": 63,
       "invalid": 0
     },
     {
@@ -91,7 +91,7 @@
       "status": "ok",
       "error": null,
       "items_read": 100,
-      "accepted": 73,
+      "accepted": 70,
       "invalid": 0
     },
     {
@@ -99,8 +99,8 @@
       "url": "https://news.google.com/rss/search?q=%28%22Series+C%22+OR+%22Series+D%22+OR+%22Series+E%22+OR+%22Series+F%22+OR+%22growth+funding%22%29+%28raises+OR+secures+OR+closes+OR+announces%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "error": null,
-      "items_read": 100,
-      "accepted": 81,
+      "items_read": 79,
+      "accepted": 63,
       "invalid": 0
     },
     {
@@ -109,7 +109,7 @@
       "status": "ok",
       "error": null,
       "items_read": 100,
-      "accepted": 38,
+      "accepted": 36,
       "invalid": 0
     },
     {
@@ -118,7 +118,7 @@
       "status": "ok",
       "error": null,
       "items_read": 100,
-      "accepted": 53,
+      "accepted": 51,
       "invalid": 0
     },
     {
@@ -155,7 +155,7 @@
       "stage": "Seed",
       "published_at": "2026-12-05T17:27:20Z",
       "first_seen_at": "2026-12-05T21:17:54Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Caddis Tech closes $1 million seed round to advance its autonomous water management technology",
       "sources": [
         {
@@ -189,7 +189,7 @@
       "stage": "Pre-seed",
       "published_at": "2026-12-05T17:20:00Z",
       "first_seen_at": "2026-12-03T04:56:26Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Listener.com Raises $500,000 Pre-Seed Round for AI-Powered Podcast Campaign Reporting",
       "sources": [
         {
@@ -227,7 +227,7 @@
       "stage": "Seed",
       "published_at": "2026-12-05T16:33:26Z",
       "first_seen_at": "2026-12-05T04:18:32Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "X1 EcoChain raises $1.1M in seed funding to accelerate its decentralized infrastructure",
       "sources": [
         {
@@ -265,7 +265,7 @@
       "stage": "Seed",
       "published_at": "2026-12-05T11:21:15Z",
       "first_seen_at": "2026-12-05T14:17:48Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "AI accounting startup Count raises $6.5M seed round",
       "sources": [
         {
@@ -292,6 +292,40 @@
       }
     },
     {
+      "id": "3f0cdad891b9897684af",
+      "company": "Korea's LOEKAL",
+      "amount": 3190000,
+      "currency": "$",
+      "stage": "Series A",
+      "published_at": "2026-12-05T06:58:13Z",
+      "first_seen_at": "2026-12-06T03:16:43Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
+      "headline": "Korea's LOEKAL raises $3.19M Series A to expand AI food tech",
+      "sources": [
+        {
+          "name": "Dealroom via Google News",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcWNnODBwYWQxLUtIMVZ0cjBGUVdYR3NsbWRIVVZrNHpPMlg4Tzl5QmNEbXVhUGRVbVItcmJzc2c4dGlxXzJYaE40WkFydGRYQXBLYWpTOXNUOG93cnJFTHk5c2o3VVJOVjF6OEtIcFAyQjh4VUJQQ2h2QXFVOWRYc2Q5eGRiWlQ5UElXSlBWaGVkdU9zSWFRTg?oc=5"
+        }
+      ],
+      "quality": "Headline-extracted; verify source",
+      "announcement": {
+        "date": "2026-12-05",
+        "status": "first_reported",
+        "checked_at": "2026-12-06T03:16:43Z",
+        "check_status": "ok",
+        "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcWNnODBwYWQxLUtIMVZ0cjBGUVdYR3NsbWRIVVZrNHpPMlg4Tzl5QmNEbXVhUGRVbVItcmJzc2c4dGlxXzJYaE40WkFydGRYQXBLYWpTOXNUOG93cnJFTHk5c2o3VVJOVjF6OEtIcFAyQjh4VUJQQ2h2QXFVOWRYc2Q5eGRiWlQ5UElXSlBWaGVkdU9zSWFRTg?oc=5",
+        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
+      },
+      "location": {
+        "country": null,
+        "country_code": null,
+        "region": null,
+        "status": "unknown",
+        "source_url": null,
+        "note": ""
+      }
+    },
+    {
       "id": "11ef4628a15509e0ffbf",
       "company": "Hangzhou Liang'an",
       "amount": 15000000,
@@ -299,7 +333,7 @@
       "stage": "Series B",
       "published_at": "2026-12-05T04:15:39Z",
       "first_seen_at": "2026-12-05T14:17:48Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Zhejiang quantum-security startup Hangzhou Liang'an raises $15M Series B",
       "sources": [
         {
@@ -333,7 +367,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-05T03:42:00Z",
       "first_seen_at": "2026-12-03T04:56:26Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Q-Gold Resources Announces Filing of Prospectus Supplement for C$5 Million Bought Deal Financing",
       "sources": [
         {
@@ -371,7 +405,7 @@
       "stage": "Series A",
       "published_at": "2026-12-04T23:13:22Z",
       "first_seen_at": "2026-12-04T14:44:45Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "China's dermat raises $1.5M Series A for microalgae biomanufacturing",
       "sources": [
         {
@@ -405,7 +439,7 @@
       "stage": "Series C",
       "published_at": "2026-12-04T22:59:30Z",
       "first_seen_at": "2026-12-04T14:44:45Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Missile Startup Covenant Raises $500 Million at $4 Billion Valuation",
       "sources": [
         {
@@ -475,7 +509,7 @@
       "stage": "Series A",
       "published_at": "2026-12-04T22:01:59Z",
       "first_seen_at": "2026-12-04T22:28:57Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Trexity raises $15M Series A to push last-mile delivery across the US",
       "sources": [
         {
@@ -509,7 +543,7 @@
       "stage": "Series B",
       "published_at": "2026-12-04T21:05:37Z",
       "first_seen_at": "2026-12-05T21:17:54Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "China's Gongjin Micro raises $30M Series B for sensor packaging",
       "sources": [
         {
@@ -543,7 +577,7 @@
       "stage": "Series C",
       "published_at": "2026-12-04T21:05:36Z",
       "first_seen_at": "2026-12-04T21:29:08Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Mushiny raises $30M Series C to scale sorting robots in Suzhou",
       "sources": [
         {
@@ -577,7 +611,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-04T16:00:00Z",
       "first_seen_at": "2026-12-04T21:29:08Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Sun Metalon Secures $39 Million in Financing and Government Support to Expand Metal Regeneration Network",
       "sources": [
         {
@@ -611,7 +645,7 @@
       "stage": "Seed",
       "published_at": "2026-12-04T15:48:00Z",
       "first_seen_at": "2026-12-04T14:44:45Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Machina Games raises $5.25m seed round to develop puzzle games",
       "sources": [
         {
@@ -649,7 +683,7 @@
       "stage": "Series A",
       "published_at": "2026-12-04T15:41:35Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Cymbiotika Secures $50 Million Series A",
       "sources": [
         {
@@ -711,7 +745,7 @@
       "stage": "Series B",
       "published_at": "2026-12-04T15:21:13Z",
       "first_seen_at": "2026-12-04T14:44:45Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "China\u2019s JeYou closes $255M series B\u2014its second megaround of the year",
       "sources": [
         {
@@ -749,7 +783,7 @@
       "stage": "Seed",
       "published_at": "2026-12-04T13:50:50Z",
       "first_seen_at": "2026-12-04T14:44:45Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Hilliard startup Caddis Technology closes $1M seed round, redesigns MANTA water drone",
       "sources": [
         {
@@ -783,7 +817,7 @@
       "stage": "Series C",
       "published_at": "2026-12-04T13:50:00Z",
       "first_seen_at": "2026-12-03T04:56:26Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Outset Raises $80 Million in Series C Round",
       "sources": [
         {
@@ -853,7 +887,7 @@
       "stage": "Seed",
       "published_at": "2026-12-04T12:26:48Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Isomorph raises $3.5M in seed round led by RTP Global",
       "sources": [
         {
@@ -899,7 +933,7 @@
       "stage": "Series C",
       "published_at": "2026-12-04T11:24:55Z",
       "first_seen_at": "2026-12-04T14:44:45Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "China's Beiyi raises $60M Series C to chase AI-server packaging",
       "sources": [
         {
@@ -933,7 +967,7 @@
       "stage": "Series A",
       "published_at": "2026-12-04T11:06:50Z",
       "first_seen_at": "2026-12-04T14:44:45Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Dietary Supplements Maker Cymbiotika Closes $50M Series A",
       "sources": [
         {
@@ -967,7 +1001,7 @@
       "stage": "Series B",
       "published_at": "2026-12-04T10:51:50Z",
       "first_seen_at": "2026-12-04T14:44:45Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "New Lantern Raises $55M Series B Led by Bessemer Venture Partners to Expand AI-Powered Radiology Platform",
       "sources": [
         {
@@ -1001,7 +1035,7 @@
       "stage": "Series B",
       "published_at": "2026-12-04T09:13:21Z",
       "first_seen_at": "2026-12-04T14:44:45Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Antidote Health Raises $200M in Series B Funding and Debt Financing",
       "sources": [
         {
@@ -1035,7 +1069,7 @@
       "stage": "Series B",
       "published_at": "2026-12-04T05:29:01Z",
       "first_seen_at": "2026-12-04T05:54:12Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Panthalassa Raises $250M Series B Plus to Speed Ocean Node Deployment",
       "sources": [
         {
@@ -1069,7 +1103,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-04T00:38:56Z",
       "first_seen_at": "2026-12-04T21:29:08Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "T. Rowe Price raises $880M for late-stage startups",
       "sources": [
         {
@@ -1103,7 +1137,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-03T23:49:46Z",
       "first_seen_at": "2026-12-04T05:54:12Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Inference startup Baseten raises $3B at $30B valuation",
       "sources": [
         {
@@ -1149,7 +1183,7 @@
       "stage": "Series C",
       "published_at": "2026-12-03T22:48:14Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Cybersecurity Company Aikido Raises $370M Series C",
       "sources": [
         {
@@ -1221,7 +1255,7 @@
       "stage": "Series A",
       "published_at": "2026-12-03T19:13:42Z",
       "first_seen_at": "2026-12-04T05:54:12Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "trii raises $9M Series A to expand across Latin America",
       "sources": [
         {
@@ -1255,7 +1289,7 @@
       "stage": "Series A",
       "published_at": "2026-12-03T18:39:00Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "AI detection startup Pangram lands $50M Series A",
       "sources": [
         {
@@ -1317,7 +1351,7 @@
       "stage": "Series A",
       "published_at": "2026-12-03T18:28:42Z",
       "first_seen_at": "2026-12-04T05:54:12Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "JusToken raises $10M in Series A round",
       "sources": [
         {
@@ -1385,7 +1419,7 @@
       "stage": "Seed",
       "published_at": "2026-12-03T17:28:48Z",
       "first_seen_at": "2026-12-04T05:54:12Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Khal raises $1.8M seed round to expand AI agents for call centers",
       "sources": [
         {
@@ -1419,7 +1453,7 @@
       "stage": "Series B",
       "published_at": "2026-12-03T17:22:02Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Method Security Raises $140M Series B at $1.4B Valuation to Grow AI Defense",
       "sources": [
         {
@@ -1469,7 +1503,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-03T16:58:00Z",
       "first_seen_at": "2026-12-03T04:56:26Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "US risk and compliance start-up Narrative raises $30m in early-stage funding round",
       "sources": [
         {
@@ -1507,7 +1541,7 @@
       "stage": "Series C",
       "published_at": "2026-12-03T16:54:03Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Aikido Security raises $370M at $4B valuation to advance autonomous cybersecurity defense",
       "sources": [
         {
@@ -1529,6 +1563,10 @@
         {
           "name": "Beinsure via Google News",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBib0ZEU09ZZDIzM3k4enNKcU9LVjVTanNlbWduQy1IWGUyeGJ4RnBrQTdvdkpMb1loTjU3OE9uMWtKb2NxWmxtVlBCYWI3U3Ywbnl5YTFHOU4xR1ZwVXdjcVdLOVZiZ3ludVJtTjhNOHF6VXI2b3c?oc=5"
+        },
+        {
+          "name": "Wisevoter via Google News",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNGN3RTlSMGpCTDBpb1I2LWVQOTdvbFFPLTNkRkxCTkhJU1BVZkdDdUlGTGVCZzRLeXhiSk5adnluN0R1aHFia0N3cml5Q1paU0dPV1pDcnFpbDBqdEZLd2pDMW9xN2ZzeTVUajlIMXdTUGpRTzFHNGJzTWlPdnVHOQ?oc=5"
         }
       ],
       "quality": "Headline-extracted; verify source",
@@ -1591,7 +1629,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-03T16:16:02Z",
       "first_seen_at": "2026-12-05T21:17:54Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Former Google chief scientist Dean raises $1.2B for new AI-focused startup",
       "sources": [
         {
@@ -1625,7 +1663,7 @@
       "stage": "Seed",
       "published_at": "2026-12-03T16:07:30Z",
       "first_seen_at": "2026-12-04T05:54:12Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Casp-Aid Raises $7M in Seed Funding",
       "sources": [
         {
@@ -1761,7 +1799,7 @@
       "stage": "Seed",
       "published_at": "2026-12-03T15:04:00Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Resolvd Raises $7M to Give Hospital Supply Chains an AI Workforce",
       "sources": [
         {
@@ -1864,6 +1902,60 @@
       }
     },
     {
+      "id": "7663f5b9c6da7dd54a7f",
+      "company": "MediWound",
+      "amount": 19200000,
+      "currency": "$",
+      "stage": "Series A",
+      "published_at": "2026-12-03T14:40:06Z",
+      "first_seen_at": "2026-11-30T15:20:03Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
+      "headline": "MediWound raises $19.2M as Series A warrant holders cash in",
+      "sources": [
+        {
+          "name": "StreetInsider via Google News",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRG9HZVRVeTlYa1c2Zi1INkhMZjZCWERhRWFndnVpREd0MW5VanJKc0M4TDkxbUpfQTdCWEJWcERhRk1wOVBCRldhbWRPUk4zeDZLSDZUYVhJbllyOUVlWm1fTENFVDBzd0ozV3RUZXIyamRXYkxuQlYzVjFMNGpFM0dvSVl0LWFvT2QzeTB3azdHeElTbGF2NHFVZWlkWVl1Tko1Z3QzUUJVNk5DMzFKVkRjdzh5X28?oc=5"
+        },
+        {
+          "name": "GlobeNewswire via Google News",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQmVtRTIxVTJTYXFjRU53Znp3N3JCQzNXUVhSY21PZ0FjN3lqaks3NklpeEFSNGdCOTlRaVFJbnZ6SHFWVkFmekszazlCMTJZT1JVdG85a1VFbkowcHBDX3hLUVJHWk5fNUhkcnNVSWdYb2dWS0puSmIzVTNjZUgxQk1IczdmYTdXV3I2Z1hDa25kT1NoRkhQUmpERGktZEg5XzJTdXZoRW9Nd3ZWbGN1d192Sjd0U0QtYkJxVXJEVDRVZ1FFUjZEMUhQRFVlVU13a3RWU0xacHhjY0sxUHB2MFYzZHBmZEFyNnc?oc=5"
+        },
+        {
+          "name": "Quiver Quantitative via Google News",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZjl5Z2xTREE1cXZVZ3lxMDl5MUJ4M0taWkpNdmR1c25NNFhhZUR1VlZVamZlWmhzZTVWZWctbEZ3T0swTERSQnVnSzdkTTZDV2d4UkcxNkhHWEd4RGlkcm1Nc195cUc5c3B5TGc3cE81b0otdXBRRXM4UDBHcHQ4cnZvbFpRSGRRWVJ6c3RNd3h6cjJ1WHI5S19XVTlOYVU2WUhTRFhubnNCTG1GWEZya3NGUUhsYzJ6U3JhTzktdzhreEZZeEE?oc=5"
+        },
+        {
+          "name": "TipRanks via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTTAzSzlFaDNMMS05aTdmWHBJelR0aXdKRnU4T2diQkNLU0RWcFYtM0tpbU1jRmdlR2R0RGxLaE1hNFlDN3ZDZG5mX2J6aEJuQjZJNG5IaWxZS3dJOXVvWjlTX3JrU0NROTU0WVFmRjJBbllIUld3b0stMktuZWhQTXhNVV9mazdiZEhGLU1JTHNKZ3NkX3dVQU8xdEdVQ2dLTnV1Unpwa1A0TEh4a3lrX0FEc2prODNZRl9J?oc=5"
+        },
+        {
+          "name": "Dealroom via Google News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWktpcEtEOE5MY0xBNXlSRnJIcFlId0xuZ1ZYU2RuV0pVcGRSd2VFV0hMNThoYnRWV3lZbG04M0xsekdsa2tOdERETHN6VkxFX1dUeFhveEQ3Szd1elZkZlNpOURvbkxaVkdEVEkzdS13b2FrR0FEXzVzZmlSaHFzQ1BTWWNLNDZiWDdxUjhHb09XZm9DQkdB?oc=5"
+        },
+        {
+          "name": "Yahoo Finance via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSkhnM2daQ1hEMlVJdFYtVlRpZko5UzhzeWxqa3pwZGVaZk9ETXZLOG1tU0JFWHVZVEpHdmZFUXlFem93TGZCa2pYM3p1UEJNVFpTOUROWTRjQU1fNy0wS2xMZFd2aURFczZRdG1VQlpIZkp1LUVKTnllUmtLWFN2WlQyWURaSmlHaUpqQURqTlFOSU4waWs1R3JMTlktU1l5WURtM3hETU4?oc=5"
+        }
+      ],
+      "quality": "Headline-extracted; verify source",
+      "announcement": {
+        "date": "2026-11-30",
+        "status": "first_reported",
+        "checked_at": "2026-11-30T15:20:03Z",
+        "check_status": "ok",
+        "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRG9HZVRVeTlYa1c2Zi1INkhMZjZCWERhRWFndnVpREd0MW5VanJKc0M4TDkxbUpfQTdCWEJWcERhRk1wOVBCRldhbWRPUk4zeDZLSDZUYVhJbllyOUVlWm1fTENFVDBzd0ozV3RUZXIyamRXYkxuQlYzVjFMNGpFM0dvSVl0LWFvT2QzeTB3azdHeElTbGF2NHFVZWlkWVl1Tko1Z3QzUUJVNk5DMzFKVkRjdzh5X28?oc=5",
+        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
+      },
+      "location": {
+        "country": null,
+        "country_code": null,
+        "region": null,
+        "status": "unknown",
+        "source_url": null,
+        "note": ""
+      }
+    },
+    {
       "id": "e06cad146d6ca5bc4cc0",
       "company": "Roger Healthcare",
       "amount": 30000000,
@@ -1871,7 +1963,7 @@
       "stage": "Series A",
       "published_at": "2026-12-03T14:37:03Z",
       "first_seen_at": "2026-12-04T05:54:12Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Roger Healthcare Raises $30M Series A to Expand Home Health AI",
       "sources": [
         {
@@ -1909,7 +2001,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-03T14:35:00Z",
       "first_seen_at": "2026-12-04T05:54:12Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Fly Media Raises $10 Million to Build the Next Generation of Entertainment IP and Opens Miami Headquarters",
       "sources": [
         {
@@ -1943,7 +2035,7 @@
       "stage": "Series A",
       "published_at": "2026-12-03T14:30:52Z",
       "first_seen_at": "2026-12-03T04:56:26Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Rangeview closes $43 million Series A with Sequoia Capital",
       "sources": [
         {
@@ -1993,7 +2085,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-03T14:30:51Z",
       "first_seen_at": "2026-12-04T22:28:57Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Brazil\u2019s Fly Media Raises $10M To Bring Its Animated Characters To The U.S.",
       "sources": [
         {
@@ -2027,7 +2119,7 @@
       "stage": "Series B",
       "published_at": "2026-12-03T14:03:00Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Cyber Startup Method Raises $140 Million to Secure Critical Services",
       "sources": [
         {
@@ -2065,7 +2157,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-03T14:00:00Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Zelestra Closes $754m Green Financing with HSBC and Natixis for Almost 500 MW of Texas Solar",
       "sources": [
         {
@@ -2099,7 +2191,7 @@
       "stage": "Series B",
       "published_at": "2026-12-03T14:00:00Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Blackbird Health Raises $32 Million to Expand Precision Pediatric Mental Health Care",
       "sources": [
         {
@@ -2149,7 +2241,7 @@
       "stage": "Seed",
       "published_at": "2026-12-03T13:54:00Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Nanos Raises $8.6 Million Seed Financing to Reinvent How Medicine Is Delivered to Pets",
       "sources": [
         {
@@ -2183,7 +2275,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-03T13:23:13Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Cambridge AI startup Hiverge raises $40m in NVIDIA-backed round",
       "sources": [
         {
@@ -2217,7 +2309,7 @@
       "stage": "Debt",
       "published_at": "2026-12-03T13:12:00Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Kennedy Funding Closes $5.69 Million Land Loan on 1500+ Acres in Brownwood, Texas",
       "sources": [
         {
@@ -2285,7 +2377,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-03T13:00:00Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "CYREBRO AI Secures $25 Million to Become the Agentic SOC OS for MSPs and MSSPs",
       "sources": [
         {
@@ -2312,72 +2404,6 @@
       }
     },
     {
-      "id": "e7697a6145c929fc87ea",
-      "company": "FarMart",
-      "amount": 35000000,
-      "currency": "$",
-      "stage": "Series C",
-      "published_at": "2026-12-03T12:06:22Z",
-      "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
-      "headline": "Agrifood platform FarMart raises $35 million in Series C funding",
-      "sources": [
-        {
-          "name": "Dealroom via Google News",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNamc3SzdQTHVnRi1FalJPY3RGcXcySGFQV3ptaFU2bXRzbjV4Z2hNa0ZiT2d1WkVHOW9aM1AyRnJmUXV0LXpoYk1JTGF3cmNrZkp6bFYwVHl3djBpVGMyaEFlUUpwRTRQMnVXdzNXR191VUsyY193VU5HdGc1RVBpV0tVdzl4X0RwbEhiZ1NOWEJLRXhZUEVJ?oc=5"
-        },
-        {
-          "name": "BW Disrupt via Google News",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSVltYlpON0Z1d1F5SjhaRzhlTk1wSWpyUENmTGg0NnUyWERKRGRqbUVrbFhqVTd6bHpJMFVXQWxCczlpZ2hQRVVfejg0ekpDbDRXOXpFTEZHT0M2Z0VEaHNOMDAyZzRlLTdndUpGQUZwUEdzbDFLM2x3T09YMXF4WkwwYkh0Yl9zQlVZazR0WTBVRDZrN0ZTOWdUR1pSWU52WTZmajdLMnZZYm00cVAwc0RwZw?oc=5"
-        },
-        {
-          "name": "YourStory.com via Google News",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRVNCeWg2TlBrWTZ6UTl0Ym0wQVlQSmpLaklvLWFUNFpoY2d3MVEwckkyRXJ5U2hDRXZFSEFXdk4xZV95LTEyQzRXQ1VKVS1fam9aSlJWSWpMNXNTZkE1MW1oaG9yVDVSTEhsd2xYdm51WmxJVDE0Tjk5eVROdkxjcnVRZkVWSURJYzdpN05vMlk4ZEU?oc=5"
-        },
-        {
-          "name": "Tech in Asia via Google News",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVjZRNkFaSGtkLWxJNG9JQjViMDVCXzBUeXVnV05Yanh2RXREYjg0VU5ON2gyVlNTcGV0eDYxZUVtYURZSk8yR2cyaldJVXhKY29uS2ZWaFRsMGthVTNVMGFLbWZrbzhUSERJamJVZzFsZFo2dWs5eVZuMXd3enUtYU1sNVBzdw?oc=5"
-        },
-        {
-          "name": "Entrackr via Google News",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaWpqWmQ1LXBOVVFkbUpRd01XdWd0bXlKbk5CaGlIdGF5SG9kRThRVmNQOHN5VndqZnhld3hwNWx5cTVWVWRtZGxfN2xuRENFYkx2QjlNbWl3NWZBWlVWcHJEdjRpSnRMLU01bkduN1dndjFFWDVyOHR1UmN3WEZXeFp6WDJyakUydzFkdmEtd0U0SzUwMWxJbi1lSXZ5cndJV3fSAaIBQVVfeXFMTWlqalpkNS1wTlVRZG1KUXdNV3VndG15Sm5OQmhpSHRheUhvZEU4UVZjUDhzeVZ3amZ4ZXd4cDVseXE1VlVkbWRsXzdsbkRDRWJMdkI5TW1pdzVmQVpVVnByRHY0aUp0TC1NNW5HbjdXZ3YxRVg1cjh0dVJjd1hGV3haelgycmpFMncxZHZhLXdFNEs1MDFsSW4tZUl2eXJ3SVd3?oc=5"
-        },
-        {
-          "name": "BusinessLine via Google News",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUzc4SnpTUDRIUXNfZDh5UGQ4dkdFajJGUGMyZDNhQm90dV9ZVWUyRE5NUWN5cnVSYWduU25WYU5ZcFVkbjNzY2FYQmV2aDZ0VDRtdTFxVXI2dW03M3YxcEhuTnR5clBWWS1vZ1VaWWg5VTFoZEFJdWtxTnVaeDhjd19hdkoybVNUTmgtc2ZObkFyRTVUS1JEU091NHhhSzdmdVRxRlhEVFd3SkptSFFmSXVuSmpzMTgzNkZvRGgyZlU0OEFlRmI0RUkyMEl1QjlqRng4ZFJ3ekhHUdIB4AFBVV95cUxOM3BSRGQ3eWJWellPWFE1WTRCSHJuUDlUYV9vSFNCV2x3eGZ3WDRiMi1HRURVUDU2X19mY0QxMDRZNmdUVEhPTndWZElIWHpFbFlQTHRpel9XTWdPbXFteDdULXc3R19hcF9xY3NCMUZ6VXZfTW9jRXdwdWhnVm9KOElDRHA4OWJIWXpkT0sxdDR0ZzBLTmlLb05mcUdiaWRYOHhZa3UzXzlET1BqNHFVMXZmSG01OHpmVXlpelQ4OWhWQ3laZGhNR1dKZWE3b0U4aEJpY1FYcUFKMVQxby1IRw?oc=5"
-        },
-        {
-          "name": "Indian Retailer via Google News",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLTVWN1Q4OERkRmpmUll5ZXN4eGxMb3hzT0ZJY2NQU29CTUIxb0s3cW1rWElHb1JZdHltbWNXUWFGLUZJeGJ1MlkwdmtjNEtOMXFHQ0QwRmtIMkZnaDg1U1A5TW1nclpMc1lqRmpycUUxSzhjMGZtR3VoRVVfeUJmNXRLT1NmQlQ2Y1lzVkJrLUFaZW00UkxSTnVaNDJ2enM3Z1EtU3p5MWE?oc=5"
-        },
-        {
-          "name": "Bharat Fast via Google News",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT1c0SVV6dGpCTm03Q0UzWTZnbXlzbGZzV2JRSldqOVFDakxWTkRUeXhGRzJ3MzdBT3piQjJJVXJYbE1BSWdZTkpmSDB1SElUcFU1MXRScFAyWEhjX21YNENKREVBU3JORzB4bFVDRGhTWVlOV2FIa3J3b3RiWm11aEoxRi1WWG5TQWFXN0ZR?oc=5"
-        },
-        {
-          "name": "Dailyhunt via Google News",
-          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNQ0N3djdGZVBWdE5TN3pTUjZzMGlLRURIWlg4ZjZySVN1TERyODUwSS1wUC1kRTVGSFVPTEhyNjFoRjlxVUdBSUxXZzlaQkNyNnE1MEtSYmVrNkFFRmhnYVRUNXNab3FnbWs3cGU3NzFycW4yejFNUV9ZMWQwZ245Q09IbnZERWM0NUFUdlVzaUhOcHR2cG54T1QyVHFZRmFUWGFMRkxiRzNkTHJ4bzlsVEVMeDU1dEpSWWNYVVZxTDR4NXFtdnFIZzQwM1pBeWNNSzRuNFBTNjdJMFVGSV9VcTNrZmtyakRxaV9xUzI3dGJESklhal81VmtXbDhwSEFrUFl5SHI4X2dJZTE4bmlLSm80dC1UZXc5QXN5cW01VzlrZmg5anAwNTA2bVhYMmI0MTNIOGYtcmduWm1XSUdfUEk5OFhoWE9nSWc?oc=5"
-        }
-      ],
-      "quality": "Headline-extracted; verify source",
-      "announcement": {
-        "date": "2026-12-03",
-        "status": "first_reported",
-        "checked_at": "2026-12-05T04:18:32Z",
-        "check_status": "ok",
-        "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaWpqWmQ1LXBOVVFkbUpRd01XdWd0bXlKbk5CaGlIdGF5SG9kRThRVmNQOHN5VndqZnhld3hwNWx5cTVWVWRtZGxfN2xuRENFYkx2QjlNbWl3NWZBWlVWcHJEdjRpSnRMLU01bkduN1dndjFFWDVyOHR1UmN3WEZXeFp6WDJyakUydzFkdmEtd0U0SzUwMWxJbi1lSXZ5cndJV3fSAaIBQVVfeXFMTWlqalpkNS1wTlVRZG1KUXdNV3VndG15Sm5OQmhpSHRheUhvZEU4UVZjUDhzeVZ3amZ4ZXd4cDVseXE1VlVkbWRsXzdsbkRDRWJMdkI5TW1pdzVmQVpVVnByRHY0aUp0TC1NNW5HbjdXZ3YxRVg1cjh0dVJjd1hGV3haelgycmpFMncxZHZhLXdFNEs1MDFsSW4tZUl2eXJ3SVd3?oc=5",
-        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
-      },
-      "location": {
-        "country": "India",
-        "country_code": "IN",
-        "region": "Asia-Pacific",
-        "status": "reported",
-        "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVjZRNkFaSGtkLWxJNG9JQjViMDVCXzBUeXVnV05Yanh2RXREYjg0VU5ON2gyVlNTcGV0eDYxZUVtYURZSk8yR2cyaldJVXhKY29uS2ZWaFRsMGthVTNVMGFLbWZrbzhUSERJamJVZzFsZFo2dWs5eVZuMXd3enUtYU1sNVBzdw?oc=5",
-        "note": "Company location stated in headline; not verified headquarters."
-      }
-    },
-    {
       "id": "6dc355241ed7dc9259fe",
       "company": "with Cincinnati ties",
       "amount": 60000000,
@@ -2385,7 +2411,7 @@
       "stage": "Series B",
       "published_at": "2026-12-03T11:45:00Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "AI startup with Cincinnati ties lands $60M Series B, led by Anthropic-backer Lightspeed Venture Partners",
       "sources": [
         {
@@ -2453,7 +2479,7 @@
       "stage": "Series A",
       "published_at": "2026-12-03T11:01:10Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Finnish biodegradable knee implant startup Askel Healthcare raises \u20ac10M",
       "sources": [
         {
@@ -2495,7 +2521,7 @@
       "stage": "Series E",
       "published_at": "2026-12-03T11:00:46Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "CatalYm Closes $153M Series E to Push Cancer, Cachexia Drug",
       "sources": [
         {
@@ -2537,7 +2563,7 @@
       "stage": "Seed",
       "published_at": "2026-12-03T10:36:00Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T21:17:54Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Dippi raises \u00a3260k seed round ahead of January launch",
       "sources": [
         {
@@ -2571,7 +2597,7 @@
       "stage": "Pre-seed",
       "published_at": "2026-12-03T10:19:05Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Lund's Nitro Labs raises $96,500 pre-seed for life-science compliance AI",
       "sources": [
         {
@@ -2605,7 +2631,7 @@
       "stage": "Seed",
       "published_at": "2026-12-03T09:30:18Z",
       "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "IndiaAI Mission-backed startup Soket AI raises USD 27 million seed round to build frontier AI",
       "sources": [
         {
@@ -2627,6 +2653,10 @@
         {
           "name": "The Tribune via Google News",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNal9NdUs2TG1wNDR3djV0UG1ISUxNeHRmWTBnSVYwZ21MaXEydkF5SzJCSm5lQUFvU1VyeFBHVG9zYjVNOC1RQ2NZUF9qd3JpVUlCclB3cXdYZG9meUFpck82czIwVW9yOFpXaXF1TEtrU3ZLX2w5elB5QzVzODRnUjJFSnB6VTZQVC1hSk1ob2c4ZkM0WDgyb2dNYndTd1ZkclBUMTQ5QWxPemFoQkFNWEtvMGpHX014X1Jjc3IwM2hZNmczMDgyUXhsbmlkQkE4LVdhN9IB2AFBVV95cUxNampybFZvOW5aejFITjZiQWJvQTljTlI5STVXWlYwODBxR0FrTC1Wb3p1MWZJZGVBQ1ZBUUFORW5CdDdnMDhyZTJuZVFrandkbGNSajl4VjFrZDdTY1B5bDdYbVlINmQ2RUVyckVoSzZNdExveEs5Y1NfSE9jY3g2VHlFMDJMMGJybWxKNlNnU2R0eW5mYWFKVGhXa3FJdU1tUkRGUEJVa0NhcjBzN0lyYzRhSWZpei1hcGl4VVZ0UHNpMWliT3FjVnpoNVFGRTU0bVhfX2NfaS0?oc=5"
+        },
+        {
+          "name": "The Week via Google News",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQjlxOW1EQVV0eVBsSHJtb05QX2trNE80UHVfWkJjMGVNU24ycEVSQWhSeWg2cEliOFdLU1MtTW9qZGZ5MERCTDk5bzFlckNFaEV5MksyRDlzU1VHUDVqT1VOYWRKbFlZVDVQOE8tZW9wMG1YdEhHZlc0N0FlZm1XUnR1M2ZHZWpoYmZ1aTZLekVXdVFFNlRINmFpX0dzaThvUkpJNHUyNm9YczdnVWJxZVlqWjh2TUpVdVF6U0k4MUNacS1ma0tmUUpqVHZ0Zm1QdjFCZXJwcUk0Yl90WFI5ekk4cGFmNzJTcVpR0gHwAUFVX3lxTE5Hbi1OU1pQbFZqblVLamdFVlQxUjkwUHU2MS0zblZoOWJyZGlhUEVsY3BqWXlhZzZUbDQ0Ump1b3ZYaWloR2puLWRKMXhIZ2VObWNnMFpKMkVycXZwT1lmME93UEdjeUZkRWhlWnAtSUhqYWp2ZTBWajBjVmZUMWN5SUQ0eU14RklMSUdTRVpzU1MzNEdzelRnenhXaE1HWUpaRnRCdHpWRTNrZkFZRmI5ZFpBX1FVRXJjUjZheTZQeEtWWUN3alJSMlgxb3UyakxQU1J4cDgyQ1ZDY1A5YzBjZlFudloxQlNFNEw1bVVPSw?oc=5"
         }
       ],
       "quality": "Headline-extracted; verify source",
@@ -2655,7 +2685,7 @@
       "stage": "Series A",
       "published_at": "2026-12-03T09:10:38Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Irish co-founded robotic cell start-up Sunrise raises $40m in Series A",
       "sources": [
         {
@@ -2731,7 +2761,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-03T08:53:47Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Cybersecurity unicorn Aikido Security raises \u20ac342 million at a \u20ac3.6 billion valuation",
       "sources": [
         {
@@ -2762,6 +2792,72 @@
       }
     },
     {
+      "id": "e7697a6145c929fc87ea",
+      "company": "FarMart",
+      "amount": 35000000,
+      "currency": "$",
+      "stage": "Series C",
+      "published_at": "2026-12-03T08:44:48Z",
+      "first_seen_at": "2026-12-03T15:53:09Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
+      "headline": "Agrifood Platform FarMart Raises $35 Mn In Series C Round",
+      "sources": [
+        {
+          "name": "Dealroom via Google News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNamc3SzdQTHVnRi1FalJPY3RGcXcySGFQV3ptaFU2bXRzbjV4Z2hNa0ZiT2d1WkVHOW9aM1AyRnJmUXV0LXpoYk1JTGF3cmNrZkp6bFYwVHl3djBpVGMyaEFlUUpwRTRQMnVXdzNXR191VUsyY193VU5HdGc1RVBpV0tVdzl4X0RwbEhiZ1NOWEJLRXhZUEVJ?oc=5"
+        },
+        {
+          "name": "BW Disrupt via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSVltYlpON0Z1d1F5SjhaRzhlTk1wSWpyUENmTGg0NnUyWERKRGRqbUVrbFhqVTd6bHpJMFVXQWxCczlpZ2hQRVVfejg0ekpDbDRXOXpFTEZHT0M2Z0VEaHNOMDAyZzRlLTdndUpGQUZwUEdzbDFLM2x3T09YMXF4WkwwYkh0Yl9zQlVZazR0WTBVRDZrN0ZTOWdUR1pSWU52WTZmajdLMnZZYm00cVAwc0RwZw?oc=5"
+        },
+        {
+          "name": "YourStory.com via Google News",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRVNCeWg2TlBrWTZ6UTl0Ym0wQVlQSmpLaklvLWFUNFpoY2d3MVEwckkyRXJ5U2hDRXZFSEFXdk4xZV95LTEyQzRXQ1VKVS1fam9aSlJWSWpMNXNTZkE1MW1oaG9yVDVSTEhsd2xYdm51WmxJVDE0Tjk5eVROdkxjcnVRZkVWSURJYzdpN05vMlk4ZEU?oc=5"
+        },
+        {
+          "name": "Tech in Asia via Google News",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVjZRNkFaSGtkLWxJNG9JQjViMDVCXzBUeXVnV05Yanh2RXREYjg0VU5ON2gyVlNTcGV0eDYxZUVtYURZSk8yR2cyaldJVXhKY29uS2ZWaFRsMGthVTNVMGFLbWZrbzhUSERJamJVZzFsZFo2dWs5eVZuMXd3enUtYU1sNVBzdw?oc=5"
+        },
+        {
+          "name": "Entrackr via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaWpqWmQ1LXBOVVFkbUpRd01XdWd0bXlKbk5CaGlIdGF5SG9kRThRVmNQOHN5VndqZnhld3hwNWx5cTVWVWRtZGxfN2xuRENFYkx2QjlNbWl3NWZBWlVWcHJEdjRpSnRMLU01bkduN1dndjFFWDVyOHR1UmN3WEZXeFp6WDJyakUydzFkdmEtd0U0SzUwMWxJbi1lSXZ5cndJV3fSAaIBQVVfeXFMTWlqalpkNS1wTlVRZG1KUXdNV3VndG15Sm5OQmhpSHRheUhvZEU4UVZjUDhzeVZ3amZ4ZXd4cDVseXE1VlVkbWRsXzdsbkRDRWJMdkI5TW1pdzVmQVpVVnByRHY0aUp0TC1NNW5HbjdXZ3YxRVg1cjh0dVJjd1hGV3haelgycmpFMncxZHZhLXdFNEs1MDFsSW4tZUl2eXJ3SVd3?oc=5"
+        },
+        {
+          "name": "BusinessLine via Google News",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUzc4SnpTUDRIUXNfZDh5UGQ4dkdFajJGUGMyZDNhQm90dV9ZVWUyRE5NUWN5cnVSYWduU25WYU5ZcFVkbjNzY2FYQmV2aDZ0VDRtdTFxVXI2dW03M3YxcEhuTnR5clBWWS1vZ1VaWWg5VTFoZEFJdWtxTnVaeDhjd19hdkoybVNUTmgtc2ZObkFyRTVUS1JEU091NHhhSzdmdVRxRlhEVFd3SkptSFFmSXVuSmpzMTgzNkZvRGgyZlU0OEFlRmI0RUkyMEl1QjlqRng4ZFJ3ekhHUdIB4AFBVV95cUxOM3BSRGQ3eWJWellPWFE1WTRCSHJuUDlUYV9vSFNCV2x3eGZ3WDRiMi1HRURVUDU2X19mY0QxMDRZNmdUVEhPTndWZElIWHpFbFlQTHRpel9XTWdPbXFteDdULXc3R19hcF9xY3NCMUZ6VXZfTW9jRXdwdWhnVm9KOElDRHA4OWJIWXpkT0sxdDR0ZzBLTmlLb05mcUdiaWRYOHhZa3UzXzlET1BqNHFVMXZmSG01OHpmVXlpelQ4OWhWQ3laZGhNR1dKZWE3b0U4aEJpY1FYcUFKMVQxby1IRw?oc=5"
+        },
+        {
+          "name": "Indian Retailer via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLTVWN1Q4OERkRmpmUll5ZXN4eGxMb3hzT0ZJY2NQU29CTUIxb0s3cW1rWElHb1JZdHltbWNXUWFGLUZJeGJ1MlkwdmtjNEtOMXFHQ0QwRmtIMkZnaDg1U1A5TW1nclpMc1lqRmpycUUxSzhjMGZtR3VoRVVfeUJmNXRLT1NmQlQ2Y1lzVkJrLUFaZW00UkxSTnVaNDJ2enM3Z1EtU3p5MWE?oc=5"
+        },
+        {
+          "name": "Bharat Fast via Google News",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT1c0SVV6dGpCTm03Q0UzWTZnbXlzbGZzV2JRSldqOVFDakxWTkRUeXhGRzJ3MzdBT3piQjJJVXJYbE1BSWdZTkpmSDB1SElUcFU1MXRScFAyWEhjX21YNENKREVBU3JORzB4bFVDRGhTWVlOV2FIa3J3b3RiWm11aEoxRi1WWG5TQWFXN0ZR?oc=5"
+        },
+        {
+          "name": "Dailyhunt via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNQ0N3djdGZVBWdE5TN3pTUjZzMGlLRURIWlg4ZjZySVN1TERyODUwSS1wUC1kRTVGSFVPTEhyNjFoRjlxVUdBSUxXZzlaQkNyNnE1MEtSYmVrNkFFRmhnYVRUNXNab3FnbWs3cGU3NzFycW4yejFNUV9ZMWQwZ245Q09IbnZERWM0NUFUdlVzaUhOcHR2cG54T1QyVHFZRmFUWGFMRkxiRzNkTHJ4bzlsVEVMeDU1dEpSWWNYVVZxTDR4NXFtdnFIZzQwM1pBeWNNSzRuNFBTNjdJMFVGSV9VcTNrZmtyakRxaV9xUzI3dGJESklhal81VmtXbDhwSEFrUFl5SHI4X2dJZTE4bmlLSm80dC1UZXc5QXN5cW01VzlrZmg5anAwNTA2bVhYMmI0MTNIOGYtcmduWm1XSUdfUEk5OFhoWE9nSWc?oc=5"
+        }
+      ],
+      "quality": "Headline-extracted; verify source",
+      "announcement": {
+        "date": "2026-12-03",
+        "status": "first_reported",
+        "checked_at": "2026-12-05T04:18:32Z",
+        "check_status": "ok",
+        "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaWpqWmQ1LXBOVVFkbUpRd01XdWd0bXlKbk5CaGlIdGF5SG9kRThRVmNQOHN5VndqZnhld3hwNWx5cTVWVWRtZGxfN2xuRENFYkx2QjlNbWl3NWZBWlVWcHJEdjRpSnRMLU01bkduN1dndjFFWDVyOHR1UmN3WEZXeFp6WDJyakUydzFkdmEtd0U0SzUwMWxJbi1lSXZ5cndJV3fSAaIBQVVfeXFMTWlqalpkNS1wTlVRZG1KUXdNV3VndG15Sm5OQmhpSHRheUhvZEU4UVZjUDhzeVZ3amZ4ZXd4cDVseXE1VlVkbWRsXzdsbkRDRWJMdkI5TW1pdzVmQVpVVnByRHY0aUp0TC1NNW5HbjdXZ3YxRVg1cjh0dVJjd1hGV3haelgycmpFMncxZHZhLXdFNEs1MDFsSW4tZUl2eXJ3SVd3?oc=5",
+        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
+      },
+      "location": {
+        "country": "India",
+        "country_code": "IN",
+        "region": "Asia-Pacific",
+        "status": "reported",
+        "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVjZRNkFaSGtkLWxJNG9JQjViMDVCXzBUeXVnV05Yanh2RXREYjg0VU5ON2gyVlNTcGV0eDYxZUVtYURZSk8yR2cyaldJVXhKY29uS2ZWaFRsMGthVTNVMGFLbWZrbzhUSERJamJVZzFsZFo2dWs5eVZuMXd3enUtYU1sNVBzdw?oc=5",
+        "note": "Company location stated in headline; not verified headquarters."
+      }
+    },
+    {
       "id": "691e29be90ffa400e7f4",
       "company": "Tiger Technology",
       "amount": 9200000,
@@ -2769,7 +2865,7 @@
       "stage": "Series A",
       "published_at": "2026-12-03T08:41:33Z",
       "first_seen_at": "2026-12-03T04:56:26Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Bulgarian Firm Tiger Technology Completed Its \u20ac9.2M Series A with a Second Closing",
       "sources": [
         {
@@ -2837,7 +2933,7 @@
       "stage": "Series C",
       "published_at": "2026-12-03T08:18:24Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Simplismart raises $42M Series C led by Peak XV at $243M valuation",
       "sources": [
         {
@@ -2937,7 +3033,7 @@
       "stage": "Seed",
       "published_at": "2026-12-03T06:31:29Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Fusion startup Anubal raises $2.69M seed, a top-decile India round",
       "sources": [
         {
@@ -2971,7 +3067,7 @@
       "stage": "Pre-seed",
       "published_at": "2026-12-03T06:18:34Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Gaming tech meets textiles as Gemell raises \u20ac1.3m pre-seed",
       "sources": [
         {
@@ -3005,7 +3101,7 @@
       "stage": "Series B",
       "published_at": "2026-12-03T06:17:25Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Jiyu Pharmaceutical raises $255M Series B, led by Vivo Capital",
       "sources": [
         {
@@ -3109,7 +3205,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-03T05:01:00Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "NeuraNova Closes $3.6 Million Oversubscribed Financing Following FDA Clearance, Accelerates Expansion of Neurotechnology Platform",
       "sources": [
         {
@@ -3143,7 +3239,7 @@
       "stage": "Pre-seed",
       "published_at": "2026-12-03T01:23:28Z",
       "first_seen_at": "2026-12-04T05:54:12Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Zimbabwe's Procode raises $30K pre-seed to tokenise VFEX assets",
       "sources": [
         {
@@ -3177,7 +3273,7 @@
       "stage": "Pre-seed",
       "published_at": "2026-12-02T22:12:51Z",
       "first_seen_at": "2026-12-03T04:56:26Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "ReachAble raises $700K pre-seed for modular accessibility system",
       "sources": [
         {
@@ -3211,7 +3307,7 @@
       "stage": "Seed",
       "published_at": "2026-12-02T22:04:55Z",
       "first_seen_at": "2026-12-01T03:51:36Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Derive Secures $2.7M Seed Funding to Automate Multi-Entity Spend Management",
       "sources": [
         {
@@ -3327,7 +3423,7 @@
       "stage": "Seed",
       "published_at": "2026-12-02T17:35:50Z",
       "first_seen_at": "2026-12-03T04:56:26Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Jeff Dean-led AI startup Discovery Loop raises $1.2 billion in seed round",
       "sources": [
         {
@@ -3405,7 +3501,7 @@
       "stage": "Seed",
       "published_at": "2026-12-02T17:20:04Z",
       "first_seen_at": "2026-12-03T04:56:26Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Jeff Dean's Discovery Loop raises a $1.2 billion seed round",
       "sources": [
         {
@@ -3433,7 +3529,7 @@
       "announcement": {
         "date": "2026-12-02",
         "status": "first_reported",
-        "checked_at": "2026-12-05T22:16:33Z",
+        "checked_at": "2026-12-06T03:16:43Z",
         "check_status": "ok",
         "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZDVaa0Raa2Nwa293VHdfYUstaGdfdm1VV0ZXNDlLaURIUWpISEF1bDFDZy0zSXZ6ZHN1M1dvU00zLUQ5VTBUTmNTQVlQWVJqUTlyS3dTZTdndkx1MEhFcGtMZElXZllRRVdoaWpLMU9HZ2laLUNiYk1UTVpkMjlHcjZJeWF1aE5fd1UwQmFmZFNHSTlfei1zVy1uOFJWZ2M?oc=5",
         "note": "Earliest matching indexed report found; not a verified announcement or closing date."
@@ -3455,7 +3551,7 @@
       "stage": "Seed",
       "published_at": "2026-12-02T17:12:45Z",
       "first_seen_at": "2026-12-03T04:56:26Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "OS Benefits Raises $3.3M in Seed Funding",
       "sources": [
         {
@@ -3489,7 +3585,7 @@
       "stage": "Series A",
       "published_at": "2026-12-02T17:01:41Z",
       "first_seen_at": "2026-12-03T04:56:26Z",
-      "last_seen_at": "2026-12-04T14:44:45Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Agentic Web Lab Ora Raises $75M Across Seed and Series A",
       "sources": [
         {
@@ -3523,11 +3619,11 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-02T16:21:03Z",
       "first_seen_at": "2026-12-04T05:54:12Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Ex-Google AI Scientist Jeff Dean Raises $1.2 Billion for Startup",
       "sources": [
         {
-          "name": "Bloomberg via Google News",
+          "name": "Bloomberg.com via Google News",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRmFoMzZnOE0zSXQxQzVEUk1qcEc5NXhOTWFleV9QNEFkdlpJZVBaMDJhbEdQWF9qSnE5V2FJSTFUa0dkZnFQUEV5dDNVRUtXXzJ2QjBRMkhrNEdqeVk2VC1JUWRVbVRXNFoxTFFoaGhEcTQtZVlzMkZKeEVNU2liQmlQQl81TW5saU83ZUdxc1FjdDZNLThIb0I1bjM3SXJ3aUlMY2VKV1BoYm1wa0E?oc=5"
         }
       ],
@@ -3621,7 +3717,7 @@
       "stage": "Series B",
       "published_at": "2026-12-02T14:46:38Z",
       "first_seen_at": "2026-12-03T04:56:26Z",
-      "last_seen_at": "2026-12-05T04:18:32Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Defendify Raises $8 Million Series B to Expand Cybersecurity Platform",
       "sources": [
         {
@@ -3655,7 +3751,7 @@
       "stage": "Seed",
       "published_at": "2026-12-02T14:39:28Z",
       "first_seen_at": "2026-12-03T04:56:26Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Ocean Atomics raises $75M seed round to put nuclear reactors on ships",
       "sources": [
         {
@@ -3689,7 +3785,7 @@
       "stage": "Pre-seed",
       "published_at": "2026-12-02T14:38:21Z",
       "first_seen_at": "2026-12-03T04:56:26Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Chile's Puente OS raises $200K pre-seed to connect enterprise systems",
       "sources": [
         {
@@ -3789,7 +3885,7 @@
       "stage": "Series A",
       "published_at": "2026-12-02T14:18:04Z",
       "first_seen_at": "2026-12-03T04:56:26Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Ora Raises $75M Across Seed and Series A to Build an Agent-Ready Web",
       "sources": [
         {
@@ -3823,7 +3919,7 @@
       "stage": "Series D",
       "published_at": "2026-12-02T14:06:04Z",
       "first_seen_at": "2026-12-03T04:56:26Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Boxlight Closes Second Tranche of Series D Financing, Completing $7.5 Million Preferred Equity Raise",
       "sources": [
         {
@@ -3899,7 +3995,7 @@
       "stage": "Series A",
       "published_at": "2026-12-02T14:00:00Z",
       "first_seen_at": "2026-12-03T04:56:26Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Legion Health Raises $17 Million Series A, Announces Utah Pilot for AI-Assisted Psychiatric Prescription Renewals",
       "sources": [
         {
@@ -4011,7 +4107,7 @@
       "stage": "Series D",
       "published_at": "2026-12-02T13:44:34Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "nPhase Raises $30 Million in Series D Round",
       "sources": [
         {
@@ -4045,12 +4141,16 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-02T13:20:06Z",
       "first_seen_at": "2026-12-03T04:56:26Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Secret Alchemist Raises $6 Million in Funding Round Led by Unilever Ventures and DSG Consumer Partners",
       "sources": [
         {
           "name": "Indian Startup Times via Google News",
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNd2ctLTRmUmpjc2xWYzRsN2l0ZENGUTRHMkRWWTExRTFKU0dqaV9DYV80aXE2UTg2NjNhODZaeE82YmEySk5EcGYzX3BWOEd4T1Y0TWFEaWZockRtVndMeTFFNTVFRXpKa2R4X1RhWjl4OWhzTmpQX1M5dTZzUDhGQWpRelJTM2VjaGd6c2k1SGFCNDFkZXpSM0wtXzZUZHc2TnAxenZKaFc1dDZSTVJUNWZwc2NjT1lDY0Q5NGVlek16VFJPQU9TTWVDUndyeXNjenlvR2treVBmdw?oc=5"
+        },
+        {
+          "name": "Entrackr via Google News",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMEpkaFhhTnc3b3g2TC0tbkFFcUZBQ29oblNydi01Tmx6UkpCbWpGVnFzdmt4VDVZV0JRaXNCeFI1MDRyZVFiTTdpMlFLdjJON3VXV0QwRXNXZjRnOVh4N1g1czdITkJGenBmLWZmMGc3NFNWVTdRQzlHbVBwdXB0Q3Z2X2UtZFJWOU1pNVk5RVE5S2Vv0gGUAUFVX3lxTFAwSmRoWGFOdzdveDZMLS1uQUVxRkFDb2huU3J2LTVObHpSSkJtakZWcXN2a3hUNVlXQlFpc0J4UjUwNHJlUWJNN2kyUUt2Mk43dVdXRDBFc1dmNGc5WHg3WDVzN0hOQkZ6cGYtZmYwZzc0U1ZVN1FDOUdtUHB1cHRDdnZfZS1kUlY5TWk1WTlFUTlLZW8?oc=5"
         }
       ],
       "quality": "Headline-extracted; verify source",
@@ -4079,7 +4179,7 @@
       "stage": "Series B",
       "published_at": "2026-12-02T13:07:00Z",
       "first_seen_at": "2026-12-03T04:56:26Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Relief Cardiovascular Announces Oversubscribed $62M Series B Financing to Expand Clinical Program for Device-Based Decongestion Therapy in Heart Failure",
       "sources": [
         {
@@ -4155,7 +4255,7 @@
       "stage": "Pre-seed",
       "published_at": "2026-12-02T13:00:00Z",
       "first_seen_at": "2026-12-03T04:56:26Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Blunom Raises $2M Pre-Seed to Help Enterprises Take Back Control of AI",
       "sources": [
         {
@@ -4190,48 +4290,6 @@
       }
     },
     {
-      "id": "1f49dfbfbbaf85d43d2c",
-      "company": "GovAI",
-      "amount": 10000000,
-      "currency": "$",
-      "stage": "Series A",
-      "published_at": "2026-12-02T12:45:34Z",
-      "first_seen_at": "2026-12-03T04:56:26Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
-      "headline": "GovAI raises $10M Series A to put AI agents inside city halls",
-      "sources": [
-        {
-          "name": "FinSMEs via Google News",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAtVDduNk5iN19ralg0WUxPSVktT3g3TzBhMnkzemd4RnRkS3EzMWFxZ2RlNFVORDNGWndWdURidVdWcjB5d2pyWU9TSEdsdFMwTWJvUjNnQ3Zia0dfRm00N01PNEcwQnVHVGxHOERBa2ZHd05MWnVzMzlLbGdFZw?oc=5"
-        },
-        {
-          "name": "Unite.AI via Google News",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVHpYLWdpczBpRExqdmFLOG1rUE50OGFGem42dUlHc2I1OFRhZXBENElVQ3ZhUnN5Uk9SUnNETUZ5YzVYM1FQYU04dDR2bHBWSUZrbzJGNHlHRFZCNFNjblgxcmFrZG1sTzVzeXFFVTd5X29GX2FaMERZM3IyRTZQN0VoOUp4YUhwbFVvcUJIRWlZYUpvZ3c?oc=5"
-        },
-        {
-          "name": "Dealroom via Google News",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbHQ5c0dlYXplYVdfb1JUMklrWWZBRUtQYlJ5SmVrN1ZBM0pxVk1EcGRDdDk2bkRsdENEeG9fMVUxRXZpMXg3SFpPeFVJeVJKSkZYU2dpYmUyUWc4M0VYOGxJT0tmTVZvcFppWHB5bkdNc2t3eFNEMm5INThkS1NmcnZ3ZlpuQnN5TDBmYkk4MHNZaF9iZjFRQmln?oc=5"
-        }
-      ],
-      "quality": "Headline-extracted; verify source",
-      "announcement": {
-        "date": "2026-12-02",
-        "status": "first_reported",
-        "checked_at": "2026-12-03T04:56:26Z",
-        "check_status": "ok",
-        "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVHpYLWdpczBpRExqdmFLOG1rUE50OGFGem42dUlHc2I1OFRhZXBENElVQ3ZhUnN5Uk9SUnNETUZ5YzVYM1FQYU04dDR2bHBWSUZrbzJGNHlHRFZCNFNjblgxcmFrZG1sTzVzeXFFVTd5X29GX2FaMERZM3IyRTZQN0VoOUp4YUhwbFVvcUJIRWlZYUpvZ3c?oc=5",
-        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
-      },
-      "location": {
-        "country": null,
-        "country_code": null,
-        "region": null,
-        "status": "unknown",
-        "source_url": null,
-        "note": ""
-      }
-    },
-    {
       "id": "43e26e3fc43205aaa215",
       "company": "Saudi Arabia\u2019s Nitx",
       "amount": 4000000,
@@ -4239,7 +4297,7 @@
       "stage": "Seed",
       "published_at": "2026-12-02T12:45:15Z",
       "first_seen_at": "2026-12-03T04:56:26Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Saudi Arabia\u2019s Nitx secures $4 million seed round",
       "sources": [
         {
@@ -4273,7 +4331,7 @@
       "stage": "Series C",
       "published_at": "2026-12-02T12:36:02Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Alterome Therapeutics Raises $140 Million in Series C",
       "sources": [
         {
@@ -4311,7 +4369,7 @@
       "stage": "Series C",
       "published_at": "2026-12-02T12:29:29Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Alterome raises $140M Series C to push KRAS cancer drug forward",
       "sources": [
         {
@@ -4338,6 +4396,48 @@
       }
     },
     {
+      "id": "1f49dfbfbbaf85d43d2c",
+      "company": "GovAI",
+      "amount": 10000000,
+      "currency": "$",
+      "stage": "Series A",
+      "published_at": "2026-12-02T12:22:01Z",
+      "first_seen_at": "2026-12-03T04:56:26Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
+      "headline": "GovAI Raises $10M Series A and Launches AI Agents for Local Government",
+      "sources": [
+        {
+          "name": "FinSMEs via Google News",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAtVDduNk5iN19ralg0WUxPSVktT3g3TzBhMnkzemd4RnRkS3EzMWFxZ2RlNFVORDNGWndWdURidVdWcjB5d2pyWU9TSEdsdFMwTWJvUjNnQ3Zia0dfRm00N01PNEcwQnVHVGxHOERBa2ZHd05MWnVzMzlLbGdFZw?oc=5"
+        },
+        {
+          "name": "Unite.AI via Google News",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVHpYLWdpczBpRExqdmFLOG1rUE50OGFGem42dUlHc2I1OFRhZXBENElVQ3ZhUnN5Uk9SUnNETUZ5YzVYM1FQYU04dDR2bHBWSUZrbzJGNHlHRFZCNFNjblgxcmFrZG1sTzVzeXFFVTd5X29GX2FaMERZM3IyRTZQN0VoOUp4YUhwbFVvcUJIRWlZYUpvZ3c?oc=5"
+        },
+        {
+          "name": "Dealroom via Google News",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbHQ5c0dlYXplYVdfb1JUMklrWWZBRUtQYlJ5SmVrN1ZBM0pxVk1EcGRDdDk2bkRsdENEeG9fMVUxRXZpMXg3SFpPeFVJeVJKSkZYU2dpYmUyUWc4M0VYOGxJT0tmTVZvcFppWHB5bkdNc2t3eFNEMm5INThkS1NmcnZ3ZlpuQnN5TDBmYkk4MHNZaF9iZjFRQmln?oc=5"
+        }
+      ],
+      "quality": "Headline-extracted; verify source",
+      "announcement": {
+        "date": "2026-12-02",
+        "status": "first_reported",
+        "checked_at": "2026-12-03T04:56:26Z",
+        "check_status": "ok",
+        "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVHpYLWdpczBpRExqdmFLOG1rUE50OGFGem42dUlHc2I1OFRhZXBENElVQ3ZhUnN5Uk9SUnNETUZ5YzVYM1FQYU04dDR2bHBWSUZrbzJGNHlHRFZCNFNjblgxcmFrZG1sTzVzeXFFVTd5X29GX2FaMERZM3IyRTZQN0VoOUp4YUhwbFVvcUJIRWlZYUpvZ3c?oc=5",
+        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
+      },
+      "location": {
+        "country": null,
+        "country_code": null,
+        "region": null,
+        "status": "unknown",
+        "source_url": null,
+        "note": ""
+      }
+    },
+    {
       "id": "e47c87d8e955e04760f2",
       "company": "CatalYm",
       "amount": 140800000,
@@ -4345,7 +4445,7 @@
       "stage": "Series E",
       "published_at": "2026-12-02T12:00:00Z",
       "first_seen_at": "2026-12-03T04:56:26Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "CatalYm Raises \u20ac140.8 Million in Series E Financing to Advance Visugromab\u2019s Late-Stage Clinical Development in Solid Tumors and Cancer-associated Cachexia",
       "sources": [
         {
@@ -4505,7 +4605,7 @@
       "stage": "Seed",
       "published_at": "2026-12-02T11:28:41Z",
       "first_seen_at": "2026-12-01T06:49:08Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Travel startup Away AI raises $1.1 million in seed round led by IndiaQuotient",
       "sources": [
         {
@@ -4527,6 +4627,10 @@
         {
           "name": "The Economic Times via Google News",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcFoxT0ZJLUVJYmRyLTYxNk5FWnRwYklFenI5anlEdG1ES2ZSamxSRUxaVUVEaW9YWDRaeVYzUTUxb2lrd1RBM0FEbFZNS19CSU5qUHU5T2l2YlRRZjZaVnRBZ28yNS1CcU5Cbm5CRk1jXzRudDExdjc1T1ZOSlJLQkJueWxxSnotR1RDLUJUMmthTGdGQ05rV0NKMk1TRHBuQktRRzVHNDByQ2RaQU9jdkREOXhBTEdSMnlxNkdUOFN0T2VUejdHV1lWZkFOTDVNcWFSRU51M2RiSkk?oc=5"
+        },
+        {
+          "name": "PhocusWire via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYm1Ub09CRUxHQXBSTl9FU1QwaDdMXzNZa3NjTU9wQU10VE5RTFp0U0JuNnIzOGFXanJTaEVRZFUzcERDeE9GWWMwdV95eFlhUmtod0pSbFMwVUlOcm96Sk1XQ0drNHV5WEtBdHIxUWYxc0pncV9KbnE5N1NWTW1Vd0R2V0hwSjJtbEp3?oc=5"
         }
       ],
       "quality": "Headline-extracted; verify source",
@@ -4555,7 +4659,7 @@
       "stage": "Series A",
       "published_at": "2026-12-02T11:21:38Z",
       "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Pure Raises $12.5M Series A Led by Andreessen Horowitz to Modernize Precious Metals Trading",
       "sources": [
         {
@@ -4601,7 +4705,7 @@
       "stage": "Pre-seed",
       "published_at": "2026-12-02T10:52:57Z",
       "first_seen_at": "2026-12-02T11:48:33Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Sones raises \u20ac921,000 pre-Seed for a personal AI agent that acts for you",
       "sources": [
         {
@@ -4755,8 +4859,12 @@
       ],
       "quality": "Headline-extracted; verify source",
       "announcement": {
-        "date": null,
-        "status": "unverified"
+        "date": "2026-12-01",
+        "status": "first_reported",
+        "checked_at": "2026-12-06T03:16:43Z",
+        "check_status": "ok",
+        "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSDJHay1rQ3ZPQWtRS1M1aGYtYUF4TzBqOTVzNFBIRGtDTU1yQlkyTWY4Vm9NZHNLMnZCVVdrZXlfZy1QQzU3WmFCODhKcXpNSGpnc2xxTFVrZEhQRTVJdE5TaGdVdTIxaVlmeUtCZGd6NnVWRUc0Z0Q5Sm10RWlKWU5PWU9xQ18zNk5xdGJSVkRKd0FqTXc?oc=5",
+        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
       },
       "location": {
         "country": null,
@@ -4775,7 +4883,7 @@
       "stage": "Pre-seed",
       "published_at": "2026-12-02T09:50:43Z",
       "first_seen_at": "2026-12-02T11:48:33Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "SOSEI launches AI site rebuilder, raises \u20ac800K pre-seed",
       "sources": [
         {
@@ -4809,7 +4917,7 @@
       "stage": "Series B",
       "published_at": "2026-12-02T09:25:05Z",
       "first_seen_at": "2026-12-02T11:48:33Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Gurugram-based Baaz raises $5 million in funding from BIG Capital, Rapido's Aravind Sanka",
       "sources": [
         {
@@ -4863,7 +4971,7 @@
       "stage": "Pre-seed",
       "published_at": "2026-12-02T09:07:52Z",
       "first_seen_at": "2026-12-02T11:48:33Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Caelus Space Raises $3M Pre-Seed to Predict Infrastructure Failures with Satellite AI",
       "sources": [
         {
@@ -4931,7 +5039,7 @@
       "stage": "Seed",
       "published_at": "2026-12-02T09:00:20Z",
       "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Quantized Technologies Raises US$5.5M in Seed Funding",
       "sources": [
         {
@@ -4949,8 +5057,12 @@
       ],
       "quality": "Headline-extracted; verify source",
       "announcement": {
-        "date": null,
-        "status": "unverified"
+        "date": "2026-12-02",
+        "status": "first_reported",
+        "checked_at": "2026-12-06T03:16:43Z",
+        "check_status": "ok",
+        "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQlNWSW5TX1FGLUNydW1BMkZLNmxUYmtWLVVkNFJsd29Sd1VwazBpQkV3b3h5TDk1YjVPUC1rN1hzRUl3cnppLWlBRHBETmF1LWY4a3VRaVFjRUp0enpGR0R1SWFKaXJ2VkVNUTRIdk1vbzI0cVZFTlJWYlJpY3FkMGgtSlc2SWdxcHVlRnZiaktKeWs?oc=5",
+        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
       },
       "location": {
         "country": null,
@@ -4979,8 +5091,12 @@
       ],
       "quality": "Headline-extracted; verify source",
       "announcement": {
-        "date": null,
-        "status": "unverified"
+        "date": "2026-12-02",
+        "status": "first_reported",
+        "checked_at": "2026-12-06T03:16:43Z",
+        "check_status": "ok",
+        "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObzBwdVBjWG9PQlFnVnVFRGV5S3VUYm1wWldHSm9ZQWRJdktPbmlZS1pSZEVWVU0xZ0pxcnFtUjRfVzhtUHQ1QjA4QXFPY2cxTi1uTGxGRWpCYkkxVmdvZV9CaXI2d2Z1VTVwajhWQlpkYXlMYkFyc2t1UFEtcHlpTEdqVHlvMEllYUZtTXZ1U1BNXzRSLVBhLXZTYW5TUDI2eFJ4dkQtWG5mUQ?oc=5",
+        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
       },
       "location": {
         "country": null,
@@ -5043,8 +5159,12 @@
       ],
       "quality": "Headline-extracted; verify source",
       "announcement": {
-        "date": null,
-        "status": "unverified"
+        "date": "2026-12-02",
+        "status": "first_reported",
+        "checked_at": "2026-12-06T03:16:43Z",
+        "check_status": "ok",
+        "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONVVPaXFVS1dyQmJ2NktPb0I0QVNTekpiWlU5bVZ1Z0JXVjVPWFdRTjY1cjFJRjRVLXotbF9RUHdiMFhaYlBfZmZDWU5FQy1iVGRzaEJ0cURYRWVVWThiSlU3Q0ZTSE1sVFJ3VTBPbW54MUYtM1lrSktMQ1NqMk5PVmo1QUVPX2VKRGhBZjFFNjQ4U0pHaU5PODFsMXZLQUk?oc=5",
+        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
       },
       "location": {
         "country": null,
@@ -5077,8 +5197,12 @@
       ],
       "quality": "Headline-extracted; verify source",
       "announcement": {
-        "date": null,
-        "status": "unverified"
+        "date": "2026-12-01",
+        "status": "first_reported",
+        "checked_at": "2026-12-06T03:16:43Z",
+        "check_status": "ok",
+        "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT1RySFZmQ3BzSEUxa3NzOXQwYS00MG04UTR6TXQyQ0VjTWpJZ21ONDJjSXduR2tiOXlNdnJTNlJZb0hMd3d4c2lwekFCSmlUNlVIQ2NPTURVcnhuNlNyblBwcVJrdUt1R0xOMkloVHo0V2lCamQyZDFVZzF0NTNvX2RaTFprdXhuTnR1Q2RUU2U5OEU2d1E?oc=5",
+        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
       },
       "location": {
         "country": null,
@@ -5097,7 +5221,7 @@
       "stage": "Series A",
       "published_at": "2026-12-02T07:46:14Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Thermosphr raises \u20ac9M Series A for AI building energy control",
       "sources": [
         {
@@ -5107,8 +5231,12 @@
       ],
       "quality": "Headline-extracted; verify source",
       "announcement": {
-        "date": null,
-        "status": "unverified"
+        "date": "2026-12-02",
+        "status": "first_reported",
+        "checked_at": "2026-12-06T03:16:43Z",
+        "check_status": "ok",
+        "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSjduWkh2RnRTbUx2dlVhR2Q1ai1KeHJXWGRVejhqUkcxT2JRZVRSTnNzSHpRLVNaSGZLYWFfMDd0Zmg5T19qTm0waTl3Y19nWTUyRkhsclJpT1dReTF6ZHpuQm1wWnNJMnl3blZna3FvZ1R5bjJuUVp6SkZybGpwWGxpUkZLYTBEYjI4eU9DdG5YVEVDWU80dW5B?oc=5",
+        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
       },
       "location": {
         "country": null,
@@ -5165,7 +5293,7 @@
       "stage": "Pre-seed",
       "published_at": "2026-12-02T06:21:54Z",
       "first_seen_at": "2026-12-02T11:48:33Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "VedaNova raises $200K in pre-seed round at $3 Mn valuation",
       "sources": [
         {
@@ -5211,7 +5339,7 @@
       "stage": "Series B",
       "published_at": "2026-12-02T06:05:47Z",
       "first_seen_at": "2026-12-02T11:48:33Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Australia: Remedy Robotics raises $62 million Series B",
       "sources": [
         {
@@ -5221,8 +5349,12 @@
       ],
       "quality": "Headline-extracted; verify source",
       "announcement": {
-        "date": null,
-        "status": "unverified"
+        "date": "2026-12-02",
+        "status": "first_reported",
+        "checked_at": "2026-12-06T03:16:43Z",
+        "check_status": "ok",
+        "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZFg1RE92c29vbGJLa2tKd0loNlNDU0tMYjlRaTJKNzYzT3VRUno4NXVLaUhtOS10RWo5SFFjV2dia0t3WUxNM0FPRUd0ZzloY1VhVm1XZXptU0R6cm5aOHJFVGYwbFVhRnJXbTdvUlNHMkhKRGpSSkg2aENJWW1JWmJ3VjBlTW05WTBHRFMtWUJBUQ?oc=5",
+        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
       },
       "location": {
         "country": null,
@@ -5241,7 +5373,7 @@
       "stage": "Series B",
       "published_at": "2026-12-02T06:00:59Z",
       "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Nigerian on-demand delivery startup Chowdeck raises $21m Series B round",
       "sources": [
         {
@@ -5275,12 +5407,20 @@
         {
           "name": "- Disrupt Africa via Google News",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT3BzNF9EN19NbG1LZnZWNEpXYXR2aVVlT0FrU0JFMC1ZdEUyRndQUjlUb1NQVjdvU2U1Mmw1RnIwN2VudXZkN1NyenVZbjE3X0NmalRncXdycjJQdVhpc0kxMmthWEFqQnRyYVNOUVVpdGZGMWhuV1k0OERxa2FBT0lGY3dxc0JsZGEybDhFTzlUOHRNLUJDVTBSWW1iT2p2enN5M0tZOTFxOEwz?oc=5"
+        },
+        {
+          "name": "Dealroom via Google News",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTUk3dVhpMVlOd1FxOEc0S2t3NHdNb1A1RmtfR01QbVFIMHBjUGZRel8tX1ZHVVg3Q3MxUk9TWmZJUXdGaGQtTlpvYjl4aUh4QWFLRHZ1VWhwSVk4eHRHaVVBQlllbm5ITVVWUFlSNVZ4alJqalBiajJ0ZUJlcW1Jdlp6aUdnNmUzeUlYX3R1dWF6ZWc?oc=5"
         }
       ],
       "quality": "Headline-extracted; verify source",
       "announcement": {
-        "date": null,
-        "status": "unverified"
+        "date": "2026-12-01",
+        "status": "first_reported",
+        "checked_at": "2026-12-06T03:16:43Z",
+        "check_status": "ok",
+        "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLUhJTjYyNC1YeHl1UFVNaFBfallUd24yVXJVanBjSEhrM1ZYX2dMT0pSSF9yM1pJdWFkSERmN1Q3OTVlM29YZm5PQ3FsZ1B1d1pndXhPcEpnbjd0WGxFM0RQNS1uWjQ3b1RHWFZpMUx4cEowd2F3UWtoVGxpbHc5SXBB?oc=5",
+        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
       },
       "location": {
         "country": null,
@@ -5299,7 +5439,7 @@
       "stage": "Seed",
       "published_at": "2026-12-02T05:01:50Z",
       "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Avra raises $6M seed round led by NXTP",
       "sources": [
         {
@@ -5309,8 +5449,12 @@
       ],
       "quality": "Headline-extracted; verify source",
       "announcement": {
-        "date": null,
-        "status": "unverified"
+        "date": "2026-12-02",
+        "status": "first_reported",
+        "checked_at": "2026-12-06T03:16:43Z",
+        "check_status": "ok",
+        "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93QkdoQktOSFdOT0lDYUZEaEJhd1g5dzQtVnZQOW85X01oQlVCOEFBR2ozQ2JINDdxY3FIWC1oRW12X01ZanRMZ2cxblB4cFpvMTRlME1GcmxFR2lOVHFrMEN5cXhaZFdDdWVJStIBckFVX3lxTE95S0tpOW1LVmJRckM2VlhpUzR5eXpUTDZvN1N1V3Zvb0tLVUl0T1hOOWw2X1JlX0tDRHFwYTVtOFRLN3ZRVVpiMlRqV1Fza2ZfVC1SajBNWWFUX0Itb1g4TEc3UlRvS0ItdzV2cXk0OGxNZw?oc=5",
+        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
       },
       "location": {
         "country": null,
@@ -5348,7 +5492,9 @@
       "quality": "Headline-extracted; verify source",
       "announcement": {
         "date": null,
-        "status": "unverified"
+        "status": "unverified",
+        "checked_at": "2026-12-06T03:16:43Z",
+        "check_status": "no_match"
       },
       "location": {
         "country": null,
@@ -5427,7 +5573,7 @@
       "stage": "Series C",
       "published_at": "2026-12-01T21:44:00Z",
       "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Vantis Vascular Closes $20 Million Series C Financing",
       "sources": [
         {
@@ -5481,12 +5627,94 @@
       "stage": "Pre-Series C",
       "published_at": "2026-12-01T21:34:32Z",
       "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Egypt\u2019s Trella Raises USD 22 M Pre-Series C To Expand Logistics Network",
       "sources": [
         {
           "name": "WeeTracker via Google News",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRmpZR18xbjhwekFtYkNrR0VqcjJQaU9SY1FnYlJjYWdOTkpVRjU0Zk5EX3VJdTZVZmhtd2dFMnpJTFJGaFMzZjd2LUlvZUJiRzQ2WEdqTlhta21Qd2F1OENhLWdYeWsyNUgtekh6QlBZVTZlMzVzNldYTW1JMTJRS2d1OVY?oc=5"
+        }
+      ],
+      "quality": "Headline-extracted; verify source",
+      "announcement": {
+        "date": null,
+        "status": "unverified"
+      },
+      "location": {
+        "country": null,
+        "country_code": null,
+        "region": null,
+        "status": "unknown",
+        "source_url": null,
+        "note": ""
+      }
+    },
+    {
+      "id": "9028d7dd767097b5864e",
+      "company": "Kernel",
+      "amount": 60000000,
+      "currency": "$",
+      "stage": "Series B",
+      "published_at": "2026-12-01T21:15:51Z",
+      "first_seen_at": "2026-12-02T04:23:39Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
+      "headline": "AI browser startup Kernel raises $60 million to build cloud browsers for agents",
+      "sources": [
+        {
+          "name": "Tech Funding News",
+          "url": "https://techfundingnews.com/kernel-raises-60m-at-600m-valuation-can-it-become-the-browser-layer-for-ai-agents/"
+        },
+        {
+          "name": "news.lavx.hu via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU0lscV9XemczZ1lxVlZHWEswOXBuc2xVMVZ3c2tGZTFjSWE5NXFXNFdYQzZMVHJhQjF0LTZKNlZNQzE3bFUtSlFzTGV1WjNxVl94NzJFR2hHSU0wQTFmWXpnSUlpa0sxdEdYazMyRmVaZFJVdVlja2VLNHhVR285SHBlLVVDcjlmRTd0RlZMM1NZcFlfakpUT3FmUDdXd3BObzFZQV9kNnlPbFk?oc=5"
+        },
+        {
+          "name": "AFP.com via Google News",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNnhWY3EtSXN1TGZMWWdvaEgxMTJTbV9NTjdpUExDZDRrbUk3NTRNMUw5bjhacTZUR0tqa3BrcG14cjl3c1lIaUVTWmZoSksyMjFuemtNQ2plYW1BdVZmUVdfSmROQ3dNOFpJc0FEMDJ1dldjUjlGTml6SXJFVXpmcUYxQ2NYSmpEak5Fci1SNWRLMGJ6alhQaTZESFRTNFZzLWZIRFhQMkdWSGZ4bC0yejJkM0ViUQ?oc=5"
+        },
+        {
+          "name": "Unite.AI via Google News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVVdoc3I1RWdlTU9Tak5kZ2d3bmo1a3ZDS3VvbV9zdW5ZV3RDbk02ZDAwczFaVkozeXNWeUlvSUJfOTNtdUVZR2RzdElkNDNZc2NnTjVUaXhhUk1yT3QtRDVaWEJKQUdTTDR4dzU5M2Vta2FERFBXa0pyYkxBOFVEYTA2OVRsaHZ2SFNCTDc0RnI2Tm92azNneXd3Zw?oc=5"
+        },
+        {
+          "name": "citybiz via Google News",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd2JNRUNkWDltbWdVUER4Vm1UVF9ZVTFaX1BiTUVrdmJuVmlMQjdFT3hTenlXelBnb3BZbkV6eEYwY0ZHbzVUbWFYQzlmMUlSam5FR043cDZnMzAtWHZQZFROWkVoZXhPLXhFV2RlLVdfR1VGdkNBRmxBVWJqSzU0UGItYzgzN2owNTcwb0JWbi1LMTBLLW92aE43T2F4LXV3QWZLRTFoRzQxNHRZ?oc=5"
+        },
+        {
+          "name": "The Next Web via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRmYyV2JxTG02cGtrTDZObmdyOWd2dExTSEl3eEp6Tl9ZV2VKN3RCdC1IMkVLb3JpWXR0UVpDVGNEY3U0eWFkNlNKUkI0VENEV29haHpFSFJDVnVIRzNIWjZDZjExQXhRX0VRcWw2YWFOOEhSOGlVSW9FbExWVzlCM2VB?oc=5"
+        },
+        {
+          "name": "Securities.io via Google News",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMmt3STIwN0NLT1dVNlNMVndQOEZyY1BHLW1mSHdUWnR0SHNDOGktdy1mbFpfb1AwRXNpQVlkVUdiSTRvbGJXWGM1TFJ2aFQ4ckoxYU9PMUkwdWp6SkJQM080YVpWb200NGo4Rklwel9Gc1dKOS12X3VnZEZzSDBiMmFNTE1wS1NnM2M3TUNUOA?oc=5"
+        },
+        {
+          "name": "thecanadianpressnews.ca via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOYUFXS3NLTVg1Qk51b1l4SENQSnRTajNRMDFaTzlMUDNONVJNeEExNGRIZE9uZVZoQnh4SGNKWnZDcFJ0bnUzdEk2cWVad1pIVmpnaW9jS2t6MTRjM3lLTHlEc084eHp3YTBleXNES3RfaEV5WXc0R0lCc01fWmwwSGRCVjl5VHhuQzNCMXV3MHRWajdRVHA3OU55SVdaQTZQVzN1dklaY2tNV2w2Y2FtT1FlYTVJQlFRdEVjRE43elRCcTJTeGl4QXBrM1dYc09GaHBJdGRkaV96SmRVcF9OMWNLREFEUy1ZWEZwNlJEQnJybmxGYlZZa1dZa0FRMU16QU0wNm5YWUUwQUtsR2VSSzFJXy1EbzZGbXk3ZlRrQURFNFotcnVmVg?oc=5"
+        },
+        {
+          "name": "Business Wire via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPVXlzd2ZjdVRFOFFzSTBKOUgyME9IQzhCQ0pRTHVPX1lnU0lMSE9OcVlkcnlZN2RSWkhHNEdhN21vakJMcVM5UmMtbUh0czNuenpUcWR4WWM5UWJEb2tSUzJnYlJFeGVRSEI2N0hHVHNXQlFsWnZPM0pZUFA5WEp5c0w1M3h4RV9kel9CMlJCNFJSa3hJQTNPRlU3T0RmZ1RiS1hwVFB5Z09SMEh2czd0ZHpJNFBZTFJlWWhxMk82ZFpWakhxdW9Ld2JYNFpZcW1jWDRHWTI1WXktSEJBTHBMT1lTbVJEZzhCRVIyNWk5Zm1TLXdRbGhNMTRyRU9EbWFROEFlRkdEQnE?oc=5"
+        },
+        {
+          "name": "citybiz via Google News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVTNFSXB4cWpQWTNpemRLTWpOd2hocDZuMXFuaFMzaENWWkludFJHSlJUTTB1ZWNBTTRFZFpRSEFsQTNsdF85ZzNNT09tTnNEMFFOLUNNajQ2UkhmUnRXUU9XN2IyRmljSGQ3S1lVZUk5SkhZR0tpWjYzX3AyNnFIMncxWVdtVmhwazZ4Rm82S1F2dVNOa3pieEpZcVBWdw?oc=5"
+        },
+        {
+          "name": "Business Wire via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQV3FmOE40WWNXLU1RbUVtNHdPRlBVajdTd01la1NNRzNEMmdLcF9pOHNlb1Y1YWZYVFZobnFhZVJST2QwdVRreHkxdE9HeXJ5cURqeE9ESUtFbVlzSWJrZ21qdVdhNGx5dU1SbkRUNFhUT0ZfeHJpc1hhaTdiSDVHS2NQbU9BZkNPQ2djV0FqbEd3dXhqeDZndng4SE9JajY1ZV9aYTVpaUh4SklkUXdGb0JDMmFRMi1SUHFZNVhWenBRZTFMTHFvSjNnMHR3bGpoMmxFRjBEbDhibGVKVk9HZlZGX2UxZWVBcENGOHhaY2lvY003OHZtUE1JUFBRQmQ1NVZXMFVOS2o?oc=5"
+        },
+        {
+          "name": "VentureBeat via Google News",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOc1NhWjFxai1aMEdWYzE1M0xvQ3RBZDgzM1dJaVhhWmdpaVFTQ3VsdmtkZTBsNERnWWNoaHFkcDNlb2cyeWJpdEZSS0lBQXhoMmxPcTdpTmtvd2duVkg3M1RyWHViaVBXUEpxVmdwcWhqUDJtNG5lRzdIZ0RjUEpYdUNIc0g1SHhCQnp2S1pyX2toZEtzdjM1eVhzU3VVWXZ4YXFfT0N4TUJ0MmRmaDJrUTVnelJ6NE1PaFhFaFh5UVZHLXFldkdrd1EwTENqeGVhNzNIaUpZMlhQNWc0WXNWeTU0dzU?oc=5"
+        },
+        {
+          "name": "AI Insider via Google News",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOUFocjgwRlpvdEZKWDBBMTFPWGwzUHozalVNNDI0dE45YmtkV09wcXhrMFp4MmJRcHF4Z2hwSnU1N0t3R3NUd3BhQk1PNFkzUnBPbUs2cmV5Qjc1VDNrZmc1dG43M0tEY0lyYVVfbkV4Tm9yY0h0VThNN0hrSWt5bWpwaDJaU0lIQVZrNzBSdC1yZDBibW5DakZQcHNhUjZMNE53VlotZ0N2dTZFS1JFV1NZRjAxOTJweWJPLTltQ0xjLTBDekhfWGNrRG51azZwNmZZYWQtOExXM0VQa2ZRMnR3UnA3WmdZeVBr?oc=5"
+        },
+        {
+          "name": "AFP.com via Google News",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORkgzSlY3UzlVQTAwM3phTnR2V011QVU2MHRNaVBBM0FxWVl6M3BudmxtcEx1ZnQxUnFzMEZBV2JHeXBYV2dFY0FZT2tfMHBVeEEtajhvc2d0blJ0cG1qdHlwWVNJNGpFYW4xSGhtLUZKXzF2OURfTVB6MnZsVUNENk4yTWlVSVlmZWE4N3hWaVY5XzNRTFJGNDVmb0c4MXJ5Z3d4M2hUNkwtY0tKVktzODJjYWRDZUNuaE5zQg?oc=5"
         }
       ],
       "quality": "Headline-extracted; verify source",
@@ -5511,7 +5739,7 @@
       "stage": "Series A",
       "published_at": "2026-12-01T21:14:02Z",
       "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Sunrise Robotics Secures $40M Series A for European Expansion",
       "sources": [
         {
@@ -5561,7 +5789,7 @@
       "stage": "Series E",
       "published_at": "2026-12-01T20:35:23Z",
       "first_seen_at": "2026-12-05T21:17:54Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Stoke Space Raises $1.13 Billion in Series E",
       "sources": [
         {
@@ -5625,7 +5853,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-01T20:04:00Z",
       "first_seen_at": "2026-11-30T15:20:03Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Dots raises $7 million to solve the laptop headaches of global companies",
       "sources": [
         {
@@ -5659,7 +5887,7 @@
       "stage": "Series E",
       "published_at": "2026-12-01T19:38:52Z",
       "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "AI data startup Eon raises $250M at $7B valuation",
       "sources": [
         {
@@ -5811,7 +6039,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-01T17:00:00Z",
       "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Neurava Raises $3.5 Million to Advance FDA Clearances and Market Readiness of Novel Epilepsy Monitoring Platform",
       "sources": [
         {
@@ -5879,7 +6107,7 @@
       "stage": "Seed",
       "published_at": "2026-12-01T16:54:45Z",
       "first_seen_at": "2026-11-28T22:45:49Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "IKKB raises $3M in seed round",
       "sources": [
         {
@@ -5917,7 +6145,7 @@
       "stage": "Seed",
       "published_at": "2026-12-01T16:46:07Z",
       "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Soket AI raises $27 million in seed round",
       "sources": [
         {
@@ -5987,7 +6215,7 @@
       "stage": "Series B",
       "published_at": "2026-12-01T16:30:00Z",
       "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "TerraFirma Raises $290 Million Series B Led by Felicis to Grow Its Robotic Construction Operations",
       "sources": [
         {
@@ -6068,88 +6296,6 @@
       }
     },
     {
-      "id": "9028d7dd767097b5864e",
-      "company": "KERNEL",
-      "amount": 60000000,
-      "currency": "$",
-      "stage": "Series B",
-      "published_at": "2026-12-01T16:03:54Z",
-      "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
-      "headline": "KERNEL Raises $60M Series B Led by Lightspeed to Build the Best Infrastructure Layer for AI Agents to Use the Internet",
-      "sources": [
-        {
-          "name": "Tech Funding News",
-          "url": "https://techfundingnews.com/kernel-raises-60m-at-600m-valuation-can-it-become-the-browser-layer-for-ai-agents/"
-        },
-        {
-          "name": "news.lavx.hu via Google News",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU0lscV9XemczZ1lxVlZHWEswOXBuc2xVMVZ3c2tGZTFjSWE5NXFXNFdYQzZMVHJhQjF0LTZKNlZNQzE3bFUtSlFzTGV1WjNxVl94NzJFR2hHSU0wQTFmWXpnSUlpa0sxdEdYazMyRmVaZFJVdVlja2VLNHhVR285SHBlLVVDcjlmRTd0RlZMM1NZcFlfakpUT3FmUDdXd3BObzFZQV9kNnlPbFk?oc=5"
-        },
-        {
-          "name": "AFP.com via Google News",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNnhWY3EtSXN1TGZMWWdvaEgxMTJTbV9NTjdpUExDZDRrbUk3NTRNMUw5bjhacTZUR0tqa3BrcG14cjl3c1lIaUVTWmZoSksyMjFuemtNQ2plYW1BdVZmUVdfSmROQ3dNOFpJc0FEMDJ1dldjUjlGTml6SXJFVXpmcUYxQ2NYSmpEak5Fci1SNWRLMGJ6alhQaTZESFRTNFZzLWZIRFhQMkdWSGZ4bC0yejJkM0ViUQ?oc=5"
-        },
-        {
-          "name": "Unite.AI via Google News",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVVdoc3I1RWdlTU9Tak5kZ2d3bmo1a3ZDS3VvbV9zdW5ZV3RDbk02ZDAwczFaVkozeXNWeUlvSUJfOTNtdUVZR2RzdElkNDNZc2NnTjVUaXhhUk1yT3QtRDVaWEJKQUdTTDR4dzU5M2Vta2FERFBXa0pyYkxBOFVEYTA2OVRsaHZ2SFNCTDc0RnI2Tm92azNneXd3Zw?oc=5"
-        },
-        {
-          "name": "citybiz via Google News",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd2JNRUNkWDltbWdVUER4Vm1UVF9ZVTFaX1BiTUVrdmJuVmlMQjdFT3hTenlXelBnb3BZbkV6eEYwY0ZHbzVUbWFYQzlmMUlSam5FR043cDZnMzAtWHZQZFROWkVoZXhPLXhFV2RlLVdfR1VGdkNBRmxBVWJqSzU0UGItYzgzN2owNTcwb0JWbi1LMTBLLW92aE43T2F4LXV3QWZLRTFoRzQxNHRZ?oc=5"
-        },
-        {
-          "name": "The Next Web via Google News",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRmYyV2JxTG02cGtrTDZObmdyOWd2dExTSEl3eEp6Tl9ZV2VKN3RCdC1IMkVLb3JpWXR0UVpDVGNEY3U0eWFkNlNKUkI0VENEV29haHpFSFJDVnVIRzNIWjZDZjExQXhRX0VRcWw2YWFOOEhSOGlVSW9FbExWVzlCM2VB?oc=5"
-        },
-        {
-          "name": "Securities.io via Google News",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMmt3STIwN0NLT1dVNlNMVndQOEZyY1BHLW1mSHdUWnR0SHNDOGktdy1mbFpfb1AwRXNpQVlkVUdiSTRvbGJXWGM1TFJ2aFQ4ckoxYU9PMUkwdWp6SkJQM080YVpWb200NGo4Rklwel9Gc1dKOS12X3VnZEZzSDBiMmFNTE1wS1NnM2M3TUNUOA?oc=5"
-        },
-        {
-          "name": "thecanadianpressnews.ca via Google News",
-          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOYUFXS3NLTVg1Qk51b1l4SENQSnRTajNRMDFaTzlMUDNONVJNeEExNGRIZE9uZVZoQnh4SGNKWnZDcFJ0bnUzdEk2cWVad1pIVmpnaW9jS2t6MTRjM3lLTHlEc084eHp3YTBleXNES3RfaEV5WXc0R0lCc01fWmwwSGRCVjl5VHhuQzNCMXV3MHRWajdRVHA3OU55SVdaQTZQVzN1dklaY2tNV2w2Y2FtT1FlYTVJQlFRdEVjRE43elRCcTJTeGl4QXBrM1dYc09GaHBJdGRkaV96SmRVcF9OMWNLREFEUy1ZWEZwNlJEQnJybmxGYlZZa1dZa0FRMU16QU0wNm5YWUUwQUtsR2VSSzFJXy1EbzZGbXk3ZlRrQURFNFotcnVmVg?oc=5"
-        },
-        {
-          "name": "Business Wire via Google News",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPVXlzd2ZjdVRFOFFzSTBKOUgyME9IQzhCQ0pRTHVPX1lnU0lMSE9OcVlkcnlZN2RSWkhHNEdhN21vakJMcVM5UmMtbUh0czNuenpUcWR4WWM5UWJEb2tSUzJnYlJFeGVRSEI2N0hHVHNXQlFsWnZPM0pZUFA5WEp5c0w1M3h4RV9kel9CMlJCNFJSa3hJQTNPRlU3T0RmZ1RiS1hwVFB5Z09SMEh2czd0ZHpJNFBZTFJlWWhxMk82ZFpWakhxdW9Ld2JYNFpZcW1jWDRHWTI1WXktSEJBTHBMT1lTbVJEZzhCRVIyNWk5Zm1TLXdRbGhNMTRyRU9EbWFROEFlRkdEQnE?oc=5"
-        },
-        {
-          "name": "citybiz via Google News",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVTNFSXB4cWpQWTNpemRLTWpOd2hocDZuMXFuaFMzaENWWkludFJHSlJUTTB1ZWNBTTRFZFpRSEFsQTNsdF85ZzNNT09tTnNEMFFOLUNNajQ2UkhmUnRXUU9XN2IyRmljSGQ3S1lVZUk5SkhZR0tpWjYzX3AyNnFIMncxWVdtVmhwazZ4Rm82S1F2dVNOa3pieEpZcVBWdw?oc=5"
-        },
-        {
-          "name": "Business Wire via Google News",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQV3FmOE40WWNXLU1RbUVtNHdPRlBVajdTd01la1NNRzNEMmdLcF9pOHNlb1Y1YWZYVFZobnFhZVJST2QwdVRreHkxdE9HeXJ5cURqeE9ESUtFbVlzSWJrZ21qdVdhNGx5dU1SbkRUNFhUT0ZfeHJpc1hhaTdiSDVHS2NQbU9BZkNPQ2djV0FqbEd3dXhqeDZndng4SE9JajY1ZV9aYTVpaUh4SklkUXdGb0JDMmFRMi1SUHFZNVhWenBRZTFMTHFvSjNnMHR3bGpoMmxFRjBEbDhibGVKVk9HZlZGX2UxZWVBcENGOHhaY2lvY003OHZtUE1JUFBRQmQ1NVZXMFVOS2o?oc=5"
-        },
-        {
-          "name": "VentureBeat via Google News",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOc1NhWjFxai1aMEdWYzE1M0xvQ3RBZDgzM1dJaVhhWmdpaVFTQ3VsdmtkZTBsNERnWWNoaHFkcDNlb2cyeWJpdEZSS0lBQXhoMmxPcTdpTmtvd2duVkg3M1RyWHViaVBXUEpxVmdwcWhqUDJtNG5lRzdIZ0RjUEpYdUNIc0g1SHhCQnp2S1pyX2toZEtzdjM1eVhzU3VVWXZ4YXFfT0N4TUJ0MmRmaDJrUTVnelJ6NE1PaFhFaFh5UVZHLXFldkdrd1EwTENqeGVhNzNIaUpZMlhQNWc0WXNWeTU0dzU?oc=5"
-        },
-        {
-          "name": "AI Insider via Google News",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOUFocjgwRlpvdEZKWDBBMTFPWGwzUHozalVNNDI0dE45YmtkV09wcXhrMFp4MmJRcHF4Z2hwSnU1N0t3R3NUd3BhQk1PNFkzUnBPbUs2cmV5Qjc1VDNrZmc1dG43M0tEY0lyYVVfbkV4Tm9yY0h0VThNN0hrSWt5bWpwaDJaU0lIQVZrNzBSdC1yZDBibW5DakZQcHNhUjZMNE53VlotZ0N2dTZFS1JFV1NZRjAxOTJweWJPLTltQ0xjLTBDekhfWGNrRG51azZwNmZZYWQtOExXM0VQa2ZRMnR3UnA3WmdZeVBr?oc=5"
-        },
-        {
-          "name": "AFP.com via Google News",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORkgzSlY3UzlVQTAwM3phTnR2V011QVU2MHRNaVBBM0FxWVl6M3BudmxtcEx1ZnQxUnFzMEZBV2JHeXBYV2dFY0FZT2tfMHBVeEEtajhvc2d0blJ0cG1qdHlwWVNJNGpFYW4xSGhtLUZKXzF2OURfTVB6MnZsVUNENk4yTWlVSVlmZWE4N3hWaVY5XzNRTFJGNDVmb0c4MXJ5Z3d4M2hUNkwtY0tKVktzODJjYWRDZUNuaE5zQg?oc=5"
-        }
-      ],
-      "quality": "Headline-extracted; verify source",
-      "announcement": {
-        "date": null,
-        "status": "unverified"
-      },
-      "location": {
-        "country": null,
-        "country_code": null,
-        "region": null,
-        "status": "unknown",
-        "source_url": null,
-        "note": ""
-      }
-    },
-    {
       "id": "63603e7b9250f57fad05",
       "company": "OOAK",
       "amount": 3700000,
@@ -6157,7 +6303,7 @@
       "stage": "Seed",
       "published_at": "2026-12-01T16:02:13Z",
       "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "OOAK Raises $3.7M in Seed Funding",
       "sources": [
         {
@@ -6187,7 +6333,7 @@
       "stage": "Series B",
       "published_at": "2026-12-01T15:33:51Z",
       "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Augment Raises $100M Series B to Scale Supply Chain\u2019s Leading Agentic AI Platform",
       "sources": [
         {
@@ -6241,7 +6387,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-01T15:08:32Z",
       "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Polarity Surgical raises $10.5M for surgical robot",
       "sources": [
         {
@@ -6271,7 +6417,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-01T15:05:07Z",
       "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Berlin Heals Closes $38M Financing",
       "sources": [
         {
@@ -6388,6 +6534,56 @@
       }
     },
     {
+      "id": "9c2ff3f1a39da960c883",
+      "company": "Kepler Communications",
+      "amount": 430000000,
+      "currency": "$",
+      "stage": "Series D",
+      "published_at": "2026-12-01T14:31:19Z",
+      "first_seen_at": "2026-12-01T03:51:36Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
+      "headline": "Kepler Communications Raises $430M in Series D Funding",
+      "sources": [
+        {
+          "name": "Tech Times via Google News",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQenJuWHpUcHdLRGI0WkdZaHhvMF9INjRIQWtTMXV2UWtadjdObE1yRzdZMjk4V0VZbWIwOUs3SnVLeFQweXZuX3RuV1pBNWc1T1JEaWZ0MlBXVVhEQ2I4aWpPRC1FcmM4OE15YWdpaS0xNk9feHpQckRWTXA4NVlSUmFMRkJBZE9zR0RLTVNMYmJTLU9Cck5FY2RMRm1nOV9CQ00xS1hRS1lTSElYeDBmT3ZHZkJCdVRsaFk2Z3FqOWpZc0phT01XWWJyQXZWWWFUUzBndE9wUQ?oc=5"
+        },
+        {
+          "name": "Intellectia AI via Google News",
+          "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNWUtobWV5OXdJa1I5dlBOWnhTVTBfU0d1WnAxRXJnX1lqemVKRmlPcHZRVG91SjN1Y24xU3ZpQnNpbFpyaUhGNGVsQl9jQVZGczBacElJa0NvSkNuSVB6MW1wOWo2RVBLVktrYTJHdnI2T3ZRVUxsaFB2U3FsMU1zQWhyaEpSQkpTSlVybkJudUJNdWNaalBYRENzdHI5V1J4cERDRHo1U28tbEhjOGs3c21TWVM4Q21PSE9JczM1MGdIZTd1SXBiZlFFSTBsdHpwZWJ4SmxiRXFfZzZqSEpPZEpOcldNd0luZG5WTkNzNDBjeXdPV0hreWFBbXNod0lOaUxsdml5LXFMQURONlV3cTRjUjJGam5BQVZ1UU9QSk9NbGQwOWxfUllpa1F6dUg4?oc=5"
+        },
+        {
+          "name": "SatNews Publishers via Google News",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY2dCd0hNMVVqYzRxZ3pIbDhPM3pJSUVoVHg3X0habHVkMUF5RnN6Nzk3MER1dW5sWDlNajVqdW9xSXMyWE16V2pPQmZqMFdQNlJUZGtqZTA5ZTFhSkFwYWdxR2NBWXQ5enNObVdoN3FDcnhTbWNySkZDb01VTFhhNkhFeTlmTDd2dW5kY0NKOGd4Q1U1Y29CMjdTcjNZdFRYR0FBZThEVUZhWGF4RVpreG00WUw?oc=5"
+        },
+        {
+          "name": "FinSMEs via Google News",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNX3hwSGJnTnl6S1J4VkhlTGtkYjFwbklOamVqM2RWblF2UnJ4Q1dZalFoRnN4LVgyTjhFMmhPZTRBNnFSZ3djR3FEN0lwT2VORm52aW9QWllxZ3NpdDhuazZNT01YdlMzdENBNF9tNUxEWTd1TzVKQXY5Mmh6aXFlVg?oc=5"
+        },
+        {
+          "name": "Wisevoter via Google News",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQVlBVmN0dEhVa2h5X3lzWVJHbmhidGhieXZjT3hDdXFGRVFTYVhrQ216aFN0Y3hHS0lHeG8tLV9IM1N6anpYeEF1WF9LMkxId2hGeGFLOWI1d2tSTlpkNGplYXRjcHlJbEwzVWNKU1dTMGs3c0xkd2ZXTTB1Qkw3ekNUeVZjV21LcmpSZmVSZlF4eERWZWc?oc=5"
+        }
+      ],
+      "quality": "Headline-extracted; verify source",
+      "announcement": {
+        "date": "2026-12-01",
+        "status": "first_reported",
+        "checked_at": "2026-12-01T03:51:36Z",
+        "check_status": "ok",
+        "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQenJuWHpUcHdLRGI0WkdZaHhvMF9INjRIQWtTMXV2UWtadjdObE1yRzdZMjk4V0VZbWIwOUs3SnVLeFQweXZuX3RuV1pBNWc1T1JEaWZ0MlBXVVhEQ2I4aWpPRC1FcmM4OE15YWdpaS0xNk9feHpQckRWTXA4NVlSUmFMRkJBZE9zR0RLTVNMYmJTLU9Cck5FY2RMRm1nOV9CQ00xS1hRS1lTSElYeDBmT3ZHZkJCdVRsaFk2Z3FqOWpZc0phT01XWWJyQXZWWWFUUzBndE9wUQ?oc=5",
+        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
+      },
+      "location": {
+        "country": null,
+        "country_code": null,
+        "region": null,
+        "status": "unknown",
+        "source_url": null,
+        "note": ""
+      }
+    },
+    {
       "id": "4151b50f78608656a71e",
       "company": "Petual",
       "amount": 25000000,
@@ -6395,7 +6591,7 @@
       "stage": "Series A",
       "published_at": "2026-12-01T14:30:00Z",
       "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Startup Petual raises $25 million for its AI tools that aim to lighten the burden of Sarbanes-Oxley compliance",
       "sources": [
         {
@@ -6449,7 +6645,7 @@
       "stage": "Series A",
       "published_at": "2026-12-01T14:00:00Z",
       "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
       "sources": [
         {
@@ -6499,7 +6695,7 @@
       "stage": "Series A",
       "published_at": "2026-12-01T13:52:01Z",
       "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Mint Security Announces $35M in Funding and Series A for AI Agent Security",
       "sources": [
         {
@@ -6559,7 +6755,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-01T13:47:00Z",
       "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Energy Corps Announces $10.5 Million in New Funding, Accelerating Its 2027 Strategy to Expand Global Access to Affordable, Reliable Energy",
       "sources": [
         {
@@ -6589,7 +6785,7 @@
       "stage": "Series B",
       "published_at": "2026-12-01T13:45:23Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Captura closes $20M Series B led by Equinor Ventures",
       "sources": [
         {
@@ -6695,7 +6891,7 @@
       "stage": "Series C",
       "published_at": "2026-12-01T13:40:19Z",
       "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Refeyn Closes $32 Million Series C Funding Round",
       "sources": [
         {
@@ -6789,7 +6985,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-01T13:07:42Z",
       "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Westwin Elements Raises $100 Million in Cumulative Financing",
       "sources": [
         {
@@ -6819,7 +7015,7 @@
       "stage": "Seed",
       "published_at": "2026-12-01T13:01:11Z",
       "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-03T15:53:09Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Bengaluru's Soket AI Raises $27 Mn In Seed Round Led By IndiaAI Mission",
       "sources": [
         {
@@ -6849,7 +7045,7 @@
       "stage": "Seed",
       "published_at": "2026-12-01T12:57:05Z",
       "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Irish 0.0% beer maker Active raises \u20ac1M seed round",
       "sources": [
         {
@@ -6909,7 +7105,7 @@
       "stage": "Pre-seed",
       "published_at": "2026-12-01T12:00:00Z",
       "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Physical AI Underwriting Platform Cenotian Raises $48 Million",
       "sources": [
         {
@@ -6947,7 +7143,7 @@
       "stage": "Series A",
       "published_at": "2026-12-01T11:46:55Z",
       "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Slovenian Sunrise Robotics Raises \u20ac34.5M Series A Led by Atomico",
       "sources": [
         {
@@ -6977,7 +7173,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-01T11:30:00Z",
       "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "VDyne Announces $167 Million Financing to Advance TriNova\u2122 Transcatheter Tricuspid Valve Replacement Program",
       "sources": [
         {
@@ -7007,7 +7203,7 @@
       "stage": "Series A",
       "published_at": "2026-12-01T11:21:02Z",
       "first_seen_at": "2026-12-01T06:49:08Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "AI startup NeuralGarage raises $3 million led by Navam Capital",
       "sources": [
         {
@@ -7065,7 +7261,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-01T10:47:59Z",
       "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Arm Backed Chip Startup Nuvacore Raises $200M in Funds",
       "sources": [
         {
@@ -7129,7 +7325,7 @@
       "stage": "Seed",
       "published_at": "2026-12-01T09:29:43Z",
       "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Veridox Raises $6.5M in Seed Funding",
       "sources": [
         {
@@ -7383,12 +7579,16 @@
       "stage": "Pre-seed",
       "published_at": "2026-12-01T06:00:28Z",
       "first_seen_at": "2026-12-01T06:49:08Z",
-      "last_seen_at": "2026-12-04T14:44:45Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Multipolitan Raises $2m Pre-Seed to Launch Local Mobility App",
       "sources": [
         {
           "name": "The Fintech Times via Google News",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTDlHNFk2ZkJsekVlQjBDSGVyYkNUWDVPY01qd3h1SEVxbGxLU1c2ekc3cy1UUzlzTjI2eE5yZHVzci1CTWZBdHQyNHNGYWdGMExXU2kwajBWZG5nRnc2bmdZclYwTVA3X1NGMFB0bU5qSHl5bmVoUXp4R3pHdXQzZUhvTkhJN0pnWlRfUkkyZWJVTVE?oc=5"
+        },
+        {
+          "name": "The Fintech Times via Google News",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPME1qc3gyUkZ0UHdIT3RHbjVGTnVRRWRWVUNoRi1QeHFWSExObHpVdUg5SkczN19NZTZNNVJMeHZHeU5oUl9HaURkbjBveFZZNF9WUzNpWGdOZ3M0M2RGclF1dnlXMFdWelk2QjQ0dU1yRnExWGZFaDl3R1JzMWFVMXV5d1lUcVhRdl9zMjU3R2JtZw?oc=5"
         }
       ],
       "quality": "Headline-extracted; verify source",
@@ -7516,56 +7716,6 @@
       }
     },
     {
-      "id": "9c2ff3f1a39da960c883",
-      "company": "Kepler Communications",
-      "amount": 430000000,
-      "currency": "$",
-      "stage": "Series D",
-      "published_at": "2026-12-01T03:51:31Z",
-      "first_seen_at": "2026-12-01T03:51:36Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
-      "headline": "Kepler Communications Secures $430M in Series D Funding Led by Georgian for Optical Satellite Relay Network Development",
-      "sources": [
-        {
-          "name": "Tech Times via Google News",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQenJuWHpUcHdLRGI0WkdZaHhvMF9INjRIQWtTMXV2UWtadjdObE1yRzdZMjk4V0VZbWIwOUs3SnVLeFQweXZuX3RuV1pBNWc1T1JEaWZ0MlBXVVhEQ2I4aWpPRC1FcmM4OE15YWdpaS0xNk9feHpQckRWTXA4NVlSUmFMRkJBZE9zR0RLTVNMYmJTLU9Cck5FY2RMRm1nOV9CQ00xS1hRS1lTSElYeDBmT3ZHZkJCdVRsaFk2Z3FqOWpZc0phT01XWWJyQXZWWWFUUzBndE9wUQ?oc=5"
-        },
-        {
-          "name": "Intellectia AI via Google News",
-          "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNWUtobWV5OXdJa1I5dlBOWnhTVTBfU0d1WnAxRXJnX1lqemVKRmlPcHZRVG91SjN1Y24xU3ZpQnNpbFpyaUhGNGVsQl9jQVZGczBacElJa0NvSkNuSVB6MW1wOWo2RVBLVktrYTJHdnI2T3ZRVUxsaFB2U3FsMU1zQWhyaEpSQkpTSlVybkJudUJNdWNaalBYRENzdHI5V1J4cERDRHo1U28tbEhjOGs3c21TWVM4Q21PSE9JczM1MGdIZTd1SXBiZlFFSTBsdHpwZWJ4SmxiRXFfZzZqSEpPZEpOcldNd0luZG5WTkNzNDBjeXdPV0hreWFBbXNod0lOaUxsdml5LXFMQURONlV3cTRjUjJGam5BQVZ1UU9QSk9NbGQwOWxfUllpa1F6dUg4?oc=5"
-        },
-        {
-          "name": "SatNews Publishers via Google News",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY2dCd0hNMVVqYzRxZ3pIbDhPM3pJSUVoVHg3X0habHVkMUF5RnN6Nzk3MER1dW5sWDlNajVqdW9xSXMyWE16V2pPQmZqMFdQNlJUZGtqZTA5ZTFhSkFwYWdxR2NBWXQ5enNObVdoN3FDcnhTbWNySkZDb01VTFhhNkhFeTlmTDd2dW5kY0NKOGd4Q1U1Y29CMjdTcjNZdFRYR0FBZThEVUZhWGF4RVpreG00WUw?oc=5"
-        },
-        {
-          "name": "FinSMEs via Google News",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNX3hwSGJnTnl6S1J4VkhlTGtkYjFwbklOamVqM2RWblF2UnJ4Q1dZalFoRnN4LVgyTjhFMmhPZTRBNnFSZ3djR3FEN0lwT2VORm52aW9QWllxZ3NpdDhuazZNT01YdlMzdENBNF9tNUxEWTd1TzVKQXY5Mmh6aXFlVg?oc=5"
-        },
-        {
-          "name": "Wisevoter via Google News",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQVlBVmN0dEhVa2h5X3lzWVJHbmhidGhieXZjT3hDdXFGRVFTYVhrQ216aFN0Y3hHS0lHeG8tLV9IM1N6anpYeEF1WF9LMkxId2hGeGFLOWI1d2tSTlpkNGplYXRjcHlJbEwzVWNKU1dTMGs3c0xkd2ZXTTB1Qkw3ekNUeVZjV21LcmpSZmVSZlF4eERWZWc?oc=5"
-        }
-      ],
-      "quality": "Headline-extracted; verify source",
-      "announcement": {
-        "date": "2026-12-01",
-        "status": "first_reported",
-        "checked_at": "2026-12-01T03:51:36Z",
-        "check_status": "ok",
-        "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQenJuWHpUcHdLRGI0WkdZaHhvMF9INjRIQWtTMXV2UWtadjdObE1yRzdZMjk4V0VZbWIwOUs3SnVLeFQweXZuX3RuV1pBNWc1T1JEaWZ0MlBXVVhEQ2I4aWpPRC1FcmM4OE15YWdpaS0xNk9feHpQckRWTXA4NVlSUmFMRkJBZE9zR0RLTVNMYmJTLU9Cck5FY2RMRm1nOV9CQ00xS1hRS1lTSElYeDBmT3ZHZkJCdVRsaFk2Z3FqOWpZc0phT01XWWJyQXZWWWFUUzBndE9wUQ?oc=5",
-        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
-      },
-      "location": {
-        "country": null,
-        "country_code": null,
-        "region": null,
-        "status": "unknown",
-        "source_url": null,
-        "note": ""
-      }
-    },
-    {
       "id": "2352e35108f4f61105d1",
       "company": "Injet Power",
       "amount": 15000000,
@@ -7573,7 +7723,7 @@
       "stage": "Series C",
       "published_at": "2026-12-01T02:03:45Z",
       "first_seen_at": "2026-12-01T03:51:36Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Injet Power raises ~$15M Series C for energy-system AI",
       "sources": [
         {
@@ -7645,7 +7795,7 @@
       "stage": "Series A",
       "published_at": "2026-11-30T22:41:22Z",
       "first_seen_at": "2026-12-01T03:51:36Z",
-      "last_seen_at": "2026-12-04T14:44:45Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Airhart Aeronautics Raises $15M Series A to Scale Simplified-Flight Avionics Production",
       "sources": [
         {
@@ -7672,116 +7822,6 @@
       }
     },
     {
-      "id": "d562d4f2254fd843429f",
-      "company": "Astrobase",
-      "amount": 75000000,
-      "currency": "$",
-      "stage": "Series A",
-      "published_at": "2026-11-30T21:45:30Z",
-      "first_seen_at": "2026-11-30T03:24:11Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
-      "headline": "Indian Rocket Engine Startup Astrobase Raises $75M Series A",
-      "sources": [
-        {
-          "name": "TechCrunch Startups",
-          "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
-        },
-        {
-          "name": "Moneycontrol.com via Google News",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWGhOQUx0LWI3WHJtMnhocDhMOTYzNW5Za0F6bW1XT3pHQmJxQTNMOHFxUHY4UVZBbmcyY0xabXAtVkNvenhGQkhQeVQ0UXB2a192YVFoUEpXOHVNNFJFdFpUYUdhenBYUzBwNVBTZnJsZHpId3FadWlKd2c0N09SdTZnVFV6ZWt5dGJvNWN1UjNEeENRR0VHeHgxX016aE5teGtrUDNfRnJWeGcxSmVXMlhhcWZyUUxFcjJNRWUxWkFySXBveF9tcmowQWNqQU1GNm1QSGVMN3ZEd2tRUGl2Ui1na1hwTFp6TkxSZnpReEE?oc=5"
-        },
-        {
-          "name": "TechCrunch via Google News",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWi1uc2I3eTdOOTJ5MzNGNU80QmRaX0tiRXhSb2U4ekgtR09iWk5Yb2FVcFMzdDFRVHRRQ0d1QmZxQ0lSeFMySVN2b1M2b29PY1lPUkRJc3dOV0tRSWpSQm95OEw2Nmh1eUR4WTctZnN2cXF4bGpQN3hLZjV2Z0FFMlB2aDB0OGw3UV9ySmhPNUM2QTdpRThnakN6SkZSR1lYQnI0?oc=5"
-        },
-        {
-          "name": "Universe Space Tech via Google News",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZUp5aW5sQUNaMTNBQ1Y1UGEtSlRteE12bmg1LVhVYUliRE5rcTUxUkF0WUxhZnliV0paSGRXZktsbnA4YVoycVA3QVRuNzhjVXRTVlhEUERFRU9tUmh3MElnZ3BRY3FnbmhyREoxdm5IQndMY18xUEs3VGc1Tzd3aE5qWFpYU2Zsb2VKa1llclY4YVlv?oc=5"
-        },
-        {
-          "name": "The Economic Times via Google News",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdkNSODZ6eDlwM2RvQVpFbk9OTG9QODA1dF9NeTVaMGtyb3BpSVctOV9EMHc3Tkx1dGQtSWhtRTJtbWFNdjhHY3Jmcmd2ajlfOEZkNUZiSC1US2pYdkdqNFktU3lNN240UzV6dFp2aE0wbmRDNk91T3YyZktUT3M1VHpNY2Vhc3lZRDVtaTRuVWhQb2s3c19QVm1aNC1WaTgxM2hwYmxkNGRGNDluSERUQjVPd3NFWHRGMzdDOUJOZURJY2xuMUlxRjJlZHF3RmxLSnJpV0JmenJ3YlpiZ0lCV09SNFRFeHVG0gHuAUFVX3lxTE91MjlpZWdjR3FKQVdsZXRqV0JFck1EQWFBMGdBNV84YWZSNkR6UVNEX09ma2pFQnZENmJZTVpMQ3Z4eXd2cXhFWWtaMlEyM0VxdWpEVmE3VlU4ZmVaUXRqaGxGZXRTUGxPbl8xSVZkZXNzNmRFOU5wdzhaTjNrSDZoMzNseXVabF8yeTR4UXRrczFrYXd2Sk9uOEV6WDFSc0pkakVmNHVVZm1SWVdFVlJVZGNrRzYxWWpVUXZWeDRtcEFyaV93eTRiOXF3cXlPUlI0LVNwTjBNd1QyQVpoYkgyZlAxSm9JQ0YwVXpkRlE?oc=5"
-        },
-        {
-          "name": "Unite.AI via Google News",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWkRab2h0U01rN0lhUHJiOXMwSW5BdG5Tb3FqTmRCNExsMU9IWmZWektCaDdzLUdTY2M4NGRKLXVkV1JqcGxTT0dFZjdmM1UyczNZWmtWRFRKUmpQSXR1cERKOTBuRUFENGp4VmJxcEZWRGFObU56XzlmOW1GeWxaSW5Qd0Z5aHVLQzBWUy1CbllwdE9M?oc=5"
-        },
-        {
-          "name": "ET Entrepreneur via Google News",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQXlTZVIxYjA0bEtyZGhpaWd1aHdCQURCYV96aXd6OHAwbUVXR19ySXlWQUI4ZEV6eUJWN01tcU96eVV6N3dKSkZYVW9OY1J1QzFVOUVvWmxEYlh2NnZyREd5VHp2bDBNNUJLTHhjTlQ1YnZ1V3hFME5JMzhEZGQzYktuT2VwLWp4a1VDTTduX2NHUDRWWmdna0VrRHFuQ3FLOWp2cDFEU2FVbkw4dDlvOUhfUTZTb0VzZDA4Ui1WTGwzbEFPSWfSAcsBQVVfeXFMTWRweHZLNWVOYzhjRHQ5TkFIaWt3cW5XNGNCSkQ2S0ZWZVZvdXJfVzZ6ZHZ2TmxGbmEzQ05oT0xoS0xFZHVOV0EweWJEWmd4WFl6WlNuYzRfME9qeGJHVWZtdHR3RVNNRF94MjZJOTVPSXNkTXd0NHI0NnAybk9Db0cxM2JrRVRWQzcxaTg2eHg4YUh3V1M4bHhSOUFvMUZ3YzdJYlVpOFFXdUFxWWpWNTZZcnQ2d3kweUdKSmdFRlcyckFZVG5tNVBJc0k?oc=5"
-        },
-        {
-          "name": "BigGo Finance via Google News",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UNkxNUC1WMGk3ZGdFUEhvaEY3c2NvdEVydVk1MzRwdXQ0VUthaXE5cE1jTHpzQkY4RDUtZWdsa3BpWTZmdG1pdUdYV1F4dnpLNWtTTk9PcGVQaEMyTHE1eHJkc3hfaEFPNUNjSm9aVUFDNXZRQnc?oc=5"
-        },
-        {
-          "name": "Moneycontrol.com via Google News",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWGhOQUx0LWI3WHJtMnhocDhMOTYzNW5Za0F6bW1XT3pHQmJxQTNMOHFxUHY4UVZBbmcyY0xabXAtVkNvenhGQkhQeVQ0UXB2a192YVFoUEpXOHVNNFJFdFpUYUdhenBYUzBwNVBTZnJsZHpId3FadWlKd2c0N09SdTZnVFV6ZWt5dGJvNWN1UjNEeENRR0VHeHgxX016aE5teGtrUDNfRnJWeGcxSmVXMlhhcWZyUUxFcjJNRWUxWkFySXBveF9tcmowQWNqQU1GNm1QSGVMN3ZEd2tRUGl2Ui1na1hwTFp6TkxSZnpReEHSAfYBQVVfeXFMTzlyZGxOYlJ3TmhDYkE2dnZ4SEdfUW5lNjJJeXRQb2hRZlJvMkg5Mm9UY1ctRmxyZnBhOUdvNlM0SnFBdVJFYXBHQ2wwaWV0cUo0UkRhN0xxbWlFVXlMZmRUVVg3a0dyMlh5TU9YVVN1Mlk1MWdITTgwM2hjdDdYcDhxNHduZG12ZWFta0tJbDhHSGwtOUFrbU9ETElnNGV5TzlZZ040TFZndDlOemgxV0xnMWdrbmQxUGxvYmFGNTNyY19FQ0Z1bmdhbS1pTXdKRUczOWR5LTlLOTBkeXBLYmRpcEFOQzZUZ3IxXzVVeWhuc19EbThn?oc=5"
-        },
-        {
-          "name": "https://ascendants.in/ via Google News",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMGxLTDZTelFWWXBjeVFQamhiN01tOWF5WXpvZDhCd0c4NFd2X2tEM29ZeDJ5T0hsb2JDa0M3M05KeWlBX19oaE52Y2VuMUt4el9HS3JfZ2VHc0JzYXJ1clktR0xOaU1ldkd0VlZhRDE1djFoSDAtMlRUQ2RZX0RRUzZVZDJKRWhCOFpsaDBpcVFLTUFDV3ZTUlVNbW41Nms?oc=5"
-        },
-        {
-          "name": "NewsBytes via Google News",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbWR6WjBLNi15RmlCRUdCSzZZWWY0ODdXRVRlNldxXzV0MlVHeFRZckQ5V3ltbTU0WUJEY0lPMDdrcTBONHlrR1YzOWhzOE9sYThGMTFNTThkX0lqYjBBdmF3azBsWjdzelFVc2NGMWtLSXFRR3RxbHE3cmFUdVlvZzhOR1hiYWhiSWJpci1acHdSYUJRal9uNWc3X2dJQWdRam90R3lnRkFNZ3ZQSkJMSzM0aHI?oc=5"
-        },
-        {
-          "name": "jawlah.co via Google News",
-          "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFB0bUJjSFE3X293eVhoZnZMOVhxN2tmc1A0YXFrYjJBc2lqdTVFbzNuTklEZndrVTVDSkJTa1Q3VQ?oc=5"
-        },
-        {
-          "name": "Analytics India Magazine via Google News",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQUMtb05sNDVld2VzdjJ1T29xT3dRYThlMk9MeEZ0bmNLOHl3cEN1Skg1RVZLMTdKZmh2RzhLYUNKdlF3TjJaZFVqMTZSR3dLWnJETDlySC14anhSV3gzMFNITG9qanQ2ckVaSHJRdXk3b1BKeExyVVVxcDJWSWRSc014dU1kMEhrQ19ENG9sb1NRWTlaeGVDS3lVa1lQZmRNeHc?oc=5"
-        },
-        {
-          "name": "Wowtale via Google News",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96aXFnMExQTlNVcGpGZWFVbW5xMmhiQklwRzFBX20zVWxjQ0Q2bHN0YU52blhkSEpaRmpIVEF1bENDTHAtdVBrMVJOLWhMSnNPVE5J?oc=5"
-        },
-        {
-          "name": "Entrackr via Google News",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaEQzYlo0QVlQSURSOU4tVVk4RzhZUjV0ekNBLU5Vck1kMUxSNXY5WmFpRGdhc2EzMFlxTWV0SG5XUTNscTRSMHZ0VS1KNmpVcUZBN0xWajBSVkdISkhVbWdtVDFSZkdSTzRxUm5PeFRGSnp1UGVma0puTzItNVNmeTVkU1VTcG1Tbm5xbtIBjAFBVV95cUxOaEQzYlo0QVlQSURSOU4tVVk4RzhZUjV0ekNBLU5Vck1kMUxSNXY5WmFpRGdhc2EzMFlxTWV0SG5XUTNscTRSMHZ0VS1KNmpVcUZBN0xWajBSVkdISkhVbWdtVDFSZkdSTzRxUm5PeFRGSnp1UGVma0puTzItNVNmeTVkU1VTcG1Tbm5xbg?oc=5"
-        },
-        {
-          "name": "Tech Times via Google News",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQczZaV0FHYlRWRWt2ZXJXbk9nMkxSdHQ3OVdCNkNJRFgwRW1qSTRWd3hkTU1ZNXNpWXZHRjhLQVhiTzA5anpETnpzUy1vTThCR19EQTE5el96QnlXUjMydkozdkRCaTFYd25uOXMxdHk4YWZwMW1qUkVZcmhSUmJfLW1DSlVHVzdFWjhSNUl4bUdBeVllckhLVHlkU1FHeUJveGR6N2J2NU1RS2N3U2YyR2VzcnpVeUhUaDVyMFpVSVdRXzdZcGVWakQ4eXFZV0JMejc4eWJibWNndjV0?oc=5"
-        },
-        {
-          "name": "FlipItMoney via Google News",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZUZiaGJWSHdaUDZNdjVKbUJ4ZFpTUGJuMDVrRmVUbTN0SS1wYlN4cmtFT1NXMkU3ckpqS0puVUx0THc5NWZTNkt4NldmS2pSS21aT2kxOGVXdkQ1dlJZQVA4NGk3N0VnMW5nc0duT3NpUnVsMnJzUE1IUkFOU0VBbFVveWtSV3o4QTVRbFl3QThuZWphVTlzZF9fM25zTEU?oc=5"
-        },
-        {
-          "name": "Livemint via Google News",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWk10Q2M1MmhtMEQ4SFRXcHBCb1VEZ3ZBWFB6RzNuSzlxdXVCUGhCLVNKeDJLYzFvdnJZWEc4Y3pUcWhNRklSSmVYVFNSc3BYdGlCWmQ0LUVpc1VUNUdXbWtZWldzME91cXN6aXhjcDlGamZGaHZtVkI3QTgtT25FMnFtUTg0ek1fWlNkSFBTaGxNYjlYUmJ5a1hHZW43TE83d3oyaDNDaDNKbmZIbC0ybHZvS0JMM1ltT0xEYnlPTE0tYUJsMF9lY1V4eTRObXRzQXNzd2pTTVotekdGbDl0Sm5R0gHnAUFVX3lxTE15QUNpYmUxTy1KbjZ0NlY4TF9LY3J4cDJnUWlBWGdMNGpzSVNWRnBRR2JOVXN5T1NBbTlpT1p1elpFLUFJZXFkR1JvNldyUjlCTjktb05LTTBFVzNuX2xkV2F6SHJFcEV4OFRzc1F4bk1DRFExczFNYmRnSEZJcG50VERzUlA3MzdwQTdteW1LelNfQnRoeWJQWUJ6YVhHNUNJcjNjUktWLURKVGM5dG9QZFNKc29vYlNBWGJXNlNNY2dYYy1oWVJzaXp5X2s0dUc2OHJjMEtITm40eVlIeVptb1BFQkFQVQ?oc=5"
-        },
-        {
-          "name": "OfficeChai via Google News",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeWUyZmMzQXI5eE1XNmFsUy1HenlPQWNxSVl2ZjNaeEoxLVVaTFotcndfWkFIa2doeER0dHpNZ3NvU1ZMc2NlOGtOM1JGcWMzNzI3dFkxdkItWEFLMDR1aGl2eEVULVlwZDU1cllyR2FNNmUtTFVOZjIwMnpxaDc0ME9aYXNDb2RCdWlCOGZOU0dXT0FrckFKX3FVTFFfc2VMUmZCRDNmLTJRTU1YRFYxVg?oc=5"
-        },
-        {
-          "name": "The Pioneer via Google News",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ01yODRtU0dvRDJLVk44bVZjRk1nRnRrMGRQb1Q2Tk41eTczWmdRSVNCTmtmbTl5RTNSWFNKaG1DLWVlcVZTT0VDRmhacThMTnk1V3JXMzRvU1o0SmNCQU9nek8tdXFHQmNBZndyc1FyaEd6N0JBTHJNMVptTTVtdTNoUTdtc2ZlbnhMY3lpN3paN3A3aVZydlVqMExFX1dpbk81WUFJb053aGt5SzZITlpn0gG_AUFVX3lxTE8yMmhPUEhvUmw4VjM3aGJ4QVN4Z2RiRmo4VlZ1Xzl5ek94X19jbVQxTkhPbm4xczVPUDJsMTFkNWZOZkszSHVzSkRrN2U2d2l5MFd5RlJvVVJlNE9LTEE5MVJScUZMWU41UEFJY2NFQWxKNURSZTVOYXI2UG1rdXNERW1Ra1RQSXRXaUZxY0gwNDVLVnJweFpidHI2Y01ZcjNsNjJ2Q0x0RU9CbXdNQU8zUXF6MU9wbjhYeXhJa1U4?oc=5"
-        }
-      ],
-      "quality": "Headline-extracted; verify source",
-      "announcement": {
-        "date": "2026-11-30",
-        "status": "first_reported",
-        "checked_at": "2026-11-30T03:24:11Z",
-        "check_status": "ok",
-        "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWGhOQUx0LWI3WHJtMnhocDhMOTYzNW5Za0F6bW1XT3pHQmJxQTNMOHFxUHY4UVZBbmcyY0xabXAtVkNvenhGQkhQeVQ0UXB2a192YVFoUEpXOHVNNFJFdFpUYUdhenBYUzBwNVBTZnJsZHpId3FadWlKd2c0N09SdTZnVFV6ZWt5dGJvNWN1UjNEeENRR0VHeHgxX016aE5teGtrUDNfRnJWeGcxSmVXMlhhcWZyUUxFcjJNRWUxWkFySXBveF9tcmowQWNqQU1GNm1QSGVMN3ZEd2tRUGl2Ui1na1hwTFp6TkxSZnpReEE?oc=5",
-        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
-      },
-      "location": {
-        "country": "India",
-        "country_code": "IN",
-        "region": "Asia-Pacific",
-        "status": "reported",
-        "source_url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
-        "note": "Company location stated in headline; not verified headquarters."
-      }
-    },
-    {
       "id": "7413c0fa0f61f55231e2",
       "company": "Renerva",
       "amount": 1500000,
@@ -7789,7 +7829,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-11-30T21:44:00Z",
       "first_seen_at": "2026-12-01T03:51:36Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Renerva Closes $1.5 Million Financing Ahead of Planned FDA 510(k) Submission for Renerva Terminus\u2122 Nerve Capping Device",
       "sources": [
         {
@@ -7975,7 +8015,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-11-30T18:02:09Z",
       "first_seen_at": "2026-12-02T04:23:39Z",
-      "last_seen_at": "2026-12-02T04:23:39Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Mercor Raises $750 Million at $20 Billion Valuation",
       "sources": [
         {
@@ -8032,60 +8072,6 @@
       }
     },
     {
-      "id": "d7f1b8eb1d99283ae6a5",
-      "company": "Trella",
-      "amount": 22000000,
-      "currency": "$",
-      "stage": "Pre-Series C",
-      "published_at": "2026-11-30T17:29:50Z",
-      "first_seen_at": "2026-11-29T21:18:03Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
-      "headline": "Trella raises $22m pre-Series C round led by Beltone and Verod-Kepple",
-      "sources": [
-        {
-          "name": "Unite.AI via Google News",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSWp5cFIwX0UwQkU2VGNicjVMdF9VZk53ZTZ1STFpbkhhU043QVNGc2ppZVRSd3hyREQ2Y0RqaU44OGNKZExYV29UVzEzenlISjZhVG5xV1gtdFczcWl3NTVSU1VhN215WHpJWGpCcVN3LTI4OVlOQVFHY2h5akdCTFoyU0hqQlBTcWIw?oc=5"
-        },
-        {
-          "name": "FWDStart via Google News",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc09vMHFXVnV3dU1JcGJSX1htcmxqVGxEWnl6dmdPN2Fqa2kwZHB0SUprVlJVN1VSdHZNYnZ4RVRIVjJrUy1oUVdSbXlyaU5FUExiSi1kWTEzejg5VWl6VXhhY2RXdmhkRE14aGZkUjdZLUxhUlFTQ2RobjVqeTJ5V0ZKdnZIeEVHamZZcVZjWW5HSXJtOUtmRi0wRGxJMHdsYlMzeE9xaDNoZW1FVlBiZGFzTXY3OU0?oc=5"
-        },
-        {
-          "name": "- Disrupt Africa via Google News",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjlWVjhLU2hZejFHR2J4a2dXQTU5WTZtby1wa1F0WFhuVWtSTmF3OUNyeGh1WXR2V0t2N0JCdklfVVFtZ2RhZ05WS2luSHZpRDhyZjlRVG5uNHNjSHRqczk1Rk44czlmemxYUmY0Y1VvRGkwM19STkNXSkVmYzhVcUpZclpQM290TWl6ZFJWSjJ2WUtvMjNtNHFqbGJtQ0hGc2txUkszREVxMzdkWlE?oc=5"
-        },
-        {
-          "name": "FinSMEs via Google News",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWGxxODdlVWZDT3o0d3RhZUExOGtQa1NsVjlqbS03bWstYmRHX2xRenJGZ3RVVTNLenV6REtqdlVDVHcyenlNRWFrajYyamVXdGV2Uk5QM2l4dDk5NkQ4SVZ3eDhlU3UxS1MxN043aG5rNDFaaUIxZ3U4ZjA3djNXV2VmMmk?oc=5"
-        },
-        {
-          "name": "Dailynewsegypt via Google News",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdkp4WFdtTDkyWmpiTmhhTHZzV2hrMFVOY2VSTVpibmZkbWl6bDM1YktYeXU0NHk4ZFQ0Ymozbno4ZExMelE1YXJjMzV3VmFxNXcyMkh4QU1jV3Q2NjNBRGZ2NE5yYkUxenhCWjMzNGstdzYyTVFKQWN1MHh0YkFVd0hqU1FETm56cXJqcnhsR1luQTVsX1VGazJwTmNZTWlvemdhZl9SMVdUMXc?oc=5"
-        },
-        {
-          "name": "My Startup World via Google News",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcUVEX1lKWkoyVm1PNlA1LTJ3RE5WQTZMb0VyeTRMNkJZel91Nm53Q1Rzd3Jvck5oT2gyUmZNUXJqSkxkUl81dUJTTWR4TGVWNEFHZ184cmxldVpabWJweHU5a1liRmxTV0JUQURtcnl6VGk0VktYM2g4UTJQNlBGc1VTQnM?oc=5"
-        }
-      ],
-      "quality": "Headline-extracted; verify source",
-      "announcement": {
-        "date": "2026-11-29",
-        "status": "first_reported",
-        "checked_at": "2026-11-29T21:18:03Z",
-        "check_status": "ok",
-        "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc09vMHFXVnV3dU1JcGJSX1htcmxqVGxEWnl6dmdPN2Fqa2kwZHB0SUprVlJVN1VSdHZNYnZ4RVRIVjJrUy1oUVdSbXlyaU5FUExiSi1kWTEzejg5VWl6VXhhY2RXdmhkRE14aGZkUjdZLUxhUlFTQ2RobjVqeTJ5V0ZKdnZIeEVHamZZcVZjWW5HSXJtOUtmRi0wRGxJMHdsYlMzeE9xaDNoZW1FVlBiZGFzTXY3OU0?oc=5",
-        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
-      },
-      "location": {
-        "country": null,
-        "country_code": null,
-        "region": null,
-        "status": "unknown",
-        "source_url": null,
-        "note": ""
-      }
-    },
-    {
       "id": "3196c72d430addc3bd72",
       "company": "EVerZom-led SATURN consortium",
       "amount": 13300000,
@@ -8125,9 +8111,9 @@
       "amount": 5000000,
       "currency": "$",
       "stage": "Seed",
-      "published_at": "2026-11-30T15:29:09Z",
+      "published_at": "2026-11-30T15:25:03Z",
       "first_seen_at": "2026-11-30T15:20:03Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Hardshell Raises $5M Seed Round to Secure the Data Layer of Enterprise AI",
       "sources": [
         {
@@ -8257,7 +8243,7 @@
       "stage": "Seed",
       "published_at": "2026-11-30T15:00:00Z",
       "first_seen_at": "2026-11-30T15:20:03Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Rival Security Raises $10M Seed Round for Pay-Per-Success Cybersecurity Agents",
       "sources": [
         {
@@ -8333,7 +8319,7 @@
       "stage": "Seed",
       "published_at": "2026-11-30T14:04:00Z",
       "first_seen_at": "2026-11-24T00:51:00Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "AI investment startup Supertake raises $20m",
       "sources": [
         {
@@ -8419,7 +8405,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-11-30T14:00:00Z",
       "first_seen_at": "2026-11-30T15:20:03Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "KICKS CREW Raises $15 Million Series Pre-B Led by Kickstart Ventures and Backed by NBA Stars",
       "sources": [
         {
@@ -8555,7 +8541,7 @@
       "stage": "Series B",
       "published_at": "2026-11-30T13:00:00Z",
       "first_seen_at": "2026-11-30T15:20:03Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Archimedes Vascular Secures $16 million Series B Financing for a Novel Device Treatment for Uncontrolled Hypertension",
       "sources": [
         {
@@ -8682,60 +8668,6 @@
       }
     },
     {
-      "id": "7663f5b9c6da7dd54a7f",
-      "company": "MediWound",
-      "amount": 19200000,
-      "currency": "$",
-      "stage": "Series A",
-      "published_at": "2026-11-30T12:30:00Z",
-      "first_seen_at": "2026-11-30T15:20:03Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
-      "headline": "MediWound Announces Exercise of Series A Warrants for Proceeds of $19.2 Million",
-      "sources": [
-        {
-          "name": "StreetInsider via Google News",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRG9HZVRVeTlYa1c2Zi1INkhMZjZCWERhRWFndnVpREd0MW5VanJKc0M4TDkxbUpfQTdCWEJWcERhRk1wOVBCRldhbWRPUk4zeDZLSDZUYVhJbllyOUVlWm1fTENFVDBzd0ozV3RUZXIyamRXYkxuQlYzVjFMNGpFM0dvSVl0LWFvT2QzeTB3azdHeElTbGF2NHFVZWlkWVl1Tko1Z3QzUUJVNk5DMzFKVkRjdzh5X28?oc=5"
-        },
-        {
-          "name": "GlobeNewswire via Google News",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQmVtRTIxVTJTYXFjRU53Znp3N3JCQzNXUVhSY21PZ0FjN3lqaks3NklpeEFSNGdCOTlRaVFJbnZ6SHFWVkFmekszazlCMTJZT1JVdG85a1VFbkowcHBDX3hLUVJHWk5fNUhkcnNVSWdYb2dWS0puSmIzVTNjZUgxQk1IczdmYTdXV3I2Z1hDa25kT1NoRkhQUmpERGktZEg5XzJTdXZoRW9Nd3ZWbGN1d192Sjd0U0QtYkJxVXJEVDRVZ1FFUjZEMUhQRFVlVU13a3RWU0xacHhjY0sxUHB2MFYzZHBmZEFyNnc?oc=5"
-        },
-        {
-          "name": "Quiver Quantitative via Google News",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZjl5Z2xTREE1cXZVZ3lxMDl5MUJ4M0taWkpNdmR1c25NNFhhZUR1VlZVamZlWmhzZTVWZWctbEZ3T0swTERSQnVnSzdkTTZDV2d4UkcxNkhHWEd4RGlkcm1Nc195cUc5c3B5TGc3cE81b0otdXBRRXM4UDBHcHQ4cnZvbFpRSGRRWVJ6c3RNd3h6cjJ1WHI5S19XVTlOYVU2WUhTRFhubnNCTG1GWEZya3NGUUhsYzJ6U3JhTzktdzhreEZZeEE?oc=5"
-        },
-        {
-          "name": "TipRanks via Google News",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTTAzSzlFaDNMMS05aTdmWHBJelR0aXdKRnU4T2diQkNLU0RWcFYtM0tpbU1jRmdlR2R0RGxLaE1hNFlDN3ZDZG5mX2J6aEJuQjZJNG5IaWxZS3dJOXVvWjlTX3JrU0NROTU0WVFmRjJBbllIUld3b0stMktuZWhQTXhNVV9mazdiZEhGLU1JTHNKZ3NkX3dVQU8xdEdVQ2dLTnV1Unpwa1A0TEh4a3lrX0FEc2prODNZRl9J?oc=5"
-        },
-        {
-          "name": "Dealroom via Google News",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWktpcEtEOE5MY0xBNXlSRnJIcFlId0xuZ1ZYU2RuV0pVcGRSd2VFV0hMNThoYnRWV3lZbG04M0xsekdsa2tOdERETHN6VkxFX1dUeFhveEQ3Szd1elZkZlNpOURvbkxaVkdEVEkzdS13b2FrR0FEXzVzZmlSaHFzQ1BTWWNLNDZiWDdxUjhHb09XZm9DQkdB?oc=5"
-        },
-        {
-          "name": "Yahoo Finance via Google News",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSkhnM2daQ1hEMlVJdFYtVlRpZko5UzhzeWxqa3pwZGVaZk9ETXZLOG1tU0JFWHVZVEpHdmZFUXlFem93TGZCa2pYM3p1UEJNVFpTOUROWTRjQU1fNy0wS2xMZFd2aURFczZRdG1VQlpIZkp1LUVKTnllUmtLWFN2WlQyWURaSmlHaUpqQURqTlFOSU4waWs1R3JMTlktU1l5WURtM3hETU4?oc=5"
-        }
-      ],
-      "quality": "Headline-extracted; verify source",
-      "announcement": {
-        "date": "2026-11-30",
-        "status": "first_reported",
-        "checked_at": "2026-11-30T15:20:03Z",
-        "check_status": "ok",
-        "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRG9HZVRVeTlYa1c2Zi1INkhMZjZCWERhRWFndnVpREd0MW5VanJKc0M4TDkxbUpfQTdCWEJWcERhRk1wOVBCRldhbWRPUk4zeDZLSDZUYVhJbllyOUVlWm1fTENFVDBzd0ozV3RUZXIyamRXYkxuQlYzVjFMNGpFM0dvSVl0LWFvT2QzeTB3azdHeElTbGF2NHFVZWlkWVl1Tko1Z3QzUUJVNk5DMzFKVkRjdzh5X28?oc=5",
-        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
-      },
-      "location": {
-        "country": null,
-        "country_code": null,
-        "region": null,
-        "status": "unknown",
-        "source_url": null,
-        "note": ""
-      }
-    },
-    {
       "id": "393c795a1b1f18580b18",
       "company": "Future Mineral",
       "amount": 350000,
@@ -8770,6 +8702,56 @@
       }
     },
     {
+      "id": "6439f1d3249d41755ec5",
+      "company": "Kepler",
+      "amount": 430000000,
+      "currency": "$",
+      "stage": "Series D",
+      "published_at": "2026-11-30T12:29:34Z",
+      "first_seen_at": "2026-11-30T15:20:03Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
+      "headline": "Kepler raises $430M Series D, becomes Canada's first space unicorn",
+      "sources": [
+        {
+          "name": "Payload Space via Google News",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZjc2R0IwTVM3WjFsMDlpUE5BZUtxOUF3MVN2WURwVGdVaFczZDFrSXNBVGU5QVBZeUlaZzF4SjM0S1lrZGdZODlxYnNOZHRodHdaTktkUUpWS3F6cHlfTEh5VFVHZVNCeXlQTVpxT3Y4M2pieHF5UGllNEtvMV9hdDQtZjZQUQ?oc=5"
+        },
+        {
+          "name": "Dealroom via Google News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTFl0VkwyWkw3ckRmSi1XMHVXaXJoYnVqeDhZMWNnaDNZMEpnYmhTTHVKX0hkTUlzODJ2UlF3YzNDRE5ra0NRRWtTd0Z1Y1ZiSFNTazhhT0hYYkk5UnE3S09mQTVkVEVVZTQ2WUxvdFVxUkx6RHJPeDVUTHRmdnZMUFZsZ1NtNURrak0weEMzOEhfVndSMWs2T2NxNlBZU0U?oc=5"
+        },
+        {
+          "name": "GlobeNewswire via Google News",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNR0RxWWpWekVkTExIdU1xLVpwVlhBR3NaaFVsLVNyTXFoTFBoSF9MSnV6dmI1bTR4MGI5OWV1NE83OC10cXkxSGZrTDZ6ZWdLX1A2TW1hVTNlWXppTU12RV9aT093SnpJSHBNNHcyd2RiTlYtRVJCY0FDZFJnRFJQNnJZX3A2V3JXOXdYWkZjekl2TnNkNWdNTnduLWdSSWgzaXQ1Y2N0YXptS3ZqT0J4MHI1S0lwR1hGTXo5d0RpUE80al9ZOGU5YUtFdlZ3bUU5SE9La2YxWjRLVEFJcll6eG95Q2xqVU5rVkpLZ3UwZFg?oc=5"
+        },
+        {
+          "name": "The Manila Times via Google News",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONENmOFk2LVR0akhYTHRQUlUyYnJMRExjZnV0MFRQbG90UW5JT25SR3JRbmhTQ1VZSWFYSTRmOHBCX1d0SmRINFVBYVFaM3d2WldGVjdKYXViWDQ2RG5ZdnR5dmlWd1l4TWp0T3djZkx0ZXhzNWpqTFVVZzVOTDkzWUU1eHY0QzQ2cnpDZEo0OTJpUHAtRmNrUHFUZ1hiQ05KaVBMMDJwcWNEb0hNR0J6SkE2NkU3cFdZVFJIQlNIbzhxckZyWTR3MFZLZG0tMFVxaWlpQk04OW1tUzNObDZkSnFFcXJGWktZV01rN3V2VjVCQnJSdXhBX9IB-AFBVV95cUxONENmOFk2LVR0akhYTHRQUlUyYnJMRExjZnV0MFRQbG90UW5JT25SR3JRbmhTQ1VZSWFYSTRmOHBCX1d0SmRINFVBYVFaM3d2WldGVjdKYXViWDQ2RG5ZdnR5dmlWd1l4TWp0T3djZkx0ZXhzNWpqTFVVZzVOTDkzWUU1eHY0QzQ2cnpDZEo0OTJpUHAtRmNrUHFUZ1hiQ05KaVBMMDJwcWNEb0hNR0J6SkE2NkU3cFdZVFJIQlNIbzhxckZyWTR3MFZLZG0tMFVxaWlpQk04OW1tUzNObDZkSnFFcXJGWktZV01rN3V2VjVCQnJSdXhBXw?oc=5"
+        },
+        {
+          "name": "Wowtale via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBwTHBkMkFhMXhQOUpmX2o2MHVyQlZyMmU5TTlqeHE0Mmcxcm12aWwzbG5ZT1B0ZWVUTlZPREtqSUpRRWpGcE1jZVVsS0tzeXVXRWpF?oc=5"
+        },
+        {
+          "name": "Private Capital Journal via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONldMb2g0YzFkQ0h2UzR3ZlQ0SDhFZmRYTmRVUG8yQVR6ZGJkb2xkeDM5TGhMQ0pQYUFGelNOZlVLVUxwTEZJQ3ZxNzFmc3dHRldtc2dBVTg5YkIwNHdrSTJEZXRXMEM0OElrMHllT0tHZndreUw2MVI5MWU0NEdXV1plSnZXMmxSc1E?oc=5"
+        }
+      ],
+      "quality": "Headline-extracted; verify source",
+      "announcement": {
+        "date": null,
+        "status": "unverified"
+      },
+      "location": {
+        "country": null,
+        "country_code": null,
+        "region": null,
+        "status": "unknown",
+        "source_url": null,
+        "note": ""
+      }
+    },
+    {
       "id": "ff6f33c4596714b68d72",
       "company": "Verra Space",
       "amount": 3000000,
@@ -8777,7 +8759,7 @@
       "stage": "Pre-seed",
       "published_at": "2026-11-30T12:17:30Z",
       "first_seen_at": "2026-11-30T15:20:03Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Verra Space raises $3M pre-seed to build physics AI for a crowded orbit",
       "sources": [
         {
@@ -8815,7 +8797,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-11-30T12:01:08Z",
       "first_seen_at": "2026-11-30T15:20:03Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Core Scientific Secures $1.125 Billion Delayed-Draw Bridge Credit Agreement",
       "sources": [
         {
@@ -8851,56 +8833,6 @@
         {
           "name": "Business Wire via Google News",
           "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxObzhlc2Q3LUdQSHc3aVN2c1RZUUJReGttbURvd2FRZUpmYTVOdmxhWGFxVWltUU45QkxHNDJ4SGtuNnQ4LUZSOXBVVUR0M2g4anprLTZzRDlPSmZzaDJyVnk0M2VROWE3TDFsLXFsRVd1NVl4akNRdEVZdUkzWFNtLWJNY1hvQWhYOFNjcjNkODBKQ3JjejNKUElzZkVyY3M1Q1Q4RnUxX002QUJWbF9FdWl0b3NySk5aYVZMV0d4cHJ4b0N3TUxjZnlQMFVWN0FBMTkzMUFCTGxwQ09Rb3lseE5WbkR3YVI1dW5aWHJSVkhYTndsWmhlOG5jMS1qYXlfVzdVWlJOYktnaTU4?oc=5"
-        }
-      ],
-      "quality": "Headline-extracted; verify source",
-      "announcement": {
-        "date": null,
-        "status": "unverified"
-      },
-      "location": {
-        "country": null,
-        "country_code": null,
-        "region": null,
-        "status": "unknown",
-        "source_url": null,
-        "note": ""
-      }
-    },
-    {
-      "id": "6439f1d3249d41755ec5",
-      "company": "Kepler",
-      "amount": 430000000,
-      "currency": "$",
-      "stage": "Series D",
-      "published_at": "2026-11-30T12:00:00Z",
-      "first_seen_at": "2026-11-30T15:20:03Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
-      "headline": "Kepler Raises $430M USD Series D Led by Georgian to Scale Real-Time Space Infrastructure",
-      "sources": [
-        {
-          "name": "Payload Space via Google News",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZjc2R0IwTVM3WjFsMDlpUE5BZUtxOUF3MVN2WURwVGdVaFczZDFrSXNBVGU5QVBZeUlaZzF4SjM0S1lrZGdZODlxYnNOZHRodHdaTktkUUpWS3F6cHlfTEh5VFVHZVNCeXlQTVpxT3Y4M2pieHF5UGllNEtvMV9hdDQtZjZQUQ?oc=5"
-        },
-        {
-          "name": "Dealroom via Google News",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTFl0VkwyWkw3ckRmSi1XMHVXaXJoYnVqeDhZMWNnaDNZMEpnYmhTTHVKX0hkTUlzODJ2UlF3YzNDRE5ra0NRRWtTd0Z1Y1ZiSFNTazhhT0hYYkk5UnE3S09mQTVkVEVVZTQ2WUxvdFVxUkx6RHJPeDVUTHRmdnZMUFZsZ1NtNURrak0weEMzOEhfVndSMWs2T2NxNlBZU0U?oc=5"
-        },
-        {
-          "name": "GlobeNewswire via Google News",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNR0RxWWpWekVkTExIdU1xLVpwVlhBR3NaaFVsLVNyTXFoTFBoSF9MSnV6dmI1bTR4MGI5OWV1NE83OC10cXkxSGZrTDZ6ZWdLX1A2TW1hVTNlWXppTU12RV9aT093SnpJSHBNNHcyd2RiTlYtRVJCY0FDZFJnRFJQNnJZX3A2V3JXOXdYWkZjekl2TnNkNWdNTnduLWdSSWgzaXQ1Y2N0YXptS3ZqT0J4MHI1S0lwR1hGTXo5d0RpUE80al9ZOGU5YUtFdlZ3bUU5SE9La2YxWjRLVEFJcll6eG95Q2xqVU5rVkpLZ3UwZFg?oc=5"
-        },
-        {
-          "name": "The Manila Times via Google News",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONENmOFk2LVR0akhYTHRQUlUyYnJMRExjZnV0MFRQbG90UW5JT25SR3JRbmhTQ1VZSWFYSTRmOHBCX1d0SmRINFVBYVFaM3d2WldGVjdKYXViWDQ2RG5ZdnR5dmlWd1l4TWp0T3djZkx0ZXhzNWpqTFVVZzVOTDkzWUU1eHY0QzQ2cnpDZEo0OTJpUHAtRmNrUHFUZ1hiQ05KaVBMMDJwcWNEb0hNR0J6SkE2NkU3cFdZVFJIQlNIbzhxckZyWTR3MFZLZG0tMFVxaWlpQk04OW1tUzNObDZkSnFFcXJGWktZV01rN3V2VjVCQnJSdXhBX9IB-AFBVV95cUxONENmOFk2LVR0akhYTHRQUlUyYnJMRExjZnV0MFRQbG90UW5JT25SR3JRbmhTQ1VZSWFYSTRmOHBCX1d0SmRINFVBYVFaM3d2WldGVjdKYXViWDQ2RG5ZdnR5dmlWd1l4TWp0T3djZkx0ZXhzNWpqTFVVZzVOTDkzWUU1eHY0QzQ2cnpDZEo0OTJpUHAtRmNrUHFUZ1hiQ05KaVBMMDJwcWNEb0hNR0J6SkE2NkU3cFdZVFJIQlNIbzhxckZyWTR3MFZLZG0tMFVxaWlpQk04OW1tUzNObDZkSnFFcXJGWktZV01rN3V2VjVCQnJSdXhBXw?oc=5"
-        },
-        {
-          "name": "Wowtale via Google News",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBwTHBkMkFhMXhQOUpmX2o2MHVyQlZyMmU5TTlqeHE0Mmcxcm12aWwzbG5ZT1B0ZWVUTlZPREtqSUpRRWpGcE1jZVVsS0tzeXVXRWpF?oc=5"
-        },
-        {
-          "name": "Private Capital Journal via Google News",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONldMb2g0YzFkQ0h2UzR3ZlQ0SDhFZmRYTmRVUG8yQVR6ZGJkb2xkeDM5TGhMQ0pQYUFGelNOZlVLVUxwTEZJQ3ZxNzFmc3dHRldtc2dBVTg5YkIwNHdrSTJEZXRXMEM0OElrMHllT0tHZndreUw2MVI5MWU0NEdXV1plSnZXMmxSc1E?oc=5"
         }
       ],
       "quality": "Headline-extracted; verify source",
@@ -8985,7 +8917,7 @@
       "stage": "Seed",
       "published_at": "2026-11-30T11:06:21Z",
       "first_seen_at": "2026-11-23T20:09:03Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Robotics Firm Embo Raises $110M Seed Round Led by Andreessen Horowitz",
       "sources": [
         {
@@ -9065,7 +8997,7 @@
       "stage": "Series B",
       "published_at": "2026-11-30T10:42:17Z",
       "first_seen_at": "2026-11-30T15:20:03Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Ziina Raises $52M in Series B Funding",
       "sources": [
         {
@@ -9111,7 +9043,7 @@
       "stage": "Series C",
       "published_at": "2026-11-30T10:00:42Z",
       "first_seen_at": "2026-11-30T15:20:03Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Finnable raises $43m in Series C funding to grow lending portfolio",
       "sources": [
         {
@@ -9179,7 +9111,7 @@
       "stage": "Series C",
       "published_at": "2026-11-30T09:02:07Z",
       "first_seen_at": "2026-12-03T15:53:09Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Digua Robotics Secures $400M Series C Financing Led by Kailian Capital\u2019s Continued Increased Investment, Taking Leading Position in Robot Infrastructure Track with Integrated Software and Hardware Layout",
       "sources": [
         {
@@ -9209,7 +9141,7 @@
       "stage": "Seed",
       "published_at": "2026-11-30T09:00:58Z",
       "first_seen_at": "2026-11-25T19:55:32Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Egyptian climate-tech startup NoorNation raises $1.05m seed round",
       "sources": [
         {
@@ -9255,7 +9187,7 @@
       "stage": "Series D",
       "published_at": "2026-11-30T09:00:00Z",
       "first_seen_at": "2026-11-30T15:20:03Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Riverlane Raises $140 Million Series D Round to Deepen Its Global Lead in Quantum Error Correction (QEC) Technology",
       "sources": [
         {
@@ -9421,7 +9353,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-11-30T08:14:05Z",
       "first_seen_at": "2026-11-30T15:20:03Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "UAE Fintech Startup Ziina Raises USD 52M to Expand Consumer Financial Services",
       "sources": [
         {
@@ -9451,7 +9383,7 @@
       "stage": "Pre-seed",
       "published_at": "2026-11-30T08:00:00Z",
       "first_seen_at": "2026-11-30T15:20:03Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "NOW VISION CLOSES \u20ac2 MILLION PRE-SEED ROUND LED BY TECHSHOP CAPITA",
       "sources": [
         {
@@ -9497,7 +9429,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-11-30T07:33:58Z",
       "first_seen_at": "2026-11-30T15:20:03Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "India: Spacetech startup Astrobase raises $75m funding led by Peak XV Partners",
       "sources": [
         {
@@ -9557,7 +9489,7 @@
       "stage": "Series B",
       "published_at": "2026-11-30T06:00:00Z",
       "first_seen_at": "2026-11-30T15:20:03Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Physical AI startup Ripik.ai raises $14 million from Gaja Capital, Accel, others",
       "sources": [
         {
@@ -9646,6 +9578,116 @@
       }
     },
     {
+      "id": "d562d4f2254fd843429f",
+      "company": "Astrobase",
+      "amount": 75000000,
+      "currency": "$",
+      "stage": "Series A",
+      "published_at": "2026-11-30T04:09:38Z",
+      "first_seen_at": "2026-11-30T03:24:11Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
+      "headline": "Spacetech startup Astrobase raises $75 million in funding round led by Peak XV Partners",
+      "sources": [
+        {
+          "name": "TechCrunch Startups",
+          "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
+        },
+        {
+          "name": "Moneycontrol.com via Google News",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWGhOQUx0LWI3WHJtMnhocDhMOTYzNW5Za0F6bW1XT3pHQmJxQTNMOHFxUHY4UVZBbmcyY0xabXAtVkNvenhGQkhQeVQ0UXB2a192YVFoUEpXOHVNNFJFdFpUYUdhenBYUzBwNVBTZnJsZHpId3FadWlKd2c0N09SdTZnVFV6ZWt5dGJvNWN1UjNEeENRR0VHeHgxX016aE5teGtrUDNfRnJWeGcxSmVXMlhhcWZyUUxFcjJNRWUxWkFySXBveF9tcmowQWNqQU1GNm1QSGVMN3ZEd2tRUGl2Ui1na1hwTFp6TkxSZnpReEE?oc=5"
+        },
+        {
+          "name": "TechCrunch via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWi1uc2I3eTdOOTJ5MzNGNU80QmRaX0tiRXhSb2U4ekgtR09iWk5Yb2FVcFMzdDFRVHRRQ0d1QmZxQ0lSeFMySVN2b1M2b29PY1lPUkRJc3dOV0tRSWpSQm95OEw2Nmh1eUR4WTctZnN2cXF4bGpQN3hLZjV2Z0FFMlB2aDB0OGw3UV9ySmhPNUM2QTdpRThnakN6SkZSR1lYQnI0?oc=5"
+        },
+        {
+          "name": "Universe Space Tech via Google News",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZUp5aW5sQUNaMTNBQ1Y1UGEtSlRteE12bmg1LVhVYUliRE5rcTUxUkF0WUxhZnliV0paSGRXZktsbnA4YVoycVA3QVRuNzhjVXRTVlhEUERFRU9tUmh3MElnZ3BRY3FnbmhyREoxdm5IQndMY18xUEs3VGc1Tzd3aE5qWFpYU2Zsb2VKa1llclY4YVlv?oc=5"
+        },
+        {
+          "name": "The Economic Times via Google News",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdkNSODZ6eDlwM2RvQVpFbk9OTG9QODA1dF9NeTVaMGtyb3BpSVctOV9EMHc3Tkx1dGQtSWhtRTJtbWFNdjhHY3Jmcmd2ajlfOEZkNUZiSC1US2pYdkdqNFktU3lNN240UzV6dFp2aE0wbmRDNk91T3YyZktUT3M1VHpNY2Vhc3lZRDVtaTRuVWhQb2s3c19QVm1aNC1WaTgxM2hwYmxkNGRGNDluSERUQjVPd3NFWHRGMzdDOUJOZURJY2xuMUlxRjJlZHF3RmxLSnJpV0JmenJ3YlpiZ0lCV09SNFRFeHVG0gHuAUFVX3lxTE91MjlpZWdjR3FKQVdsZXRqV0JFck1EQWFBMGdBNV84YWZSNkR6UVNEX09ma2pFQnZENmJZTVpMQ3Z4eXd2cXhFWWtaMlEyM0VxdWpEVmE3VlU4ZmVaUXRqaGxGZXRTUGxPbl8xSVZkZXNzNmRFOU5wdzhaTjNrSDZoMzNseXVabF8yeTR4UXRrczFrYXd2Sk9uOEV6WDFSc0pkakVmNHVVZm1SWVdFVlJVZGNrRzYxWWpVUXZWeDRtcEFyaV93eTRiOXF3cXlPUlI0LVNwTjBNd1QyQVpoYkgyZlAxSm9JQ0YwVXpkRlE?oc=5"
+        },
+        {
+          "name": "Unite.AI via Google News",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWkRab2h0U01rN0lhUHJiOXMwSW5BdG5Tb3FqTmRCNExsMU9IWmZWektCaDdzLUdTY2M4NGRKLXVkV1JqcGxTT0dFZjdmM1UyczNZWmtWRFRKUmpQSXR1cERKOTBuRUFENGp4VmJxcEZWRGFObU56XzlmOW1GeWxaSW5Qd0Z5aHVLQzBWUy1CbllwdE9M?oc=5"
+        },
+        {
+          "name": "ET Entrepreneur via Google News",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQXlTZVIxYjA0bEtyZGhpaWd1aHdCQURCYV96aXd6OHAwbUVXR19ySXlWQUI4ZEV6eUJWN01tcU96eVV6N3dKSkZYVW9OY1J1QzFVOUVvWmxEYlh2NnZyREd5VHp2bDBNNUJLTHhjTlQ1YnZ1V3hFME5JMzhEZGQzYktuT2VwLWp4a1VDTTduX2NHUDRWWmdna0VrRHFuQ3FLOWp2cDFEU2FVbkw4dDlvOUhfUTZTb0VzZDA4Ui1WTGwzbEFPSWfSAcsBQVVfeXFMTWRweHZLNWVOYzhjRHQ5TkFIaWt3cW5XNGNCSkQ2S0ZWZVZvdXJfVzZ6ZHZ2TmxGbmEzQ05oT0xoS0xFZHVOV0EweWJEWmd4WFl6WlNuYzRfME9qeGJHVWZtdHR3RVNNRF94MjZJOTVPSXNkTXd0NHI0NnAybk9Db0cxM2JrRVRWQzcxaTg2eHg4YUh3V1M4bHhSOUFvMUZ3YzdJYlVpOFFXdUFxWWpWNTZZcnQ2d3kweUdKSmdFRlcyckFZVG5tNVBJc0k?oc=5"
+        },
+        {
+          "name": "BigGo Finance via Google News",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UNkxNUC1WMGk3ZGdFUEhvaEY3c2NvdEVydVk1MzRwdXQ0VUthaXE5cE1jTHpzQkY4RDUtZWdsa3BpWTZmdG1pdUdYV1F4dnpLNWtTTk9PcGVQaEMyTHE1eHJkc3hfaEFPNUNjSm9aVUFDNXZRQnc?oc=5"
+        },
+        {
+          "name": "Moneycontrol.com via Google News",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWGhOQUx0LWI3WHJtMnhocDhMOTYzNW5Za0F6bW1XT3pHQmJxQTNMOHFxUHY4UVZBbmcyY0xabXAtVkNvenhGQkhQeVQ0UXB2a192YVFoUEpXOHVNNFJFdFpUYUdhenBYUzBwNVBTZnJsZHpId3FadWlKd2c0N09SdTZnVFV6ZWt5dGJvNWN1UjNEeENRR0VHeHgxX016aE5teGtrUDNfRnJWeGcxSmVXMlhhcWZyUUxFcjJNRWUxWkFySXBveF9tcmowQWNqQU1GNm1QSGVMN3ZEd2tRUGl2Ui1na1hwTFp6TkxSZnpReEHSAfYBQVVfeXFMTzlyZGxOYlJ3TmhDYkE2dnZ4SEdfUW5lNjJJeXRQb2hRZlJvMkg5Mm9UY1ctRmxyZnBhOUdvNlM0SnFBdVJFYXBHQ2wwaWV0cUo0UkRhN0xxbWlFVXlMZmRUVVg3a0dyMlh5TU9YVVN1Mlk1MWdITTgwM2hjdDdYcDhxNHduZG12ZWFta0tJbDhHSGwtOUFrbU9ETElnNGV5TzlZZ040TFZndDlOemgxV0xnMWdrbmQxUGxvYmFGNTNyY19FQ0Z1bmdhbS1pTXdKRUczOWR5LTlLOTBkeXBLYmRpcEFOQzZUZ3IxXzVVeWhuc19EbThn?oc=5"
+        },
+        {
+          "name": "https://ascendants.in/ via Google News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMGxLTDZTelFWWXBjeVFQamhiN01tOWF5WXpvZDhCd0c4NFd2X2tEM29ZeDJ5T0hsb2JDa0M3M05KeWlBX19oaE52Y2VuMUt4el9HS3JfZ2VHc0JzYXJ1clktR0xOaU1ldkd0VlZhRDE1djFoSDAtMlRUQ2RZX0RRUzZVZDJKRWhCOFpsaDBpcVFLTUFDV3ZTUlVNbW41Nms?oc=5"
+        },
+        {
+          "name": "NewsBytes via Google News",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbWR6WjBLNi15RmlCRUdCSzZZWWY0ODdXRVRlNldxXzV0MlVHeFRZckQ5V3ltbTU0WUJEY0lPMDdrcTBONHlrR1YzOWhzOE9sYThGMTFNTThkX0lqYjBBdmF3azBsWjdzelFVc2NGMWtLSXFRR3RxbHE3cmFUdVlvZzhOR1hiYWhiSWJpci1acHdSYUJRal9uNWc3X2dJQWdRam90R3lnRkFNZ3ZQSkJMSzM0aHI?oc=5"
+        },
+        {
+          "name": "jawlah.co via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFB0bUJjSFE3X293eVhoZnZMOVhxN2tmc1A0YXFrYjJBc2lqdTVFbzNuTklEZndrVTVDSkJTa1Q3VQ?oc=5"
+        },
+        {
+          "name": "Analytics India Magazine via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQUMtb05sNDVld2VzdjJ1T29xT3dRYThlMk9MeEZ0bmNLOHl3cEN1Skg1RVZLMTdKZmh2RzhLYUNKdlF3TjJaZFVqMTZSR3dLWnJETDlySC14anhSV3gzMFNITG9qanQ2ckVaSHJRdXk3b1BKeExyVVVxcDJWSWRSc014dU1kMEhrQ19ENG9sb1NRWTlaeGVDS3lVa1lQZmRNeHc?oc=5"
+        },
+        {
+          "name": "Wowtale via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96aXFnMExQTlNVcGpGZWFVbW5xMmhiQklwRzFBX20zVWxjQ0Q2bHN0YU52blhkSEpaRmpIVEF1bENDTHAtdVBrMVJOLWhMSnNPVE5J?oc=5"
+        },
+        {
+          "name": "Entrackr via Google News",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaEQzYlo0QVlQSURSOU4tVVk4RzhZUjV0ekNBLU5Vck1kMUxSNXY5WmFpRGdhc2EzMFlxTWV0SG5XUTNscTRSMHZ0VS1KNmpVcUZBN0xWajBSVkdISkhVbWdtVDFSZkdSTzRxUm5PeFRGSnp1UGVma0puTzItNVNmeTVkU1VTcG1Tbm5xbtIBjAFBVV95cUxOaEQzYlo0QVlQSURSOU4tVVk4RzhZUjV0ekNBLU5Vck1kMUxSNXY5WmFpRGdhc2EzMFlxTWV0SG5XUTNscTRSMHZ0VS1KNmpVcUZBN0xWajBSVkdISkhVbWdtVDFSZkdSTzRxUm5PeFRGSnp1UGVma0puTzItNVNmeTVkU1VTcG1Tbm5xbg?oc=5"
+        },
+        {
+          "name": "Tech Times via Google News",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQczZaV0FHYlRWRWt2ZXJXbk9nMkxSdHQ3OVdCNkNJRFgwRW1qSTRWd3hkTU1ZNXNpWXZHRjhLQVhiTzA5anpETnpzUy1vTThCR19EQTE5el96QnlXUjMydkozdkRCaTFYd25uOXMxdHk4YWZwMW1qUkVZcmhSUmJfLW1DSlVHVzdFWjhSNUl4bUdBeVllckhLVHlkU1FHeUJveGR6N2J2NU1RS2N3U2YyR2VzcnpVeUhUaDVyMFpVSVdRXzdZcGVWakQ4eXFZV0JMejc4eWJibWNndjV0?oc=5"
+        },
+        {
+          "name": "FlipItMoney via Google News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZUZiaGJWSHdaUDZNdjVKbUJ4ZFpTUGJuMDVrRmVUbTN0SS1wYlN4cmtFT1NXMkU3ckpqS0puVUx0THc5NWZTNkt4NldmS2pSS21aT2kxOGVXdkQ1dlJZQVA4NGk3N0VnMW5nc0duT3NpUnVsMnJzUE1IUkFOU0VBbFVveWtSV3o4QTVRbFl3QThuZWphVTlzZF9fM25zTEU?oc=5"
+        },
+        {
+          "name": "Livemint via Google News",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWk10Q2M1MmhtMEQ4SFRXcHBCb1VEZ3ZBWFB6RzNuSzlxdXVCUGhCLVNKeDJLYzFvdnJZWEc4Y3pUcWhNRklSSmVYVFNSc3BYdGlCWmQ0LUVpc1VUNUdXbWtZWldzME91cXN6aXhjcDlGamZGaHZtVkI3QTgtT25FMnFtUTg0ek1fWlNkSFBTaGxNYjlYUmJ5a1hHZW43TE83d3oyaDNDaDNKbmZIbC0ybHZvS0JMM1ltT0xEYnlPTE0tYUJsMF9lY1V4eTRObXRzQXNzd2pTTVotekdGbDl0Sm5R0gHnAUFVX3lxTE15QUNpYmUxTy1KbjZ0NlY4TF9LY3J4cDJnUWlBWGdMNGpzSVNWRnBRR2JOVXN5T1NBbTlpT1p1elpFLUFJZXFkR1JvNldyUjlCTjktb05LTTBFVzNuX2xkV2F6SHJFcEV4OFRzc1F4bk1DRFExczFNYmRnSEZJcG50VERzUlA3MzdwQTdteW1LelNfQnRoeWJQWUJ6YVhHNUNJcjNjUktWLURKVGM5dG9QZFNKc29vYlNBWGJXNlNNY2dYYy1oWVJzaXp5X2s0dUc2OHJjMEtITm40eVlIeVptb1BFQkFQVQ?oc=5"
+        },
+        {
+          "name": "OfficeChai via Google News",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeWUyZmMzQXI5eE1XNmFsUy1HenlPQWNxSVl2ZjNaeEoxLVVaTFotcndfWkFIa2doeER0dHpNZ3NvU1ZMc2NlOGtOM1JGcWMzNzI3dFkxdkItWEFLMDR1aGl2eEVULVlwZDU1cllyR2FNNmUtTFVOZjIwMnpxaDc0ME9aYXNDb2RCdWlCOGZOU0dXT0FrckFKX3FVTFFfc2VMUmZCRDNmLTJRTU1YRFYxVg?oc=5"
+        },
+        {
+          "name": "The Pioneer via Google News",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ01yODRtU0dvRDJLVk44bVZjRk1nRnRrMGRQb1Q2Tk41eTczWmdRSVNCTmtmbTl5RTNSWFNKaG1DLWVlcVZTT0VDRmhacThMTnk1V3JXMzRvU1o0SmNCQU9nek8tdXFHQmNBZndyc1FyaEd6N0JBTHJNMVptTTVtdTNoUTdtc2ZlbnhMY3lpN3paN3A3aVZydlVqMExFX1dpbk81WUFJb053aGt5SzZITlpn0gG_AUFVX3lxTE8yMmhPUEhvUmw4VjM3aGJ4QVN4Z2RiRmo4VlZ1Xzl5ek94X19jbVQxTkhPbm4xczVPUDJsMTFkNWZOZkszSHVzSkRrN2U2d2l5MFd5RlJvVVJlNE9LTEE5MVJScUZMWU41UEFJY2NFQWxKNURSZTVOYXI2UG1rdXNERW1Ra1RQSXRXaUZxY0gwNDVLVnJweFpidHI2Y01ZcjNsNjJ2Q0x0RU9CbXdNQU8zUXF6MU9wbjhYeXhJa1U4?oc=5"
+        }
+      ],
+      "quality": "Headline-extracted; verify source",
+      "announcement": {
+        "date": "2026-11-30",
+        "status": "first_reported",
+        "checked_at": "2026-11-30T03:24:11Z",
+        "check_status": "ok",
+        "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWGhOQUx0LWI3WHJtMnhocDhMOTYzNW5Za0F6bW1XT3pHQmJxQTNMOHFxUHY4UVZBbmcyY0xabXAtVkNvenhGQkhQeVQ0UXB2a192YVFoUEpXOHVNNFJFdFpUYUdhenBYUzBwNVBTZnJsZHpId3FadWlKd2c0N09SdTZnVFV6ZWt5dGJvNWN1UjNEeENRR0VHeHgxX016aE5teGtrUDNfRnJWeGcxSmVXMlhhcWZyUUxFcjJNRWUxWkFySXBveF9tcmowQWNqQU1GNm1QSGVMN3ZEd2tRUGl2Ui1na1hwTFp6TkxSZnpReEE?oc=5",
+        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
+      },
+      "location": {
+        "country": "India",
+        "country_code": "IN",
+        "region": "Asia-Pacific",
+        "status": "reported",
+        "source_url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+        "note": "Company location stated in headline; not verified headquarters."
+      }
+    },
+    {
       "id": "7d7963a29b0a0851ba85",
       "company": "Astrobase Space Technologies",
       "amount": 75000000,
@@ -9653,7 +9695,7 @@
       "stage": "Series A",
       "published_at": "2026-11-30T00:50:00Z",
       "first_seen_at": "2026-11-30T03:24:11Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Astrobase Space Technologies raises $75 million in Series A funding",
       "sources": [
         {
@@ -9756,49 +9798,15 @@
       }
     },
     {
-      "id": "7fc0027fe675800b990c",
-      "company": "Egyptian Transport-Tech \u2018Trella\u2019",
-      "amount": 22000000,
-      "currency": "$",
-      "stage": "Series C",
-      "published_at": "2026-11-29T12:19:40Z",
-      "first_seen_at": "2026-11-29T13:18:46Z",
-      "last_seen_at": "2026-12-03T15:53:09Z",
-      "headline": "Egyptian Transport-Tech \u2018Trella\u2019 Raises $22M Series C",
-      "sources": [
-        {
-          "name": "CairoScene via Google News",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORkVNUTRzb3Y2U0w5ZFRDcXQwQWxtMWZ3MGNCenFqUVNJdW9US2lVZERnQUdrMUNRbU0taVhwM3pBcXZCMEFxWkk3UnhnSmFoVkROS0cwR1lOZlF4N0UxZ1NHeUVMcnRSWnB1MlZfUktDclBSN3lFSVNSTWs2Z2xKUjM0c3lTNzQ4T3c?oc=5"
-        }
-      ],
-      "quality": "Headline-extracted; verify source",
-      "announcement": {
-        "date": "2026-11-29",
-        "status": "first_reported",
-        "checked_at": "2026-11-29T13:18:46Z",
-        "check_status": "ok",
-        "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORkVNUTRzb3Y2U0w5ZFRDcXQwQWxtMWZ3MGNCenFqUVNJdW9US2lVZERnQUdrMUNRbU0taVhwM3pBcXZCMEFxWkk3UnhnSmFoVkROS0cwR1lOZlF4N0UxZ1NHeUVMcnRSWnB1MlZfUktDclBSN3lFSVNSTWs2Z2xKUjM0c3lTNzQ4T3c?oc=5",
-        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
-      },
-      "location": {
-        "country": null,
-        "country_code": null,
-        "region": null,
-        "status": "unknown",
-        "source_url": null,
-        "note": ""
-      }
-    },
-    {
       "id": "f99f852409090750f521",
-      "company": "Egypt\u2019s Trella",
+      "company": "Egypt's Trella",
       "amount": 22000000,
       "currency": "$",
       "stage": "Pre-Series C",
-      "published_at": "2026-11-29T12:09:07Z",
+      "published_at": "2026-11-29T20:03:13Z",
       "first_seen_at": "2026-11-29T13:18:46Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
-      "headline": "Egypt\u2019s Trella Raises $22M In Pre-Series C Funding Round",
+      "last_seen_at": "2026-12-06T03:16:43Z",
+      "headline": "Egypt's Trella raises $22 million in pre-Series C round",
       "sources": [
         {
           "name": "Wamda via Google News",
@@ -9840,6 +9848,94 @@
       }
     },
     {
+      "id": "d7f1b8eb1d99283ae6a5",
+      "company": "Trella",
+      "amount": 22000000,
+      "currency": "$",
+      "stage": "Pre-Series C",
+      "published_at": "2026-11-29T14:22:03Z",
+      "first_seen_at": "2026-11-29T21:18:03Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
+      "headline": "Trella Secures $22M Pre-Series C After Reporting Profitability",
+      "sources": [
+        {
+          "name": "Unite.AI via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSWp5cFIwX0UwQkU2VGNicjVMdF9VZk53ZTZ1STFpbkhhU043QVNGc2ppZVRSd3hyREQ2Y0RqaU44OGNKZExYV29UVzEzenlISjZhVG5xV1gtdFczcWl3NTVSU1VhN215WHpJWGpCcVN3LTI4OVlOQVFHY2h5akdCTFoyU0hqQlBTcWIw?oc=5"
+        },
+        {
+          "name": "FWDStart via Google News",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc09vMHFXVnV3dU1JcGJSX1htcmxqVGxEWnl6dmdPN2Fqa2kwZHB0SUprVlJVN1VSdHZNYnZ4RVRIVjJrUy1oUVdSbXlyaU5FUExiSi1kWTEzejg5VWl6VXhhY2RXdmhkRE14aGZkUjdZLUxhUlFTQ2RobjVqeTJ5V0ZKdnZIeEVHamZZcVZjWW5HSXJtOUtmRi0wRGxJMHdsYlMzeE9xaDNoZW1FVlBiZGFzTXY3OU0?oc=5"
+        },
+        {
+          "name": "- Disrupt Africa via Google News",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjlWVjhLU2hZejFHR2J4a2dXQTU5WTZtby1wa1F0WFhuVWtSTmF3OUNyeGh1WXR2V0t2N0JCdklfVVFtZ2RhZ05WS2luSHZpRDhyZjlRVG5uNHNjSHRqczk1Rk44czlmemxYUmY0Y1VvRGkwM19STkNXSkVmYzhVcUpZclpQM290TWl6ZFJWSjJ2WUtvMjNtNHFqbGJtQ0hGc2txUkszREVxMzdkWlE?oc=5"
+        },
+        {
+          "name": "FinSMEs via Google News",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWGxxODdlVWZDT3o0d3RhZUExOGtQa1NsVjlqbS03bWstYmRHX2xRenJGZ3RVVTNLenV6REtqdlVDVHcyenlNRWFrajYyamVXdGV2Uk5QM2l4dDk5NkQ4SVZ3eDhlU3UxS1MxN043aG5rNDFaaUIxZ3U4ZjA3djNXV2VmMmk?oc=5"
+        },
+        {
+          "name": "Dailynewsegypt via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdkp4WFdtTDkyWmpiTmhhTHZzV2hrMFVOY2VSTVpibmZkbWl6bDM1YktYeXU0NHk4ZFQ0Ymozbno4ZExMelE1YXJjMzV3VmFxNXcyMkh4QU1jV3Q2NjNBRGZ2NE5yYkUxenhCWjMzNGstdzYyTVFKQWN1MHh0YkFVd0hqU1FETm56cXJqcnhsR1luQTVsX1VGazJwTmNZTWlvemdhZl9SMVdUMXc?oc=5"
+        },
+        {
+          "name": "My Startup World via Google News",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcUVEX1lKWkoyVm1PNlA1LTJ3RE5WQTZMb0VyeTRMNkJZel91Nm53Q1Rzd3Jvck5oT2gyUmZNUXJqSkxkUl81dUJTTWR4TGVWNEFHZ184cmxldVpabWJweHU5a1liRmxTV0JUQURtcnl6VGk0VktYM2g4UTJQNlBGc1VTQnM?oc=5"
+        }
+      ],
+      "quality": "Headline-extracted; verify source",
+      "announcement": {
+        "date": "2026-11-29",
+        "status": "first_reported",
+        "checked_at": "2026-11-29T21:18:03Z",
+        "check_status": "ok",
+        "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc09vMHFXVnV3dU1JcGJSX1htcmxqVGxEWnl6dmdPN2Fqa2kwZHB0SUprVlJVN1VSdHZNYnZ4RVRIVjJrUy1oUVdSbXlyaU5FUExiSi1kWTEzejg5VWl6VXhhY2RXdmhkRE14aGZkUjdZLUxhUlFTQ2RobjVqeTJ5V0ZKdnZIeEVHamZZcVZjWW5HSXJtOUtmRi0wRGxJMHdsYlMzeE9xaDNoZW1FVlBiZGFzTXY3OU0?oc=5",
+        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
+      },
+      "location": {
+        "country": null,
+        "country_code": null,
+        "region": null,
+        "status": "unknown",
+        "source_url": null,
+        "note": ""
+      }
+    },
+    {
+      "id": "7fc0027fe675800b990c",
+      "company": "Egyptian Transport-Tech \u2018Trella\u2019",
+      "amount": 22000000,
+      "currency": "$",
+      "stage": "Series C",
+      "published_at": "2026-11-29T12:19:40Z",
+      "first_seen_at": "2026-11-29T13:18:46Z",
+      "last_seen_at": "2026-12-03T15:53:09Z",
+      "headline": "Egyptian Transport-Tech \u2018Trella\u2019 Raises $22M Series C",
+      "sources": [
+        {
+          "name": "CairoScene via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORkVNUTRzb3Y2U0w5ZFRDcXQwQWxtMWZ3MGNCenFqUVNJdW9US2lVZERnQUdrMUNRbU0taVhwM3pBcXZCMEFxWkk3UnhnSmFoVkROS0cwR1lOZlF4N0UxZ1NHeUVMcnRSWnB1MlZfUktDclBSN3lFSVNSTWs2Z2xKUjM0c3lTNzQ4T3c?oc=5"
+        }
+      ],
+      "quality": "Headline-extracted; verify source",
+      "announcement": {
+        "date": "2026-11-29",
+        "status": "first_reported",
+        "checked_at": "2026-11-29T13:18:46Z",
+        "check_status": "ok",
+        "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORkVNUTRzb3Y2U0w5ZFRDcXQwQWxtMWZ3MGNCenFqUVNJdW9US2lVZERnQUdrMUNRbU0taVhwM3pBcXZCMEFxWkk3UnhnSmFoVkROS0cwR1lOZlF4N0UxZ1NHeUVMcnRSWnB1MlZfUktDclBSN3lFSVNSTWs2Z2xKUjM0c3lTNzQ4T3c?oc=5",
+        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
+      },
+      "location": {
+        "country": null,
+        "country_code": null,
+        "region": null,
+        "status": "unknown",
+        "source_url": null,
+        "note": ""
+      }
+    },
+    {
       "id": "d8affe15004d5dbf199f",
       "company": "Trella",
       "amount": 22000000,
@@ -9847,7 +9943,7 @@
       "stage": "Pre-Series C",
       "published_at": "2026-11-29T10:11:17Z",
       "first_seen_at": "2026-11-29T13:18:46Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "Egyptian Logistics Startup Trella Raises USD 22M Pre-Series C Led By Beltone VC & Verod-Kepple",
       "sources": [
         {
@@ -9885,7 +9981,7 @@
       "stage": "Series C",
       "published_at": "2026-11-29T09:01:04Z",
       "first_seen_at": "2026-11-29T13:18:46Z",
-      "last_seen_at": "2026-12-05T22:16:33Z",
+      "last_seen_at": "2026-12-06T03:16:43Z",
       "headline": "China's Yingwei Innovation raises $150M Series C for edge AI chips",
       "sources": [
         {

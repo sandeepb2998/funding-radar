@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-29T21:11:22Z",
-  "last_success_at": "2026-12-29T21:11:22Z",
+  "last_attempt_at": "2026-12-30T01:51:18Z",
+  "last_success_at": "2026-12-30T01:51:18Z",
   "status": "partial",
   "sources": [
     {
@@ -43,10 +43,10 @@
     {
       "name": "Tech.eu",
       "url": "https://tech.eu/feed/",
-      "status": "ok",
-      "error": null,
-      "items_read": 20,
-      "accepted": 6,
+      "status": "error",
+      "error": "HTTP 403",
+      "items_read": 0,
+      "accepted": 0,
       "invalid": 0
     },
     {
@@ -73,7 +73,7 @@
       "status": "ok",
       "error": null,
       "items_read": 64,
-      "accepted": 30,
+      "accepted": 31,
       "invalid": 0
     },
     {
@@ -81,8 +81,8 @@
       "url": "https://news.google.com/rss/search?q=%28%22seed+funding%22+OR+%22seed+round%22+OR+%22pre-seed%22%29+%28raises+OR+secures+OR+closes+OR+announces%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "error": null,
-      "items_read": 62,
-      "accepted": 42,
+      "items_read": 59,
+      "accepted": 41,
       "invalid": 0
     },
     {
@@ -90,8 +90,8 @@
       "url": "https://news.google.com/rss/search?q=%28%22Series+A%22+OR+%22Series+B%22%29+%28raises+OR+secures+OR+closes+OR+announces%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "error": null,
-      "items_read": 86,
-      "accepted": 46,
+      "items_read": 89,
+      "accepted": 49,
       "invalid": 0
     },
     {
@@ -100,7 +100,7 @@
       "status": "ok",
       "error": null,
       "items_read": 58,
-      "accepted": 28,
+      "accepted": 25,
       "invalid": 0
     },
     {
@@ -109,7 +109,7 @@
       "status": "ok",
       "error": null,
       "items_read": 100,
-      "accepted": 9,
+      "accepted": 8,
       "invalid": 0
     },
     {
@@ -118,7 +118,7 @@
       "status": "ok",
       "error": null,
       "items_read": 65,
-      "accepted": 39,
+      "accepted": 38,
       "invalid": 0
     },
     {
@@ -148,6 +148,74 @@
   ],
   "records": [
     {
+      "id": "6eaf221a31721d79db21",
+      "company": "Pebblous",
+      "amount": 2200000,
+      "currency": "USD",
+      "stage": "Undisclosed",
+      "published_at": "2026-12-30T01:02:07Z",
+      "first_seen_at": "2026-12-30T01:51:18Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
+      "headline": "AI Data Quality Startup Pebblous Raises USD 2.2M Bridge Round Led by Bluepoint Partners",
+      "sources": [
+        {
+          "name": "Wowtale via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14dFhscTZ6R1FCTlVLWWF2Yi1uSWd6NGJGTUV1bG5QVlJiblRYOS1FdG1lQTNxa25qRU93T1kyVi04LVF5TWJTRlJITk5ycHFtV0dF?oc=5"
+        }
+      ],
+      "quality": "Headline-extracted; verify source",
+      "announcement": {
+        "date": "2026-12-30",
+        "status": "first_reported",
+        "checked_at": "2026-12-30T01:51:18Z",
+        "check_status": "ok",
+        "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14dFhscTZ6R1FCTlVLWWF2Yi1uSWd6NGJGTUV1bG5QVlJiblRYOS1FdG1lQTNxa25qRU93T1kyVi04LVF5TWJTRlJITk5ycHFtV0dF?oc=5",
+        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
+      },
+      "location": {
+        "country": null,
+        "country_code": null,
+        "region": null,
+        "status": "unknown",
+        "source_url": null,
+        "note": ""
+      }
+    },
+    {
+      "id": "eb3d559ddfc72df9b4b9",
+      "company": "Bragg Gaming Group",
+      "amount": 2400000,
+      "currency": "USD",
+      "stage": "Undisclosed",
+      "published_at": "2026-12-29T21:30:00Z",
+      "first_seen_at": "2026-12-30T01:51:18Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
+      "headline": "Bragg Gaming Group Closes US$2.4 Million Financing Led by Chair Matt Davey",
+      "sources": [
+        {
+          "name": "Business Wire via Google News",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ1VCYm9HRjJlal9zZURNRmZNUHRMb20tczdtdUo0MzNuQW5NVXJxMmc3Mk1QM1FUc01tZkxwamlqQnA5U21iZEd1V1dFb3pfbzZ0THJXLVY4b1ZVUjFCMHRYTUpmR0pyTjlUbVRHMG1xeURWS01ZSlhEdGRaTmdyUVNVVWh3OHBZVXlaUHk5T1NxSjVsYTc5YmpTY2NVUGxNYkpaY1g4Z3lHaTRVSW5salhPUEJyTk5ZN1dHSHQzejR6VVMybU5fYjNHVEpLdw?oc=5"
+        }
+      ],
+      "quality": "Headline-extracted; verify source",
+      "announcement": {
+        "date": "2026-12-29",
+        "status": "first_reported",
+        "checked_at": "2026-12-30T01:51:18Z",
+        "check_status": "ok",
+        "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOLTBrTEJqMlNRdUNDTW9kVU1RMVB3Y0trRktGRUtqdTR2M3RGV0ROS0R6c204WWdxWU5DUlhJRW1MS0ZacXRST3hNa0otalNZVEhDSGQ4UHl2Y095cVY3UF9QVW91bFA1WDhpMFVySEo0eGtlblVTZVNEdWxybjd4aHo2dUp3NUtDdVFZZW11NFhVX3ZuQUpZbUVVTjRlRG1meURPN1NhODh1ODFpZ1pVOF95VjhNSEtBeFcwUWg5Zy1xcm5TRWZMcE9UbmpNT1FOMTJ4aG1YaDFOLTA?oc=5",
+        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
+      },
+      "location": {
+        "country": null,
+        "country_code": null,
+        "region": null,
+        "status": "unknown",
+        "source_url": null,
+        "note": ""
+      }
+    },
+    {
       "id": "4f39e10a9b907c215cef",
       "company": "Crowdster",
       "amount": 1680000,
@@ -155,7 +223,7 @@
       "stage": "Pre-seed",
       "published_at": "2026-12-29T16:56:14Z",
       "first_seen_at": "2026-12-28T09:44:20Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Crowdster Raises \u20ac1.68 Million in Pre-Seed to Grow Across Europe",
       "sources": [
         {
@@ -197,7 +265,7 @@
       "stage": "Series A",
       "published_at": "2026-12-29T16:56:12Z",
       "first_seen_at": "2026-12-29T20:47:38Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Ant-backed Robbyant raises $840M Series A for robot foundation models",
       "sources": [
         {
@@ -231,7 +299,7 @@
       "stage": "Seed",
       "published_at": "2026-12-29T15:54:00Z",
       "first_seen_at": "2026-12-29T20:47:38Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Sourcerer raises $5.8M seed to build the autonomous supply chain",
       "sources": [
         {
@@ -265,7 +333,7 @@
       "stage": "Series B",
       "published_at": "2026-12-29T15:23:06Z",
       "first_seen_at": "2026-12-29T20:47:38Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Chinese screw-drive maker Seris raises $29.9M Series B",
       "sources": [
         {
@@ -299,7 +367,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-29T14:10:38Z",
       "first_seen_at": "2026-12-29T20:47:38Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Maimai Technology Raises $33.6 Million to Build Vertical AI Models for Farming",
       "sources": [
         {
@@ -333,7 +401,7 @@
       "stage": "Series C",
       "published_at": "2026-12-29T13:59:33Z",
       "first_seen_at": "2026-12-29T20:47:38Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Traya Raises $53.4 Million in Series C Funding from Verlinvest to Expand Treatment Network",
       "sources": [
         {
@@ -367,7 +435,7 @@
       "stage": "Series A",
       "published_at": "2026-12-29T13:45:31Z",
       "first_seen_at": "2026-12-29T12:26:16Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Ant Group-Backed Robbyant Raises $840 Million in Series A Funding to Advance Embodied AI Technology",
       "sources": [
         {
@@ -387,7 +455,7 @@
       "announcement": {
         "date": "2026-12-29",
         "status": "first_reported",
-        "checked_at": "2026-12-29T21:11:22Z",
+        "checked_at": "2026-12-30T01:51:18Z",
         "check_status": "ok",
         "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGNLZTQxWlJwbDZQQkRRQmYyQ3pWcnd4enRjY2tCYnZIaTJJUUQtRkU1anBtM0UyeWZnSUVBbnBrZXA5djhUWXNEdTJjMlhoN3dwdjlKbFJjdUd3R3oxRnlEQS1Rd1BwblhIY2dsXzV1QkUxVG93ZXlNNkk2blhGeWlxSURXcXVrdjRhTVpzWGNnMzBxVlZYUHVxX0p0Q19VdkZRQlAzMDBHRi16NmFPTzdwZHBrT0dlN3JxYmZaVVBkVGVNeDhrZW9HdlFEZ9IBzgFBVV95cUxQOGNLZTQxWlJwbDZQQkRRQmYyQ3pWcnd4enRjY2tCYnZIaTJJUUQtRkU1anBtM0UyeWZnSUVBbnBrZXA5djhUWXNEdTJjMlhoN3dwdjlKbFJjdUd3R3oxRnlEQS1Rd1BwblhIY2dsXzV1QkUxVG93ZXlNNkk2blhGeWlxSURXcXVrdjRhTVpzWGNnMzBxVlZYUHVxX0p0Q19VdkZRQlAzMDBHRi16NmFPTzdwZHBrT0dlN3JxYmZaVVBkVGVNeDhrZW9HdlFEZw?oc=5",
         "note": "Earliest matching indexed report found; not a verified announcement or closing date."
@@ -409,7 +477,7 @@
       "stage": "Seed",
       "published_at": "2026-12-29T13:30:26Z",
       "first_seen_at": "2026-12-28T20:48:18Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "KleeNest Raises $2.4 Million Led by Sharrp Ventures to Expand Plant-Based Homecare Business",
       "sources": [
         {
@@ -467,7 +535,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-29T12:58:40Z",
       "first_seen_at": "2026-12-29T20:47:38Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Cypher Games Series B Raises $75 Million",
       "sources": [
         {
@@ -501,7 +569,7 @@
       "stage": "Seed",
       "published_at": "2026-12-29T12:11:57Z",
       "first_seen_at": "2026-12-29T12:26:16Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Montr\u00e9al Insurtech PolicyBook Raises $3.5M Seed Round Led by Diagram",
       "sources": [
         {
@@ -535,7 +603,7 @@
       "stage": "Seed",
       "published_at": "2026-12-29T11:57:44Z",
       "first_seen_at": "2026-12-29T12:26:16Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Music collaboration startup Transient Lab raises $97,800 seed",
       "sources": [
         {
@@ -569,12 +637,16 @@
       "stage": "Series B",
       "published_at": "2026-12-29T11:27:26Z",
       "first_seen_at": "2026-12-29T12:26:16Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Sailu Medical raises $44.9M Series B for sequencing push",
       "sources": [
         {
           "name": "Dealroom via Google News",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNblJIZV8za01JZGlERV85MkJjQ003d2dkV1hPM1VsNG9oZmxlYlE1SlVGdUs1V09SXzZFbzdjbE8yZzBSQWdQdDF6RFdFQ0E2cndBZ25tRk1VVXFWc0pUNndmN18zQTVEVmNlZkpwVEQ2ZkJvVFRrWThHTk1yaHNBZ0xUa0VEVnNhY2N6dWp4U29zVVE?oc=5"
+        },
+        {
+          "name": "Ventureburn via Google News",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tZm4zaTZtUV82ekxqVDh1Rm9TMHFBcXVRN1kteG1JLWc3cjJabWFRNnlQWHN6SlBTei1LZHk4MmRMV1R1Z18xQlVLVFRNM0xzaUdWQTY1MzFOeG92VEdKbWFmUEdmVUpJNUkxStIBbEFVX3lxTE4tZm4zaTZtUV82ekxqVDh1Rm9TMHFBcXVRN1kteG1JLWc3cjJabWFRNnlQWHN6SlBTei1LZHk4MmRMV1R1Z18xQlVLVFRNM0xzaUdWQTY1MzFOeG92VEdKbWFmUEdmVUpJNUkxSg?oc=5"
         }
       ],
       "quality": "Headline-extracted; verify source",
@@ -603,7 +675,7 @@
       "stage": "Series A",
       "published_at": "2026-12-29T10:36:32Z",
       "first_seen_at": "2026-12-29T20:47:38Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Robbyant Raises $898 Million Series A To Advance Robotics With Robot AI Models",
       "sources": [
         {
@@ -637,7 +709,7 @@
       "stage": "Seed",
       "published_at": "2026-12-29T09:59:29Z",
       "first_seen_at": "2026-12-28T09:44:20Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "DefenceTech Startup UNMANND Raises $5 Million in Seed Funding Led by Accel",
       "sources": [
         {
@@ -695,13 +767,17 @@
         {
           "name": "CIOL via Google News",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcWM3UWdqX2RXU3ZXMUdOcTlKajVXY0N0TmVDalFCYXlWbERNVDZJYVpiVDNwdTgzd01ZSF9zQ2Z1WXFEekQ1WWlwVFRtbVhRcklxNWk2YkhNcjdxdWx6My1QN2pPNVNOS0xMZTFpQTE2YTB5S2s1U2VfcHRGYlNEWFVnN3ZISUJXQ1ZjbmV4RnMxR25rTEVFb2k1QUV0YTdnbFFDY3puazBRQzNRUDQ4T0p4dG14djc3TXpn0gG7AUFVX3lxTE5xYzdRZ2pfZFdTdlcxR05xOUpqNVdjQ3ROZUNqUUJheVZsRE1UNklhWmJUM3B1ODN3TVlIX3NDZnVZcUR6RDVZaXBUVG1tWFFySXE1aTZiSE1yN3F1bHozLVA3ak81U05LTExlMWlBMTZhMHlLazVTZV9wdEZiU0RYVWc3dkhJQldDVmNuZXhGczFHbmtMRUVvaTVBRXRhN2dsUUNjem5rMFFDM1FQNDhPSnh0bXh2NzdNemc?oc=5"
+        },
+        {
+          "name": "OECD AI Policy Observatory via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MWXp5eG9JYnJ5Zl95N1JDQm96VUlYNXZfRnVhV2xxbkhVUkdmSUhEVmdhMGF5dFp2TXZPVnZwWFJnZGZJdzRSekdsbkxUaGx5TzNjNl9vMA?oc=5"
         }
       ],
       "quality": "Headline-extracted; verify source",
       "announcement": {
         "date": "2026-12-28",
         "status": "first_reported",
-        "checked_at": "2026-12-29T21:11:22Z",
+        "checked_at": "2026-12-30T01:51:18Z",
         "check_status": "ok",
         "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRUFwbzRENzBQa3c5Z2tmRXZZOG5zOGlvRlFPNlhmYVpOT1JkMFVnMmFRUHR5ZUtCQVFJUHJLdlc2NndSQlAwNU1zQjdIZmhFTVFvMFJnVlpSanZIRDM4WHRPYWJYY1ZZQ2Nxdmkwb1hCT3pWUHhmZGI2ZVVSUUlVMWxCZ0ZfUFhwTnlQQmdKMUptXzd2Ykwzc3lRZUt6MTVlTXJtY1JB?oc=5",
         "note": "Earliest matching indexed report found; not a verified announcement or closing date."
@@ -723,7 +799,7 @@
       "stage": "Series A",
       "published_at": "2026-12-29T09:46:25Z",
       "first_seen_at": "2026-12-29T12:26:16Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Ant Group\u2019s Robbyant Raises $840M Series A to Build Brains for Robots",
       "sources": [
         {
@@ -757,7 +833,7 @@
       "stage": "Pre-seed",
       "published_at": "2026-12-29T09:25:48Z",
       "first_seen_at": "2026-12-21T15:02:42Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Epicure Robotics Raises $1M Pre-Seed, Targets 1,000 Kiosks",
       "sources": [
         {
@@ -800,6 +876,40 @@
       }
     },
     {
+      "id": "cf71e1c89d14951e8b21",
+      "company": "Papaya",
+      "amount": 3000000,
+      "currency": "$",
+      "stage": "Pre-Series A",
+      "published_at": "2026-12-29T09:16:34Z",
+      "first_seen_at": "2026-12-30T01:51:18Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
+      "headline": "Papaya raises $3M pre-Series A for restaurant software, The SaaS News reports",
+      "sources": [
+        {
+          "name": "Digg via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5yWTBuMlRPWDY5OVpKNzhsLWZxUWRMZmd0aXloQlBjaDlZZkxIQTFncGdhVWFCcTF3U0lkNENJRXhXeTBY?oc=5"
+        }
+      ],
+      "quality": "Headline-extracted; verify source",
+      "announcement": {
+        "date": "2026-12-29",
+        "status": "first_reported",
+        "checked_at": "2026-12-30T01:51:18Z",
+        "check_status": "ok",
+        "source_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5yWTBuMlRPWDY5OVpKNzhsLWZxUWRMZmd0aXloQlBjaDlZZkxIQTFncGdhVWFCcTF3U0lkNENJRXhXeTBY?oc=5",
+        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
+      },
+      "location": {
+        "country": null,
+        "country_code": null,
+        "region": null,
+        "status": "unknown",
+        "source_url": null,
+        "note": ""
+      }
+    },
+    {
       "id": "2928c4fe05b83dae43d7",
       "company": "Archean Sciences",
       "amount": 4300000,
@@ -807,7 +917,7 @@
       "stage": "Pre-seed",
       "published_at": "2026-12-29T09:10:52Z",
       "first_seen_at": "2026-12-29T12:26:16Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Archean Sciences raises $4.3M oversubscribed pre-seed round",
       "sources": [
         {
@@ -841,7 +951,7 @@
       "stage": "Series B",
       "published_at": "2026-12-29T09:06:46Z",
       "first_seen_at": "2026-12-29T12:26:16Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Spatial Data Ad Tech Startup Draftype Raises USD 2.3M in Series B Funding",
       "sources": [
         {
@@ -875,7 +985,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-29T08:11:12Z",
       "first_seen_at": "2026-12-29T12:26:16Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Curium raises $9m, targets UAE growth as shoppers ask AI what to buy",
       "sources": [
         {
@@ -909,7 +1019,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-29T06:28:37Z",
       "first_seen_at": "2026-12-29T20:47:38Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Ant\u2019s Embodied AI Startup Robbyant Raises USD899 Million for Native Foundation Models",
       "sources": [
         {
@@ -943,7 +1053,7 @@
       "stage": "Series A",
       "published_at": "2026-12-29T02:50:00Z",
       "first_seen_at": "2026-12-29T03:41:02Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Chinese robot AI startup Robbyant raises $840m series A",
       "sources": [
         {
@@ -971,7 +1081,7 @@
       "announcement": {
         "date": "2026-12-28",
         "status": "first_reported",
-        "checked_at": "2026-12-29T21:11:22Z",
+        "checked_at": "2026-12-30T01:51:18Z",
         "check_status": "ok",
         "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcEJONGdhel9SUzYxdU5EMURHcXB4OE8wdG9uSmhmem5hbUdCTkw4cWJZdk1WM0lOd1JjYnUyenEtZjJ4NzZNNmZwTXpNR1djalhvWWU1aFZoUjhnMUhDeEFndjkwTm5UVTZTcnJOMmZITDZMWnVkSFZCNklqWnNuMnowOHdyRWk1WHowdUVwSWhZMXAyYTNrQzE5Vjc1dm5BXzRiZTcxN3BwQmVIRnlmcjlwSUc1aWU3ZjZjb1gwY1Y?oc=5",
         "note": "Earliest matching indexed report found; not a verified announcement or closing date."
@@ -993,7 +1103,7 @@
       "stage": "Series A",
       "published_at": "2026-12-29T02:28:39Z",
       "first_seen_at": "2026-12-29T03:41:02Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Maimai raises $35.9M Series A at $570M valuation for AI farming",
       "sources": [
         {
@@ -1027,7 +1137,7 @@
       "stage": "Series B",
       "published_at": "2026-12-29T00:55:15Z",
       "first_seen_at": "2026-12-29T03:41:02Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "DraftType raises $2.24M Series B to put data behind outdoor ads",
       "sources": [
         {
@@ -1061,7 +1171,7 @@
       "stage": "Series C",
       "published_at": "2026-12-29T00:00:05Z",
       "first_seen_at": "2026-12-29T20:47:38Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Nua Raises $50 Million Series C From Peak XV, Filter Capital",
       "sources": [
         {
@@ -1095,7 +1205,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-28T19:22:00Z",
       "first_seen_at": "2026-12-28T20:48:18Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Anchor Loans Closes $50 Million Borrowing Base Production Facility for Chesapeake Homes",
       "sources": [
         {
@@ -1129,7 +1239,7 @@
       "stage": "Series C",
       "published_at": "2026-12-28T16:29:08Z",
       "first_seen_at": "2026-12-28T20:48:18Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Jiazhao Raises $44.9 Million To Increase AI Chip Testing Capacity for Cars, Robots",
       "sources": [
         {
@@ -1167,7 +1277,7 @@
       "stage": "Series A",
       "published_at": "2026-12-28T15:05:00Z",
       "first_seen_at": "2026-12-28T20:48:18Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Aniai Raises $15M in Series A Round to Scale Robot Grills and Automation to U.S. Foodservice Kitchens in a Flat-top Footprint",
       "sources": [
         {
@@ -1217,7 +1327,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-28T15:00:00Z",
       "first_seen_at": "2026-12-28T20:48:18Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "ZIEGLER CLOSES $8,885,000 FINANCING FOR THE OUTLOOK AT WINDHAVEN",
       "sources": [
         {
@@ -1251,7 +1361,7 @@
       "stage": "Debt",
       "published_at": "2026-12-28T13:55:00Z",
       "first_seen_at": "2026-12-24T00:15:47Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Foundry Robotics Announces $40 Million in Financing: NYSE Content Update",
       "sources": [
         {
@@ -1297,7 +1407,7 @@
       "stage": "Series B",
       "published_at": "2026-12-28T12:29:11Z",
       "first_seen_at": "2026-12-28T20:48:18Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Cypher Games raises $75 million in Series B led by The Raine Group and MIT",
       "sources": [
         {
@@ -1335,7 +1445,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-28T11:00:00Z",
       "first_seen_at": "2026-12-28T20:48:18Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Orlando startup founded by former Tesla workers raises $10.2M",
       "sources": [
         {
@@ -1369,7 +1479,7 @@
       "stage": "Debt",
       "published_at": "2026-12-28T10:42:55Z",
       "first_seen_at": "2026-12-29T21:11:22Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Arab Land Reclamation Secures $1.04M Loan from Mostakbal Misr",
       "sources": [
         {
@@ -1401,7 +1511,7 @@
       "stage": "Series B",
       "published_at": "2026-12-28T10:31:49Z",
       "first_seen_at": "2026-12-28T20:48:18Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Quintiles raises $15M Series B for maglev vacuum pumps",
       "sources": [
         {
@@ -1435,7 +1545,7 @@
       "stage": "Series A",
       "published_at": "2026-12-28T10:11:48Z",
       "first_seen_at": "2026-12-28T20:48:18Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "3D measurement firm Weijing raises $15M Series A, led by Fosun",
       "sources": [
         {
@@ -1503,7 +1613,7 @@
       "stage": "Seed",
       "published_at": "2026-12-28T10:06:05Z",
       "first_seen_at": "2026-12-28T20:48:18Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "enQase Closes $3M Seed Funding",
       "sources": [
         {
@@ -1537,7 +1647,7 @@
       "stage": "Seed",
       "published_at": "2026-12-28T09:45:09Z",
       "first_seen_at": "2026-12-28T20:48:18Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Defence-tech startup UNMANND raises \u20b946.79 cr in seed funding | Tap to know more | Inshorts",
       "sources": [
         {
@@ -1605,7 +1715,7 @@
       "stage": "Series B",
       "published_at": "2026-12-28T08:00:00Z",
       "first_seen_at": "2026-12-29T20:47:38Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Singapore's health tech startup Ordinary Folk raises $7 M in Series B round",
       "sources": [
         {
@@ -1639,7 +1749,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-28T08:00:00Z",
       "first_seen_at": "2026-12-29T12:26:16Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Metafare Secures $1M to Revolutionise GCC Wellness with VR Health Sessions",
       "sources": [
         {
@@ -1673,7 +1783,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-28T07:35:54Z",
       "first_seen_at": "2026-12-28T09:44:20Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Oslo-based SomebodyMakeIt raises \u20ac570K in total funding, backed by Angry Birds\u2019 Peter Vesterbacka",
       "sources": [
         {
@@ -1711,7 +1821,7 @@
       "stage": "Seed",
       "published_at": "2026-12-28T06:04:56Z",
       "first_seen_at": "2026-12-26T12:55:11Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Tradomate Raises $2.5 Million in Seed Round Led by Roots Ventures",
       "sources": [
         {
@@ -1765,7 +1875,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-27T23:47:02Z",
       "first_seen_at": "2026-12-28T20:48:18Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Rogo announces $400 million round, says finance firms are giving its AI more room",
       "sources": [
         {
@@ -1799,7 +1909,7 @@
       "stage": "Series A",
       "published_at": "2026-12-27T18:21:18Z",
       "first_seen_at": "2026-12-21T05:28:54Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Dalpha Raises $35 Million Series A for AI That Predicts Human Behavior",
       "sources": [
         {
@@ -1861,7 +1971,7 @@
       "stage": "Series A",
       "published_at": "2026-12-27T13:16:07Z",
       "first_seen_at": "2026-12-27T16:57:22Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Arondite raises $30 million in Series A round \u2014 UK Defence Journal",
       "sources": [
         {
@@ -1888,44 +1998,6 @@
       }
     },
     {
-      "id": "d8bc1b0ef7622bb6395e",
-      "company": "Puchkaman",
-      "amount": 18500000,
-      "currency": "INR",
-      "stage": "Seed",
-      "published_at": "2026-12-27T06:30:21Z",
-      "first_seen_at": "2026-12-26T12:55:11Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
-      "headline": "Pani Puri Startup Puchkaman Raises \u20b91.85 Crore Seed Funding to Expand Across Eight States",
-      "sources": [
-        {
-          "name": "food.economictimes.indiatimes.com via Google News",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeUJ3NXkzUEo0VW1UWTRRc1JGSTZSWHBOMENvbDkzODg0RWg1dkc4X1FWOGFWa05Lak0tV2FfRHpyRThTRU8wTGp3RDAyS24wOVRfcDI5U1ExdS1XYV9fbW56YUtkaVI3bUQyUmVnaEF3WEYxWGtWaE5ubG82bkkzZU44S29nMmhxcFpqVlo1N19BQTRxaVNrUTFoSW5aWURQdFdfaEhReGtqWWI3YmFSTTNCQndKRmo0OHp3bXNVak42RTRtRnhwZWNfSdIB0AFBVV95cUxPakc3bHVrLXgxUWxTRUYtQXRVbFlKWmcwZFZKRkZiV3FEa0QtOTNCT0RNZnVGNHpPVXVRTk1UQmQySzg5dm5acHh4c0QxSUtab3ZYWVB3WS1kMVM2WlhmVlZ1NGllX2J1T3JPcFhpeHo3SGZVU1FzekZjRUE2eGptMElnMWxDLWRkY1ZtNmUydEJGQ3FXZ1NHQ3h4dmxJUU5iX1FadG1JTU1POTR3NVRVM3hHMkp1UjdFd3RQWTlPRnRMcGpyT3dqNXRWdHY0Q05k?oc=5"
-        },
-        {
-          "name": "PUNE PULSE via Google News",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLV9BTmxUZHFtc0J4RWFCU2lDQVptRm9CMTFlQVVIajhvOTdmTmltbk5vYzgwWUJySGtTS0xGX0lQTEEyQjJ0QTFabVRaQnp2YUZxdlV4X0hiQTRxV3R1WTNTZHhPWXVLS0ZZYzQ1R0V5V2FueG1Zb1VZczBwaEJiWkRtTnBIc2Y1TE03VWpmOGtBMW1TU2R4OGc1Z3U2cHlCamRCRUMzMGtVOWdDTXJkWDFHR29qYmROUTNYRmJLQQ?oc=5"
-        }
-      ],
-      "quality": "Headline-extracted; verify source",
-      "announcement": {
-        "date": "2026-12-26",
-        "status": "first_reported",
-        "checked_at": "2026-12-26T12:55:11Z",
-        "check_status": "ok",
-        "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeUJ3NXkzUEo0VW1UWTRRc1JGSTZSWHBOMENvbDkzODg0RWg1dkc4X1FWOGFWa05Lak0tV2FfRHpyRThTRU8wTGp3RDAyS24wOVRfcDI5U1ExdS1XYV9fbW56YUtkaVI3bUQyUmVnaEF3WEYxWGtWaE5ubG82bkkzZU44S29nMmhxcFpqVlo1N19BQTRxaVNrUTFoSW5aWURQdFdfaEhReGtqWWI3YmFSTTNCQndKRmo0OHp3bXNVak42RTRtRnhwZWNfSdIB0AFBVV95cUxPakc3bHVrLXgxUWxTRUYtQXRVbFlKWmcwZFZKRkZiV3FEa0QtOTNCT0RNZnVGNHpPVXVRTk1UQmQySzg5dm5acHh4c0QxSUtab3ZYWVB3WS1kMVM2WlhmVlZ1NGllX2J1T3JPcFhpeHo3SGZVU1FzekZjRUE2eGptMElnMWxDLWRkY1ZtNmUydEJGQ3FXZ1NHQ3h4dmxJUU5iX1FadG1JTU1POTR3NVRVM3hHMkp1UjdFd3RQWTlPRnRMcGpyT3dqNXRWdHY0Q05k?oc=5",
-        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
-      },
-      "location": {
-        "country": null,
-        "country_code": null,
-        "region": null,
-        "status": "unknown",
-        "source_url": null,
-        "note": ""
-      }
-    },
-    {
       "id": "9c4feb4c186de0879638",
       "company": "Egyptian Fintech Axis",
       "amount": 34500000,
@@ -1933,7 +2005,7 @@
       "stage": "Series A",
       "published_at": "2026-12-26T20:50:07Z",
       "first_seen_at": "2026-12-29T20:47:38Z",
-      "last_seen_at": "2026-12-29T20:47:38Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Egyptian Fintech Axis Raises $34.5 Million Series A Led by EBRD",
       "sources": [
         {
@@ -1967,7 +2039,7 @@
       "stage": "Pre-seed",
       "published_at": "2026-12-26T20:25:11Z",
       "first_seen_at": "2026-12-26T12:55:11Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Olbrain Labs raises ~$295K pre-seed to build its enterprise \"Machine Brain",
       "sources": [
         {
@@ -2043,7 +2115,7 @@
       "stage": "Series F",
       "published_at": "2026-12-26T10:35:55Z",
       "first_seen_at": "2026-12-26T12:55:11Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Innovaccer raises USD 150M in Series F round",
       "sources": [
         {
@@ -2070,6 +2142,44 @@
       }
     },
     {
+      "id": "d8bc1b0ef7622bb6395e",
+      "company": "Puchkaman",
+      "amount": 18500000,
+      "currency": "INR",
+      "stage": "Seed",
+      "published_at": "2026-12-26T10:28:39Z",
+      "first_seen_at": "2026-12-26T12:55:11Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
+      "headline": "Puchkaman secures \u20b91.85 crore seed round to scale street-food QSR chain",
+      "sources": [
+        {
+          "name": "food.economictimes.indiatimes.com via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeUJ3NXkzUEo0VW1UWTRRc1JGSTZSWHBOMENvbDkzODg0RWg1dkc4X1FWOGFWa05Lak0tV2FfRHpyRThTRU8wTGp3RDAyS24wOVRfcDI5U1ExdS1XYV9fbW56YUtkaVI3bUQyUmVnaEF3WEYxWGtWaE5ubG82bkkzZU44S29nMmhxcFpqVlo1N19BQTRxaVNrUTFoSW5aWURQdFdfaEhReGtqWWI3YmFSTTNCQndKRmo0OHp3bXNVak42RTRtRnhwZWNfSdIB0AFBVV95cUxPakc3bHVrLXgxUWxTRUYtQXRVbFlKWmcwZFZKRkZiV3FEa0QtOTNCT0RNZnVGNHpPVXVRTk1UQmQySzg5dm5acHh4c0QxSUtab3ZYWVB3WS1kMVM2WlhmVlZ1NGllX2J1T3JPcFhpeHo3SGZVU1FzekZjRUE2eGptMElnMWxDLWRkY1ZtNmUydEJGQ3FXZ1NHQ3h4dmxJUU5iX1FadG1JTU1POTR3NVRVM3hHMkp1UjdFd3RQWTlPRnRMcGpyT3dqNXRWdHY0Q05k?oc=5"
+        },
+        {
+          "name": "PUNE PULSE via Google News",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLV9BTmxUZHFtc0J4RWFCU2lDQVptRm9CMTFlQVVIajhvOTdmTmltbk5vYzgwWUJySGtTS0xGX0lQTEEyQjJ0QTFabVRaQnp2YUZxdlV4X0hiQTRxV3R1WTNTZHhPWXVLS0ZZYzQ1R0V5V2FueG1Zb1VZczBwaEJiWkRtTnBIc2Y1TE03VWpmOGtBMW1TU2R4OGc1Z3U2cHlCamRCRUMzMGtVOWdDTXJkWDFHR29qYmROUTNYRmJLQQ?oc=5"
+        }
+      ],
+      "quality": "Headline-extracted; verify source",
+      "announcement": {
+        "date": "2026-12-26",
+        "status": "first_reported",
+        "checked_at": "2026-12-26T12:55:11Z",
+        "check_status": "ok",
+        "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeUJ3NXkzUEo0VW1UWTRRc1JGSTZSWHBOMENvbDkzODg0RWg1dkc4X1FWOGFWa05Lak0tV2FfRHpyRThTRU8wTGp3RDAyS24wOVRfcDI5U1ExdS1XYV9fbW56YUtkaVI3bUQyUmVnaEF3WEYxWGtWaE5ubG82bkkzZU44S29nMmhxcFpqVlo1N19BQTRxaVNrUTFoSW5aWURQdFdfaEhReGtqWWI3YmFSTTNCQndKRmo0OHp3bXNVak42RTRtRnhwZWNfSdIB0AFBVV95cUxPakc3bHVrLXgxUWxTRUYtQXRVbFlKWmcwZFZKRkZiV3FEa0QtOTNCT0RNZnVGNHpPVXVRTk1UQmQySzg5dm5acHh4c0QxSUtab3ZYWVB3WS1kMVM2WlhmVlZ1NGllX2J1T3JPcFhpeHo3SGZVU1FzekZjRUE2eGptMElnMWxDLWRkY1ZtNmUydEJGQ3FXZ1NHQ3h4dmxJUU5iX1FadG1JTU1POTR3NVRVM3hHMkp1UjdFd3RQWTlPRnRMcGpyT3dqNXRWdHY0Q05k?oc=5",
+        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
+      },
+      "location": {
+        "country": null,
+        "country_code": null,
+        "region": null,
+        "status": "unknown",
+        "source_url": null,
+        "note": ""
+      }
+    },
+    {
       "id": "060a01acd64acf3cdf72",
       "company": "Pickle",
       "amount": 73000000,
@@ -2077,7 +2187,7 @@
       "stage": "Series A",
       "published_at": "2026-12-26T02:08:19Z",
       "first_seen_at": "2026-12-22T11:29:10Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Pickle raises $73 million in Series A funding, Bloomberg reports",
       "sources": [
         {
@@ -2135,7 +2245,7 @@
       "stage": "Series C",
       "published_at": "2026-12-25T23:42:51Z",
       "first_seen_at": "2026-12-26T22:45:53Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Branch International raises $170M Series C Financing, led by Foundation Capital and Visa",
       "sources": [
         {
@@ -2211,7 +2321,7 @@
       "stage": "Series A",
       "published_at": "2026-12-25T20:26:14Z",
       "first_seen_at": "2026-12-26T12:55:11Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "TypeSafe AI raises $870 million Series A funding",
       "sources": [
         {
@@ -2245,7 +2355,7 @@
       "stage": "Series A",
       "published_at": "2026-12-25T20:21:52Z",
       "first_seen_at": "2026-12-25T13:38:36Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Japan's H2 raises $14.2M Series A for construction AI",
       "sources": [
         {
@@ -2279,7 +2389,7 @@
       "stage": "Series C",
       "published_at": "2026-12-25T14:35:37Z",
       "first_seen_at": "2026-12-17T18:26:17Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Crux Raises $100 Million to Finance Energy in the United States",
       "sources": [
         {
@@ -2377,7 +2487,7 @@
       "stage": "Series A",
       "published_at": "2026-12-25T08:34:02Z",
       "first_seen_at": "2026-12-25T13:38:36Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "AI Recorder Maker Plaud Raises $73M in Series A Funding",
       "sources": [
         {
@@ -2411,7 +2521,7 @@
       "stage": "Series A",
       "published_at": "2026-12-25T08:10:02Z",
       "first_seen_at": "2026-12-25T13:38:36Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Levven raises $6.5M Series A to scale wireless light switch technology that cuts wiring in new homes",
       "sources": [
         {
@@ -2445,7 +2555,7 @@
       "stage": "Pre-Series A",
       "published_at": "2026-12-25T08:00:00Z",
       "first_seen_at": "2026-11-23T20:09:03Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Matters.AI Raises \u20b9115 Cr in Pre-Series A Round",
       "sources": [
         {
@@ -2495,7 +2605,7 @@
       "stage": "Series A",
       "published_at": "2026-12-25T04:28:32Z",
       "first_seen_at": "2026-12-26T05:46:31Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Bites raises $40 million Series A for AI-powered frontline training",
       "sources": [
         {
@@ -2529,7 +2639,7 @@
       "stage": "Series C",
       "published_at": "2026-12-25T04:11:32Z",
       "first_seen_at": "2026-12-29T03:41:02Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Goodfire Raises $200 Million Series C at $2.1 Billion Valuation for AI Interpretability",
       "sources": [
         {
@@ -2567,7 +2677,7 @@
       "stage": "Series F",
       "published_at": "2026-12-25T03:40:47Z",
       "first_seen_at": "2026-12-28T09:44:20Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Halter Raises $255 Million Series F at $5.3 Billion Valuation for AI Cow Collars",
       "sources": [
         {
@@ -2601,7 +2711,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-25T02:13:30Z",
       "first_seen_at": "2026-12-27T16:57:22Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "EV Startup Bounce Raises \u20b9245 Crore in Fresh Funding",
       "sources": [
         {
@@ -2635,7 +2745,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-24T17:42:05Z",
       "first_seen_at": "2026-12-28T09:44:20Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Cholamandalam Investment closes QIP, allocates shares at \u20b91,730",
       "sources": [
         {
@@ -2703,7 +2813,7 @@
       "stage": "Seed",
       "published_at": "2026-12-24T10:17:39Z",
       "first_seen_at": "2026-12-22T11:29:10Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Mainrose raises \u20b915 Cr seed funding led by Unilever Ventures",
       "sources": [
         {
@@ -2745,7 +2855,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-24T08:24:08Z",
       "first_seen_at": "2026-12-24T13:44:56Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Physical AI Robotics Startup CMES Robotics Raises USD 22.8M to Expand Dark Factory Business",
       "sources": [
         {
@@ -2813,7 +2923,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-24T07:10:44Z",
       "first_seen_at": "2026-12-28T20:48:18Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "EV maker Bounce raises $27 million from Sofina, Eicher Motors for gig worker fleet",
       "sources": [
         {
@@ -2847,7 +2957,7 @@
       "stage": "Series A",
       "published_at": "2026-12-24T06:15:00Z",
       "first_seen_at": "2026-12-21T15:02:42Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Quantivly Raises $7.5M in Series A Funding to Expand AI-Powered Radiology Operations Platform",
       "sources": [
         {
@@ -2901,7 +3011,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-24T03:33:45Z",
       "first_seen_at": "2026-12-23T19:36:03Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "India's specialty chemicals startup Atomgrid raises \u20b920 crore in funding led by Aavishkaar Capital",
       "sources": [
         {
@@ -2939,7 +3049,7 @@
       "stage": "Series B",
       "published_at": "2026-12-24T02:18:58Z",
       "first_seen_at": "2026-12-23T19:36:03Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Metafin Raises \u20b9150 Crore Series B Funding Led by Lightrock",
       "sources": [
         {
@@ -3016,6 +3126,48 @@
       }
     },
     {
+      "id": "b741524f2626611d8961",
+      "company": "Tiger Woods\u2019 TMRW Sports",
+      "amount": 1200000000,
+      "currency": "$",
+      "stage": "Series B",
+      "published_at": "2026-12-23T22:37:10Z",
+      "first_seen_at": "2026-12-23T19:56:00Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
+      "headline": "Tiger Woods\u2019 TMRW Sports Closes Series B Round, Venture Valued At $1.2B",
+      "sources": [
+        {
+          "name": "AfroTech via Google News",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdFpqdkNVRnYxNnUxNXNJRjQwaVVYVmdnanBKei1Zajg3ZUJJRURWUk0yWDJ6cHVmVTJwRk1ObmFSVkZRYU5NZkw0a3dBNHpSNW13elMzeVJhZzhrR1pRTUlyMWxSaTU3LXNPclcycEh3dWMzNjBpblZZbVk2QXpQTzBRblFOWGNuRXRld3VjLXQ5aUU?oc=5"
+        },
+        {
+          "name": "NewsBreak: Local News & Alerts via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObE12QU1iSFZid3ZMeHJxc3hEc3lEcjRwQ0NNazBSMmk4YTJJR2Rlc1RLbFM1TWVDTGpHRllyUHoyYTRCV2FwUlU2YXVIWWJWWTRydFNLcVI3aC1wRXpwZlJkYWM3YzFUR0pMZWRPNWpMVkZuSmtjNnY4WEpHdlRRWDF3SFdHLXNFU0czTDEtYlJHQ2JQZXpra3hwMW9lQ1NmLTQzMjgtZGZ4RlNuWnNMdWl5NlFHN2U4YkF6anNEWWRqXzQ?oc=5"
+        },
+        {
+          "name": "Yahoo Finance via Google News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUXd6N3l0X3Nmb1J6RmVTVlRUUmpfV3IzLVpsUHlmaEpUMl9NR3pRcUZEZm11OXdub0gwNTNSUEU1STlabEk4OF9aVjIzUGNjWlFhQnp2RXZfTjB3OG9Nd3phYXpCd0JvaWI5TE1lUXVxb1NKSGFTSnZBMXZ0MHdJWE1sX3pPOF9lc0dsd3U1dGJhcWJaWFNsaElJdVcxWUU?oc=5"
+        }
+      ],
+      "quality": "Headline-extracted; verify source",
+      "announcement": {
+        "date": "2026-12-23",
+        "status": "first_reported",
+        "checked_at": "2026-12-30T01:51:18Z",
+        "check_status": "ok",
+        "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdFpqdkNVRnYxNnUxNXNJRjQwaVVYVmdnanBKei1Zajg3ZUJJRURWUk0yWDJ6cHVmVTJwRk1ObmFSVkZRYU5NZkw0a3dBNHpSNW13elMzeVJhZzhrR1pRTUlyMWxSaTU3LXNPclcycEh3dWMzNjBpblZZbVk2QXpQTzBRblFOWGNuRXRld3VjLXQ5aUU?oc=5",
+        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
+      },
+      "location": {
+        "country": null,
+        "country_code": null,
+        "region": null,
+        "status": "unknown",
+        "source_url": null,
+        "note": ""
+      }
+    },
+    {
       "id": "a0db4969fb3d444fb0f3",
       "company": "Canadian insurtech PolicyBook",
       "amount": 3500000,
@@ -3057,7 +3209,7 @@
       "stage": "Series B",
       "published_at": "2026-12-23T21:02:21Z",
       "first_seen_at": "2026-12-16T06:33:52Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Irregular secures $200 million in Series B funding.",
       "sources": [
         {
@@ -3104,44 +3256,6 @@
       }
     },
     {
-      "id": "b741524f2626611d8961",
-      "company": "Tiger Woods' TMRW Sports",
-      "amount": 1200000000,
-      "currency": "$",
-      "stage": "Series B",
-      "published_at": "2026-12-23T18:17:29Z",
-      "first_seen_at": "2026-12-23T19:56:00Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
-      "headline": "Tiger Woods' TMRW Sports Closes Series B Round, Venture Valued At $1.2B",
-      "sources": [
-        {
-          "name": "AfroTech via Google News",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdFpqdkNVRnYxNnUxNXNJRjQwaVVYVmdnanBKei1Zajg3ZUJJRURWUk0yWDJ6cHVmVTJwRk1ObmFSVkZRYU5NZkw0a3dBNHpSNW13elMzeVJhZzhrR1pRTUlyMWxSaTU3LXNPclcycEh3dWMzNjBpblZZbVk2QXpQTzBRblFOWGNuRXRld3VjLXQ5aUU?oc=5"
-        },
-        {
-          "name": "NewsBreak: Local News & Alerts via Google News",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObE12QU1iSFZid3ZMeHJxc3hEc3lEcjRwQ0NNazBSMmk4YTJJR2Rlc1RLbFM1TWVDTGpHRllyUHoyYTRCV2FwUlU2YXVIWWJWWTRydFNLcVI3aC1wRXpwZlJkYWM3YzFUR0pMZWRPNWpMVkZuSmtjNnY4WEpHdlRRWDF3SFdHLXNFU0czTDEtYlJHQ2JQZXpra3hwMW9lQ1NmLTQzMjgtZGZ4RlNuWnNMdWl5NlFHN2U4YkF6anNEWWRqXzQ?oc=5"
-        }
-      ],
-      "quality": "Headline-extracted; verify source",
-      "announcement": {
-        "date": "2026-12-23",
-        "status": "first_reported",
-        "checked_at": "2026-12-29T21:11:22Z",
-        "check_status": "ok",
-        "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdFpqdkNVRnYxNnUxNXNJRjQwaVVYVmdnanBKei1Zajg3ZUJJRURWUk0yWDJ6cHVmVTJwRk1ObmFSVkZRYU5NZkw0a3dBNHpSNW13elMzeVJhZzhrR1pRTUlyMWxSaTU3LXNPclcycEh3dWMzNjBpblZZbVk2QXpQTzBRblFOWGNuRXRld3VjLXQ5aUU?oc=5",
-        "note": "Earliest matching indexed report found; not a verified announcement or closing date."
-      },
-      "location": {
-        "country": null,
-        "country_code": null,
-        "region": null,
-        "status": "unknown",
-        "source_url": null,
-        "note": ""
-      }
-    },
-    {
       "id": "7325891bec950c7a2286",
       "company": "BostonGene",
       "amount": 90000000,
@@ -3183,7 +3297,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-23T16:25:02Z",
       "first_seen_at": "2026-12-24T06:07:50Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Croatian Start-Up PropsMadness Raises \u20ac1.5 Million for Sports Betting Research",
       "sources": [
         {
@@ -3217,7 +3331,7 @@
       "stage": "Series C",
       "published_at": "2026-12-23T15:59:03Z",
       "first_seen_at": "2026-12-23T19:36:03Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Zouk raises $8.08M Series C from Tata Capital at ~Rs 805 crore valuation",
       "sources": [
         {
@@ -3251,7 +3365,7 @@
       "stage": "Seed",
       "published_at": "2026-12-23T15:24:37Z",
       "first_seen_at": "2026-12-21T15:02:42Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Desert Ant Labs Raises \u20ac21 Million Seed Round To Build On-Device AI Models",
       "sources": [
         {
@@ -3309,7 +3423,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-23T15:08:20Z",
       "first_seen_at": "2026-12-25T13:38:36Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Riverlane raises $140 million to tackle quantum computing\u2019s error habit",
       "sources": [
         {
@@ -3343,7 +3457,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-23T15:00:00Z",
       "first_seen_at": "2026-12-23T19:36:03Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "ZIEGLER CLOSES $152,520,000 FINANCING FOR FOREFRONT LIVING",
       "sources": [
         {
@@ -3445,7 +3559,7 @@
       "stage": "Seed",
       "published_at": "2026-12-23T14:00:31Z",
       "first_seen_at": "2026-12-24T06:07:50Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Pakistani-Founded Farmevo Raises $4 Million Seed Funding",
       "sources": [
         {
@@ -3483,7 +3597,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-23T13:46:25Z",
       "first_seen_at": "2026-12-29T12:26:16Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Matinas BioPharma raises $5.5M to bridge liquidity ahead of Azurity sale",
       "sources": [
         {
@@ -3517,7 +3631,7 @@
       "stage": "Series D",
       "published_at": "2026-12-23T13:24:58Z",
       "first_seen_at": "2026-12-22T19:15:09Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Japan\u2019s Mujin Secures $168M in Series D Extension to Expand Industrial Automation",
       "sources": [
         {
@@ -3595,7 +3709,7 @@
       "stage": "Series A",
       "published_at": "2026-12-23T13:22:03Z",
       "first_seen_at": "2026-12-22T19:15:09Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "BionIT Labs Raises \u20ac6.7M Series A SAFE to Develop Robotic Hands",
       "sources": [
         {
@@ -3633,7 +3747,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-23T12:58:04Z",
       "first_seen_at": "2026-12-24T13:44:56Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Bounce Raises $27M; Eicher Motors Takes 4.8% Stake",
       "sources": [
         {
@@ -3709,7 +3823,7 @@
       "stage": "Series A",
       "published_at": "2026-12-23T11:38:00Z",
       "first_seen_at": "2026-12-23T13:39:22Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Snail Closes $12.5 Million Series A Preferred Stock Placement",
       "sources": [
         {
@@ -3747,7 +3861,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-23T11:18:16Z",
       "first_seen_at": "2026-12-23T13:39:22Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Bionic hand developer BionIT Labs raises \u20ac6.7 million to bring its technology to humanoid robots",
       "sources": [
         {
@@ -3781,7 +3895,7 @@
       "stage": "Seed",
       "published_at": "2026-12-23T10:52:54Z",
       "first_seen_at": "2026-12-23T13:39:22Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Earendil Raises $25 Million Seed Round to Scale Open-Source AI Agent Platform and Launches Pi Roam",
       "sources": [
         {
@@ -3819,7 +3933,7 @@
       "stage": "Series C",
       "published_at": "2026-12-23T10:48:51Z",
       "first_seen_at": "2026-12-23T13:39:22Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Clean Energy Financier Crux Closes $100M Series C",
       "sources": [
         {
@@ -3887,7 +4001,7 @@
       "stage": "Seed",
       "published_at": "2026-12-23T09:43:59Z",
       "first_seen_at": "2026-12-23T13:39:22Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Kara Secures $8.2M Seed Round to Cool AI Chips With Diamond",
       "sources": [
         {
@@ -3921,7 +4035,7 @@
       "stage": "Pre-seed",
       "published_at": "2026-12-23T09:16:59Z",
       "first_seen_at": "2026-12-23T13:39:22Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Spice Raises USD10M in Pre-Seed Funding",
       "sources": [
         {
@@ -3955,7 +4069,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-23T08:35:08Z",
       "first_seen_at": "2026-12-27T10:10:09Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Glorang Raises $6.7 Million to Expand Its AI Assistant for Parents",
       "sources": [
         {
@@ -3989,7 +4103,7 @@
       "stage": "Pre-seed",
       "published_at": "2026-12-23T08:12:23Z",
       "first_seen_at": "2026-12-22T03:53:13Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Jaipur's healthcare startup Zoomedo raises $350,000 in Pre-Seed funding round",
       "sources": [
         {
@@ -4059,7 +4173,7 @@
       "stage": "Pre-seed",
       "published_at": "2026-12-23T07:25:14Z",
       "first_seen_at": "2026-12-23T13:39:22Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Jaipur healthtech Zoomedo raises $350,000 pre-seed round, plans AI care assistant and surgery EMIs",
       "sources": [
         {
@@ -4093,7 +4207,7 @@
       "stage": "Pre-seed",
       "published_at": "2026-12-23T06:45:00Z",
       "first_seen_at": "2026-12-22T19:15:09Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Belgrade AI Start-Up Petrichor Raises \u20ac2.6 Million in Record Pre-Seed Round",
       "sources": [
         {
@@ -4133,7 +4247,7 @@
       "stage": "Series B",
       "published_at": "2026-12-23T05:12:51Z",
       "first_seen_at": "2026-12-23T13:39:22Z",
-      "last_seen_at": "2026-12-29T21:11:22Z",
+      "last_seen_at": "2026-12-30T01:51:18Z",
       "headline": "Resilire closes Series B at $4.02M second tranche, bringing total to \u00a52.38B",
       "sources": [
         {
@@ -50217,7 +50331,7 @@
       "announcement": {
         "date": "2026-11-12",
         "status": "first_reported",
-        "checked_at": "2026-11-12T20:49:02Z",
+        "checked_at": "2026-12-30T01:51:18Z",
         "check_status": "ok",
         "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZlJGTG41c2FBQ3ZkN1k5M3pnZmRMNTlxMVN2YTlHbXc1WTltMklqTW1xdzR1TExRbjB2SGF3MDZiLUZ6T3g3N0xPMDZLdFphb1BOekRjTkJ3WTV6MzE1VFBzVGtxRjhBaFJsamR2Z3pwMm5mSWdDeU9EcGZqTElKYllVcWc2dWx2TzRFbWJ3?oc=5",
         "note": "Earliest matching indexed report found; not a verified announcement or closing date."
@@ -59541,7 +59655,7 @@
       "announcement": {
         "date": "2026-11-12",
         "status": "first_reported",
-        "checked_at": "2026-11-12T20:49:02Z",
+        "checked_at": "2026-12-30T01:51:18Z",
         "check_status": "ok",
         "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYnhTVlhLNUhoY1NsQ0VHYXNoS2hmS0piLWdYbHFDOEVXNkRrMmdPR1VYWTNRNGp4b0hhaHlEXzBpVGJ2amlsSDdyUU5pMVN1ZDZRRXJmclM5cmo1ZEdYTDlPbkJ2YjhtLTUxUUdfSUlPNTZBWlVlUWJXY2FvQm9HTmliWnNNT2JoRXNKdGNwWFhhWnVM?oc=5",
         "note": "Earliest matching indexed report found; not a verified announcement or closing date."
@@ -59729,7 +59843,7 @@
       "announcement": {
         "date": "2026-11-12",
         "status": "first_reported",
-        "checked_at": "2026-11-12T20:49:02Z",
+        "checked_at": "2026-12-30T01:51:18Z",
         "check_status": "ok",
         "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOGxrbFJ6eHA2dFlyc2FzZEtxbzJkRVh1NTIwVmZ2NTQxOUlvWTNwc040Yk1IemRSdDdBMFk5NVFmbi1Kc3A1bUJ1eE80MXA3Rm5XS1hWdnFmM2lRWm04RENZYndXQVNsSUt2Zkt5WGZkcTZ1Qk13cGhnUDhwWXVCZlRLVmFYYUhaaW1qbWVWYmh6NVRqd0ZpTXdwM0FwRU1QbzZxYWx6S1BmMzdoaEFjZTE5dE94NDNJVFJfc3k5cmpTZ2ozQjBTaC1qanVYVXhybzZEN1pHOHVPZFFneUo0?oc=5",
         "note": "Earliest matching indexed report found; not a verified announcement or closing date."
@@ -59797,7 +59911,7 @@
       "announcement": {
         "date": "2026-11-12",
         "status": "first_reported",
-        "checked_at": "2026-11-12T20:49:02Z",
+        "checked_at": "2026-12-30T01:51:18Z",
         "check_status": "ok",
         "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUEYtem90ZG1DWjU3S3lOOUZXXzlzenVsNjlzY2NTMFUzTUFGNGZLX05BRU56U00tUUFCaTFkZktlQUhnRFIxeG1Vc2F4Mm55NXM3LVdRQU1vRUwtXzJPT1pnTU5UMTBjMUYxSUZuZWtBQ1hVbXRCQnBLcGo2ZGhqdHRVX2tiZ3dGMFBxWmEyY1l1U1pCbWI5RC1vSXJ6TVNiN25HMnVkQ0NzWXE5VS1BM2R5ckc?oc=5",
         "note": "Earliest matching indexed report found; not a verified announcement or closing date."
@@ -59865,7 +59979,7 @@
       "announcement": {
         "date": "2026-11-12",
         "status": "first_reported",
-        "checked_at": "2026-11-12T20:49:02Z",
+        "checked_at": "2026-12-30T01:51:18Z",
         "check_status": "ok",
         "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPN3h5czJNR0xWcnNuampMMTFhNFZoMWU1NnNoNFk1dGcxbFdkQ1BEVy1jbWRmSDBOMmNDVzJFb3Q3TFgtVWRjMzRKMXdUNU90QnVfVm1wZi01clJuT3VxTkN4UXlmNEJhZVhRYXYwV01EcFRObmUwN0paZWlfbXdieFgtVEdjenFTbGJDMGloLVB3RGRHdDZUbUFsVVNjZ3pabE9OOHpIeDdnRGJzVDJUMmtZZ013REpRMGRYMGJLS29Zb0RJVHZv?oc=5",
         "note": "Earliest matching indexed report found; not a verified announcement or closing date."

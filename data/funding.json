@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2027-01-01T01:22:40Z",
-  "last_success_at": "2027-01-01T01:22:40Z",
+  "last_attempt_at": "2027-01-01T09:42:44Z",
+  "last_success_at": "2027-01-01T09:42:44Z",
   "status": "partial",
   "sources": [
     {
@@ -52,9 +52,9 @@
     {
       "name": "Tech Funding News",
       "url": "https://techfundingnews.com/feed/",
-      "status": "error",
-      "error": "HTTP 403",
-      "items_read": 0,
+      "status": "ok",
+      "error": null,
+      "items_read": 10,
       "accepted": 0,
       "invalid": 0
     },
@@ -70,55 +70,55 @@
     {
       "name": "Google News - startup funding",
       "url": "https://news.google.com/rss/search?q=%28startup+OR+%22start-up%22%29+%28raises+OR+secures+OR+closes%29+%28funding+OR+investment%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "error": null,
-      "items_read": 67,
-      "accepted": 38,
+      "status": "error",
+      "error": "HTTP 503",
+      "items_read": 0,
+      "accepted": 0,
       "invalid": 0
     },
     {
       "name": "Google News - seed rounds",
       "url": "https://news.google.com/rss/search?q=%28%22seed+funding%22+OR+%22seed+round%22+OR+%22pre-seed%22%29+%28raises+OR+secures+OR+closes+OR+announces%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "error": null,
-      "items_read": 57,
-      "accepted": 38,
+      "status": "error",
+      "error": "HTTP 503",
+      "items_read": 0,
+      "accepted": 0,
       "invalid": 0
     },
     {
       "name": "Google News - Series A and B",
       "url": "https://news.google.com/rss/search?q=%28%22Series+A%22+OR+%22Series+B%22%29+%28raises+OR+secures+OR+closes+OR+announces%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "error": null,
-      "items_read": 86,
-      "accepted": 51,
+      "status": "error",
+      "error": "HTTP 503",
+      "items_read": 0,
+      "accepted": 0,
       "invalid": 0
     },
     {
       "name": "Google News - growth rounds",
       "url": "https://news.google.com/rss/search?q=%28%22Series+C%22+OR+%22Series+D%22+OR+%22Series+E%22+OR+%22Series+F%22+OR+%22growth+funding%22%29+%28raises+OR+secures+OR+closes+OR+announces%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "error": null,
-      "items_read": 54,
-      "accepted": 22,
+      "status": "error",
+      "error": "HTTP 503",
+      "items_read": 0,
+      "accepted": 0,
       "invalid": 0
     },
     {
       "name": "Google News - press releases",
       "url": "https://news.google.com/rss/search?q=%28site%3Abusinesswire.com+OR+site%3Aprnewswire.com+OR+site%3Aglobenewswire.com%29+%28funding+OR+financing%29+%28raises+OR+secures+OR+closes+OR+announces%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "error": null,
-      "items_read": 100,
-      "accepted": 10,
+      "status": "error",
+      "error": "HTTP 503",
+      "items_read": 0,
+      "accepted": 0,
       "invalid": 0
     },
     {
       "name": "Google News - India funding",
       "url": "https://news.google.com/rss/search?q=%28startup+OR+%22start-up%22%29+%28raises+OR+secures+OR+closes%29+%28funding+OR+%22Series+A%22+OR+seed%29+when%3A7d&hl=en-IN&gl=IN&ceid=IN%3Aen",
-      "status": "ok",
-      "error": null,
-      "items_read": 64,
-      "accepted": 38,
+      "status": "error",
+      "error": "HTTP 503",
+      "items_read": 0,
+      "accepted": 0,
       "invalid": 0
     },
     {
@@ -291,7 +291,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-31T12:06:06Z",
       "first_seen_at": "2026-12-31T12:14:53Z",
-      "last_seen_at": "2027-01-01T01:22:40Z",
+      "last_seen_at": "2027-01-01T09:42:44Z",
       "headline": "Barcelona-based Vocals raises \u20ac1.3 million to bring its voice AI copilot to more maintenance technicians",
       "sources": [
         {
@@ -463,7 +463,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-31T08:01:09Z",
       "first_seen_at": "2026-12-31T12:14:53Z",
-      "last_seen_at": "2027-01-01T01:22:40Z",
+      "last_seen_at": "2027-01-01T09:42:44Z",
       "headline": "Krakow-based intoDNA raises \u20ac1 million to deliver decision-grade insights into DNA damage and repair biology",
       "sources": [
         {
@@ -1195,7 +1195,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-30T11:31:24Z",
       "first_seen_at": "2026-12-30T17:01:54Z",
-      "last_seen_at": "2027-01-01T01:22:40Z",
+      "last_seen_at": "2027-01-01T09:42:44Z",
       "headline": "Italy\u2019s Space Factory raises \u20ac2.4 million to develop its satellite programme",
       "sources": [
         {
@@ -5253,7 +5253,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-23T14:49:05Z",
       "first_seen_at": "2026-12-25T13:38:36Z",
-      "last_seen_at": "2027-01-01T01:22:40Z",
+      "last_seen_at": "2027-01-01T09:42:44Z",
       "headline": "Kintai bags \u20ac250M, Armenia's physical AI future, and listen to Europe's biggest stories in 2026",
       "sources": [
         {
@@ -7129,7 +7129,7 @@
       "stage": "Seed",
       "published_at": "2026-12-22T08:00:00Z",
       "first_seen_at": "2026-12-22T11:29:10Z",
-      "last_seen_at": "2027-01-01T01:22:40Z",
+      "last_seen_at": "2027-01-01T09:42:44Z",
       "headline": "OASYS NOW raises \u20ac3M to unlock hospital data without compromising patient privacy",
       "sources": [
         {
@@ -8313,7 +8313,7 @@
       "stage": "Series A",
       "published_at": "2026-12-21T15:01:14Z",
       "first_seen_at": "2026-12-23T05:54:50Z",
-      "last_seen_at": "2027-01-01T01:22:40Z",
+      "last_seen_at": "2027-01-01T09:42:44Z",
       "headline": "Clean Slate Clinic raises \u00a34.8M to expand its Australian model for at-home alcohol treatment",
       "sources": [
         {
@@ -10429,7 +10429,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-18T15:15:00Z",
       "first_seen_at": "2026-12-18T20:30:07Z",
-      "last_seen_at": "2027-01-01T01:22:40Z",
+      "last_seen_at": "2027-01-01T09:42:44Z",
       "headline": "Monzo bags $500M, 1KOMMA5\u00b0 takes EU to court, and meet Europe's new startup-led lobbying group",
       "sources": [
         {
@@ -10845,7 +10845,7 @@
       "stage": "Undisclosed",
       "published_at": "2026-12-18T09:54:08Z",
       "first_seen_at": "2026-12-18T20:30:07Z",
-      "last_seen_at": "2027-01-01T01:22:40Z",
+      "last_seen_at": "2027-01-01T09:42:44Z",
       "headline": "Sweden\u2019s XIOS/3 raises \u20ac12M backing to make AI-generated apps easier to maintain",
       "sources": [
         {
@@ -60477,8 +60477,8 @@
       "announcement": {
         "date": "2026-11-13",
         "status": "first_reported",
-        "checked_at": "2026-11-13T21:57:49Z",
-        "check_status": "ok",
+        "checked_at": "2027-01-01T09:42:44Z",
+        "check_status": "error",
         "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcUVNeEo1YzhKbWtXdXBMTlFiaEM5eXA1VDZZc2dOU3JaTG10bXhFYUlHOTJyU21aSExhMkl2Vm9JYm9ab1lXX21kWXNZamlJaHRTTGRyVUR2M215S0NfclVmb2RjcDYyVTdJSjZOS0tuSUNkd3JNdS02Sll0ZGo2aHZwLU85N2hjMmV5Zg?oc=5",
         "note": "Earliest matching indexed report found; not a verified announcement or closing date."
       },
@@ -60599,8 +60599,8 @@
       "announcement": {
         "date": "2026-11-13",
         "status": "first_reported",
-        "checked_at": "2026-11-13T21:57:49Z",
-        "check_status": "ok",
+        "checked_at": "2027-01-01T09:42:44Z",
+        "check_status": "error",
         "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd1FIa2FfbVF1LWRDZlZxS0h0Y0NEUVNWaHcyMjczXzY0bmxGZmE2cDFNQ05oRDl4RkJDbXlJbFY2eVN3Y3ZwU1NieEh6cVZhbWZVN0lodUpjVE9nUWo4SVlEZUYtblJGY0VfNXZmbTBRb1pDRWFHSjdjWUdFd3ZTMUNhRk14RVFHUDktRUNMNDlHdFNhSU9DTQ?oc=5",
         "note": "Earliest matching indexed report found; not a verified announcement or closing date."
       },
@@ -60633,8 +60633,8 @@
       "announcement": {
         "date": "2026-11-13",
         "status": "first_reported",
-        "checked_at": "2026-11-13T20:29:18Z",
-        "check_status": "ok",
+        "checked_at": "2027-01-01T09:42:44Z",
+        "check_status": "error",
         "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdFJjUjZ6MEIxQ0VvYXI2NWYwOUEyQzhwZDU4dDRBdjh5d1JsNklvLWlwcVRaQWdlaXFzMHB6NWdaYVFHcUVLR21lUG9nN1lFVFVOVGkwbTgtalhFTXVqYWpiYUlhRVlOcnpnZkxFNjhTaWdUVU5PQ2o1NkdGNnNveDhQWmRHczNrNmJnYkItZFBQZzRSZnFtZUl3VjA4ZE1VOEZn?oc=5",
         "note": "Earliest matching indexed report found; not a verified announcement or closing date."
       },
@@ -65277,8 +65277,8 @@
       "announcement": {
         "date": "2026-11-10",
         "status": "first_reported",
-        "checked_at": "2026-11-13T20:29:18Z",
-        "check_status": "ok",
+        "checked_at": "2027-01-01T09:42:44Z",
+        "check_status": "error",
         "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPczhESndHTEVBMm1PM0tvbGp4V3F5Y3JqMEtqdHFfdzhkZGtXZXpkUFV1eUhELXNlTDZfRkV6MEdtR19BSlZqZ0U4WmlVWU9Yc1F4YUV3NktSemhVN3IxYU8xRGxsYTM2eXR5NEJBOWEwMVB3dDItcGtBdHFvZUxpRUVQTEdCT1JyUTIxRXZR?oc=5",
         "note": "Earliest matching indexed report found; not a verified announcement or closing date."
       },
@@ -65657,8 +65657,8 @@
       "announcement": {
         "date": null,
         "status": "unverified",
-        "checked_at": "2026-11-13T20:29:18Z",
-        "check_status": "no_match"
+        "checked_at": "2027-01-01T09:42:44Z",
+        "check_status": "error"
       },
       "location": {
         "country": null,
@@ -65757,8 +65757,8 @@
       "announcement": {
         "date": "2026-11-10",
         "status": "first_reported",
-        "checked_at": "2026-11-13T20:29:18Z",
-        "check_status": "ok",
+        "checked_at": "2027-01-01T09:42:44Z",
+        "check_status": "error",
         "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ0tIa1BUSkJUUU5Hc0JtdnQwcVhlYnAxYk5MaERvWUh5VUxCajBhSmIwOE9EYklzd0p5eHg3WjhiREdoNm1UWlFaVFVIU0RFaFAxa0RqUV9GOEQ2RWdRbmRKSUVVUzZvWUNFLU9qLW5GaXo5QWlQSnpaV284cXZXRGc5NmhtMUJ5ZXVGOWhLQXliX2liOVZXWkE4dXFPWTI0STFVRUItVXFhalFMZHFJYjF3?oc=5",
         "note": "Earliest matching indexed report found; not a verified announcement or closing date."
       },
@@ -66833,8 +66833,8 @@
       "announcement": {
         "date": null,
         "status": "unverified",
-        "checked_at": "2026-11-13T20:29:18Z",
-        "check_status": "no_match"
+        "checked_at": "2027-01-01T09:42:44Z",
+        "check_status": "error"
       },
       "location": {
         "country": null,
@@ -68395,8 +68395,8 @@
       "announcement": {
         "date": "2026-11-05",
         "status": "first_reported",
-        "checked_at": "2026-11-13T20:29:18Z",
-        "check_status": "ok",
+        "checked_at": "2027-01-01T09:42:44Z",
+        "check_status": "error",
         "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqdHllM3ptbTdDVHAxbFpKYjVaTlZFZGdNQnA1LUhqcmRkVXdnMlprbV9JUmJkVUFQN3MxQWZNYmJ0VzFVN3MxUHEwVGZrT1VkUElnZUQ4QldXQ3o0Q00tQ3FfZ0NOUjE0b1BtVGdn?oc=5",
         "note": "Earliest matching indexed report found; not a verified announcement or closing date."
       },
@@ -70797,8 +70797,8 @@
       "announcement": {
         "date": "2026-11-05",
         "status": "first_reported",
-        "checked_at": "2026-11-13T20:29:18Z",
-        "check_status": "ok",
+        "checked_at": "2027-01-01T09:42:44Z",
+        "check_status": "error",
         "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQzA4a2hZY2ZWeVFsaHVwSFlaekVJZ3FjTng3OUZxdEFIWGR0TGFpcy1oRFdwT3ByMUtQa1o5a3c5UmtSVkNreGstb2RCWmhOcEZXV2I5Um02WEsxWWFmQ3ItanA1N0h0eUQyYWd6MWtjVEVBX093bUVRQ2ZQUnVSM2xfYVFfUFpUMjlzbkNBY2VTUGxtMnluS1pJdzVpX0wyazNyVTB2TQ?oc=5",
         "note": "Earliest matching indexed report found; not a verified announcement or closing date."
       },
@@ -71093,8 +71093,8 @@
       "announcement": {
         "date": "2026-11-05",
         "status": "first_reported",
-        "checked_at": "2026-11-13T21:57:49Z",
-        "check_status": "ok",
+        "checked_at": "2027-01-01T09:42:44Z",
+        "check_status": "error",
         "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTENuX3FoSDc0YmtrdUZjVy1ya0Fvb05peUZmNFhFVm1NcUVTX24wWFhqZy1BczVycDlNY0JUcjkzdVh3bzJaY0t4azhHdW9mNUxGTHZJcENmTkEtdFRVMmpQQzJrVUtmUVQ5MHhTVTZIZW5YQzJ2bnZKbHl6T2hzWWI3bDZJam5jMzdCdEFwQ05UTndpWVMyWXcySHRNZUdJX2VvbUtBNWhJZlZWb1NCMGhPaE5ONEcyUTV4dFFFTkhzakVRNXFRUw?oc=5",
         "note": "Earliest matching indexed report found; not a verified announcement or closing date."
       },
@@ -71229,8 +71229,8 @@
       "announcement": {
         "date": null,
         "status": "unverified",
-        "checked_at": "2026-11-13T21:57:49Z",
-        "check_status": "no_match"
+        "checked_at": "2027-01-01T09:42:44Z",
+        "check_status": "error"
       },
       "location": {
         "country": null,
@@ -71371,8 +71371,8 @@
       "announcement": {
         "date": "2026-11-04",
         "status": "first_reported",
-        "checked_at": "2026-11-13T21:57:49Z",
-        "check_status": "ok",
+        "checked_at": "2027-01-01T09:42:44Z",
+        "check_status": "error",
         "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVmxfeTJCOVJhSWUtSkIxSXp2RGVZWTRvNERGalpDMFdTbjk2UHF0cmdxVVFlNVozTXItaFhYWFpTdEpTbFhEY0FmN2p1ejJCdGhYUlpKa2MzX2sxbjVUcVFZNFBfaWF3OGtWWkU1T2dwSVM5WTBwQXpNV0JDNUlRa3JBbWhqS0QySTlKaFRlVllSbDk0Vnp6dDBUUkxUSGJSY3E2bTlfS2M4VXdNWlhqTw?oc=5",
         "note": "Earliest matching indexed report found; not a verified announcement or closing date."
       },
